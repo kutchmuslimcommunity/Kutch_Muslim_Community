@@ -1,0 +1,12 @@
+<resources>
+    <string name="kmc_recovery_v2_intro">પાસવર્ડ પાછો મેળવવા માટે તમારી મેમ્બર ID, જન્મ તારીખ અને રજિસ્ટર્ડ મોબાઇલ નંબર દાખલ કરો.</string>
+    <string name="kmc_recovery_v2_mobile">રજિસ્ટર્ડ મોબાઇલ નંબર</string>
+    <string name="kmc_recovery_v2_mobile_hint">10 અંકનો મોબાઇલ નંબર દાખલ કરો</string>
+    <string name="kmc_recovery_v2_invalid_mobile">માન્ય 10 અંકનો મોબાઇલ નંબર દાખલ કરો.</string>
+    <string name="kmc_recovery_v2_invalid_details">કૃપા કરીને તમારી વિગતો ચકાસો અને ફરી પ્રયાસ કરો.</string>
+    <string name="kmc_recovery_v2_password_rules">10 થી 128 અક્ષરોનો પાસવર્ડ રાખો, જેમાં અક્ષરો અને આંકડા હોય. મેમ્બર ID કે મોબાઇલ નંબરનો સમાવેશ ન કરો.</string>
+    <string name="kmc_recovery_v2_updates_locked">ડેવલપમેન્ટ ટેસ્ટિંગ દરમિયાન પાસવર્ડ બદલવાની સુવિધા બંધ છે. તમારો હાલનો પાસવર્ડ બદલાયો નથી.</string>
+    <string name="kmc_recovery_v2_signed_in">પહેલેથી એક ખાતું લોગિન છે. પાસવર્ડ રિકવરી શરૂ કરતા પહેલાં લોગઆઉટ કરો.</string>
+    <string name="kmc_recovery_v2_resend">OTP ફરી મોકલો</string>
+    <string name="kmc_recovery_v2_auto_code">SMS વેરિફિકેશન મળી ગયું છે. આગળ વધવા OTP ચકાસો દબાવો.</string>
+</resources>

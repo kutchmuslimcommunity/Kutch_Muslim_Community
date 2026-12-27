@@ -1,0 +1,232 @@
+{
+  "date": "2026-11-15",
+  "baseline": "KMC_APP_WIDE_RULES_AUDIT_PASS26_COMPLETE_SOURCE_20261115.zip",
+  "changes": [
+    {
+      "path": "APP_WIDE_LOGIC_PASS27_INVENTORY.json",
+      "status": "added",
+      "bytes": 4018,
+      "sha256": "6c216b5aa2baaf8ac7231e0d93562001cb98cb17ebd75e896060f6e81ba2d1c7"
+    },
+    {
+      "path": "APP_WIDE_LOGIC_PASS27_REPORT.md",
+      "status": "added",
+      "bytes": 9280,
+      "sha256": "bd545dfac0d352ff483bbfb5242a0af870bf65cc0f12460d1bb364c5c644ae98"
+    },
+    {
+      "path": "KMC_APP_WIDE_LOGIC_PASS27_HANDOFF.md",
+      "status": "added",
+      "bytes": 1840,
+      "sha256": "43fca66037df94bee8c4142899d8ddf307af84bf9cab8316d7a7bfab7007b501"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/FeedbackRepository.kt",
+      "status": "modified",
+      "bytes": 2761,
+      "sha256": "8fd676a2bbd13133de2199ff8657e9859bf550f160bdc8bc1cd8012e7371da40"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/KmcFeedbackScreen.kt",
+      "status": "modified",
+      "bytes": 4557,
+      "sha256": "e10ed8bcd961e5af20ed16c9f971fd57976b5874722c48732b5f9639d148460e"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/HelpModels.kt",
+      "status": "modified",
+      "bytes": 4535,
+      "sha256": "006b5d365835532f453d11eb5c5f9c9e44bc46d7e7760e762dc6efd0402bae3e"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/HelpUi.kt",
+      "status": "modified",
+      "bytes": 12452,
+      "sha256": "67e27c03de37f34b263bc278ed2dfd414a8e1fbe5b7df28b218452b9270d58ec"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt",
+      "status": "modified",
+      "bytes": 7080,
+      "sha256": "120432b078d66c546217cce03f88f70a40693f977f52d11ee1c82aabf0bd716c"
+    },
+    {
+      "path": "functions/community_publication.js",
+      "status": "modified",
+      "bytes": 7735,
+      "sha256": "2ca0b62c3134d6d18eeffd3a137af127b0b16603a84781e244b8d2e61a54b21c"
+    },
+    {
+      "path": "functions/community_publication_policy.js",
+      "status": "modified",
+      "bytes": 5045,
+      "sha256": "9ab5b0c8dc08c73e7c70e4b9f27c508a5d78a683c6a168c58590345a2b0fa5ac"
+    },
+    {
+      "path": "functions/community_publication_policy.test.js",
+      "status": "modified",
+      "bytes": 4355,
+      "sha256": "e25b26903eef19774c3196ca480b2fde95844a3586ffbcc74798285fa4dd37f8"
+    },
+    {
+      "path": "functions/member_feedback.js",
+      "status": "modified",
+      "bytes": 5128,
+      "sha256": "00028d57172da7cee8b1bc202dfc9ec06bdfe8061518356db5b6040dbf490740"
+    },
+    {
+      "path": "functions/member_feedback_callable.test.js",
+      "status": "modified",
+      "bytes": 7624,
+      "sha256": "98dfab6b3bc33a2199cca6426a78574f18c1c73fffe6a7fdbb226a81a7a987e4"
+    },
+    {
+      "path": "functions/member_feedback_policy.js",
+      "status": "modified",
+      "bytes": 3799,
+      "sha256": "7d7e53b853e505879db96d090547bcce875c39b8a0c68b044426ad615350eaa2"
+    },
+    {
+      "path": "functions/member_feedback_policy.test.js",
+      "status": "modified",
+      "bytes": 4907,
+      "sha256": "89e3271a335a13abd822239729d89a6a7caab88aa6d89fdf2d29df8ee168e348"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "bytes": 6002,
+      "sha256": "91b4f56071e998ae5cae2fd506464cd2846aa5fa72b1f95d01ad85ca397acddc"
+    },
+    {
+      "path": "functions/public_listing_policy.js",
+      "status": "modified",
+      "bytes": 9159,
+      "sha256": "ca3bc87c33a50bf340030eb432abac8f21e88fb72547533f5d09eb3c15019108"
+    },
+    {
+      "path": "functions/public_listing_policy.test.js",
+      "status": "modified",
+      "bytes": 8802,
+      "sha256": "0ebf5019126c5c272a0931e75dae750d99154a8056dab2e880e8845bd4c965ba"
+    },
+    {
+      "path": "functions/public_listings.js",
+      "status": "modified",
+      "bytes": 7281,
+      "sha256": "26b35952010d8917e7a7c3b88148802010ccdd3fe2d199195e6edb3f082b4814"
+    },
+    {
+      "path": "functions/public_listings_callable.test.js",
+      "status": "added",
+      "bytes": 5097,
+      "sha256": "fb84c3ad6c96ff2a050949bb0fcfccca3f78030dea15a313e1baef99b3c308b1"
+    },
+    {
+      "path": "functions/safety.js",
+      "status": "modified",
+      "bytes": 20162,
+      "sha256": "f2595ee52b9d336b4e870c3f3c2c645ed12702ea814e10ef772ca4b2c5b2bdc3"
+    },
+    {
+      "path": "functions/safety.test.js",
+      "status": "modified",
+      "bytes": 18626,
+      "sha256": "b05417af21496875834171928291e8f81c228f2acc8b6f339edfd9fa1b312a14"
+    },
+    {
+      "path": "functions/safety_policy.js",
+      "status": "modified",
+      "bytes": 5478,
+      "sha256": "28616973200038b1405816f934e17bc52b9dec5cc06f70c1323481c2b6ad8c7b"
+    },
+    {
+      "path": "functions/step35_bilingual_workflows.test.js",
+      "status": "modified",
+      "bytes": 5860,
+      "sha256": "e87e341960b5fc4bca518d5b38f612b5ca0f3713f5853526517b53f8e16bf5df"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "status": "modified",
+      "bytes": 11470,
+      "sha256": "74c8f475c09ade38c08e5564a3704b62c539d359c275a15285c6c8aef404a1cc"
+    },
+    {
+      "path": "security/staging/tests/offline.guard.test.cjs",
+      "status": "modified",
+      "bytes": 14080,
+      "sha256": "c6be3bbe564ea9a29e6d422657381ca21b6f2aa647a1bc70ecdc501b4768849b"
+    },
+    {
+      "path": "tools/pass27_audit_inventory.cjs",
+      "status": "added",
+      "bytes": 3173,
+      "sha256": "2de8b4a26391bcbffefa8295e426cbc2d07b2aba949294b4e164aa1d842d8a29"
+    },
+    {
+      "path": "tools/pass27_business_incident_contract.test.cjs",
+      "status": "added",
+      "bytes": 2455,
+      "sha256": "52af1342cf90484050404d939447f568065bac6150d1cdcd00b5d17089952be6"
+    },
+    {
+      "path": "verification/pass27/android_build_attempt.log",
+      "status": "added",
+      "bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/pass27/backend_syntax.log",
+      "status": "added",
+      "bytes": 4053,
+      "sha256": "6f9e6c67719d27b10a9f2e5d9133ace3899b6f53aa62bfccc5cdae1fb49ed308"
+    },
+    {
+      "path": "verification/pass27/backend_tests.log",
+      "status": "added",
+      "bytes": 100635,
+      "sha256": "2081f26f68375a0fc1146aa8e834def8a4315b9109deb636f1194cb197b053ec"
+    },
+    {
+      "path": "verification/pass27/kotlin_compile.log",
+      "status": "added",
+      "bytes": 175,
+      "sha256": "4a9c28fcbdfd235b878f5c890d2ca9d6b05c5e0807dbe3d52f6ce35847e3aa8a"
+    },
+    {
+      "path": "verification/pass27/kotlin_smoke.log",
+      "status": "added",
+      "bytes": 41,
+      "sha256": "123bf0a5dd18f15982339d94ae83fd03c93adbee592aa93763effe9a751c49c2"
+    },
+    {
+      "path": "verification/pass27/new_source_contracts.log",
+      "status": "added",
+      "bytes": 1289,
+      "sha256": "69d19ab857b70636e5b747ebc7ed706af009c1f15002ec57912955d1f4607d6c"
+    },
+    {
+      "path": "verification/pass27/offline_security.log",
+      "status": "added",
+      "bytes": 6451,
+      "sha256": "ff72b2c129059268e30484e161a16809d910eda376b12278a6d0067d1e534c53"
+    },
+    {
+      "path": "verification/pass27/source_contracts.log",
+      "status": "added",
+      "bytes": 43855,
+      "sha256": "231dbebd679aeaf92a48226c4b3042bd315fdda00eaf6e61d4e6d394028ed85d"
+    }
+  ],
+  "removed": [],
+  "verification": {
+    "backend": "516/516 passed",
+    "security_offline": "32/32 passed",
+    "source_contracts": "210/210 passed",
+    "standalone_kotlin": "6 passed",
+    "android_build": "blocked before compilation: Gradle distribution DNS unavailable",
+    "firebase_emulator": "not run",
+    "live_deployment": "none"
+  }
+}

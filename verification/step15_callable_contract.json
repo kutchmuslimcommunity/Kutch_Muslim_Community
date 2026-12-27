@@ -1,0 +1,50 @@
+{
+  "title": "Native app -> checked-in Firebase callable export coverage",
+  "limitation": "Static declaration only: does not test deployment, authorization, request/response schema, or dynamic call names.",
+  "checkedCount": 20,
+  "found": [
+    "activateApprovedCensusMemberV2",
+    "activateExistingMemberV2",
+    "beginMemberPasswordRecoveryV2",
+    "completeMemberPasswordRecoveryV2",
+    "getCommunityStatisticsV2",
+    "getMemberSignInStatusV2",
+    "getMyFamilyTreeV2",
+    "listCommunityLeadershipV2",
+    "listEnterpriseSpecializedProfiles",
+    "lookupCommunityMemberV2",
+    "saveMyProfileV2",
+    "setMemberPrivacyConsentV2",
+    "setMyMatrimonialVisibilityV2",
+    "setMyQuickPreferenceV2",
+    "submitCensusIntakeV2",
+    "updateMyPrivateSpecializedMediaV2"
+  ],
+  "missing": [
+    {
+      "name": "getPollResults",
+      "callers": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/polls/KmcPollsScreen.kt"
+      ]
+    },
+    {
+      "name": "listMemberProjections",
+      "callers": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/shared/PagedData.kt"
+      ]
+    },
+    {
+      "name": "listPolls",
+      "callers": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/polls/KmcPollsScreen.kt"
+      ]
+    },
+    {
+      "name": "votePoll",
+      "callers": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/polls/KmcPollsScreen.kt"
+      ]
+    }
+  ],
+  "warning": "Call sites using a computed/dynamic name must be reviewed manually."
+}

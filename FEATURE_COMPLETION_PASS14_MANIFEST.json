@@ -1,0 +1,77 @@
+{
+  "baseline": "Pass 13 complete source",
+  "date": "2026-11-14",
+  "stage": "Feature Completion Pass 14",
+  "changed_files": [
+    {
+      "path": "functions/specialized_contact.js",
+      "status": "modified",
+      "bytes": 15468,
+      "sha256": "ef8951304702b810a9a55259d2bf2e3d7957e7f86493197735fd02661b68136b"
+    },
+    {
+      "path": "functions/specialized_contact_pagination.test.js",
+      "status": "added",
+      "bytes": 7381,
+      "sha256": "d98b27dccd8b012021b0e8b1eb9bcfb38fa3e8f788d5bf9472d65c860ac76461"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "bytes": 4937,
+      "sha256": "5b7565552aba23660e1538d45d22f825776831deb6e10e8f32f29488a5caddd0"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/directory/SpecializedContactRepository.kt",
+      "status": "modified",
+      "bytes": 4265,
+      "sha256": "cedb9ae71cc252a3ddc4be063b557f7a2e165082071db200ba112fe86db6fe21"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/directory/SpecializedContactUi.kt",
+      "status": "modified",
+      "bytes": 16591,
+      "sha256": "acf99a78a43f894d6c8736ec49796b0ad1a3cdd66d1640f83612a894131665dc"
+    },
+    {
+      "path": "security/staging/firestore.indexes.json",
+      "status": "modified",
+      "bytes": 8245,
+      "sha256": "5bbee09b3428e46d3bd7c2ae09c8caa5e4ea18d860c288c17a20283d89aa8b4f"
+    },
+    {
+      "path": "tools/pass14_contact_pagination_contract.test.cjs",
+      "status": "added",
+      "bytes": 2157,
+      "sha256": "d39fea21d5f727da8b3d0d9c35088da1451afa52e5de0ffe097ab3214ed8508d"
+    },
+    {
+      "path": "FEATURE_COMPLETION_PASS14_STATUS.md",
+      "status": "added",
+      "bytes": 3705,
+      "sha256": "948953749c5d7cebb92fa68106533fa14279ffc2e226c99c0b84ffa0d064fc98"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS14_HANDOFF_20261114.md",
+      "status": "added",
+      "bytes": 1963,
+      "sha256": "7691d9db5b2a27fd442676e8e4ce2dcff7736f11af1968c222721b01d7a3224b"
+    }
+  ],
+  "verification": {
+    "backend_passed": 419,
+    "security_offline_passed": 30,
+    "tool_contracts_passed": 137,
+    "android_compiled": false,
+    "firebase_staging_verified": false,
+    "production_deployed": false
+  },
+  "release_blockers": [
+    "AUTH-003",
+    "AUTH-002",
+    "SEC-002",
+    "DEPLOY-001",
+    "BUILD-001",
+    "UI-001"
+  ]
+}

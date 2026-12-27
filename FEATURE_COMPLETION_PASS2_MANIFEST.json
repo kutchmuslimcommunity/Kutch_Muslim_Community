@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-14",
+  "baseline": "Feature Completion Pass 1 full ZIP",
+  "stage": "Feature Completion Pass 2 — read-only scoped Admin Desk foundation",
+  "baseline_file_count": 652,
+  "source_file_count": 671,
+  "changed_file_count": 27,
+  "removed": [],
+  "verification": {
+    "backend_test_passed": 353,
+    "offline_security_passed": 30,
+    "admin_source_contracts_passed": 4,
+    "callable_name_match": "33/33",
+    "android_build": "blocked at Gradle distribution bootstrap, not compiled"
+  },
+  "changes": [
+    {
+      "path": ".github/workflows/kmc-verification.yml",
+      "status": "modified",
+      "bytes": 5082,
+      "sha256": "a0e70b6aa2c512455c64e4284acaaec50721821c7bc9bf58bb04e0ef8cbccfda"
+    },
+    {
+      "path": "FEATURE_COMPLETION_PASS2_STATUS.md",
+      "status": "added",
+      "bytes": 5357,
+      "sha256": "2420a422bbe667d915ef057e82af00264a4159e6999aa23d4fc2f6215f9a8630"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS2_HANDOFF_20261114.md",
+      "status": "added",
+      "bytes": 3452,
+      "sha256": "28c77babb543cb8e6b0ba984716e8b0a0b71d3259f0251a30d40b7274d12fa31"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/app/navigation/KmcNavigation.kt",
+      "status": "modified",
+      "bytes": 12032,
+      "sha256": "5551ba3e191897ffed193c70e39cb6764e844faa9877ac6e87a6f2ad3236099b"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/admin/AdminDeskRepository.kt",
+      "status": "added",
+      "bytes": 2568,
+      "sha256": "c93b835a362a5a7e5b9938be279330b78cf758224ee4e7adc72aa5d745d75529"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/admin/AdminDeskUi.kt",
+      "status": "added",
+      "bytes": 5025,
+      "sha256": "5da22183ca90c307b21d0ff4fcfda20b925c08c3efd308c87faaac6f7711c7b1"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/admin/KmcAdminDeskScreen.kt",
+      "status": "added",
+      "bytes": 1982,
+      "sha256": "065e725aba8a5adb907c0505d681f8e2422b594bd48e03785ff6bef390cbe385"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/settings/KmcSettingsScreen.kt",
+      "status": "modified",
+      "bytes": 2674,
+      "sha256": "abbe1986069ad5dac52253683651be3d0bab88574656e79348e4e0672625af26"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/settings/SettingsUi.kt",
+      "status": "modified",
+      "bytes": 5538,
+      "sha256": "a019d0095441c3e0d2898a7b8c55af794a0e6062ab3cb4d0eaa5eb11b1b2f5fe"
+    },
+    {
+      "path": "functions/admin_desk.js",
+      "status": "added",
+      "bytes": 3285,
+      "sha256": "7c64123b932386dba81ec7ea7049d1878fce6ed16af38ebc824983e976d77f76"
+    },
+    {
+      "path": "functions/admin_desk.test.js",
+      "status": "added",
+      "bytes": 10515,
+      "sha256": "1182182509cb7dfe4867ed04bfbce6b9e5c4f3e8e056634831d8391adc9d6fb8"
+    },
+    {
+      "path": "functions/admin_desk_policy.js",
+      "status": "added",
+      "bytes": 3763,
+      "sha256": "2567294337d42acedeae16ea665ea087e80635f64f8062b60b5beb3583827d77"
+    },
+    {
+      "path": "functions/index.js",
+      "status": "modified",
+      "bytes": 17531,
+      "sha256": "9f61af3606444016f2041078d44a3926d2dc479fc5416ab089b066a0b01e9c52"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "bytes": 4402,
+      "sha256": "964b25f9f90911421df0b47ba31cf61673960d4c0e03b4fc91ec0db3d3b1fcfe"
+    },
+    {
+      "path": "security/staging/firestore.indexes.json",
+      "status": "modified",
+      "bytes": 6309,
+      "sha256": "2b4a6f078e1f171afdfe41bda74e9dadfbfe3823f9ce00f4636b17f411014924"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "status": "modified",
+      "bytes": 8419,
+      "sha256": "390ce6b61cf6a61f1a8fbe81a3df51107dfc351f0637472085108b19fe23c888"
+    },
+    {
+      "path": "tools/feature_completion_pass2_contract.test.cjs",
+      "status": "added",
+      "bytes": 3095,
+      "sha256": "d5c3a238eddf088ec3a3bf1e1cc6c7fc42c185d27ef2921f5169a035f042d222"
+    },
+    {
+      "path": "tools/ui_bilingual_coverage.json",
+      "status": "modified",
+      "bytes": 6592,
+      "sha256": "3ad7b2dfe133623ca8928f03d3a741757cdf8eacdac4ac0cb16f1d8b91c88587"
+    },
+    {
+      "path": "verification/feature_completion_pass2/admin_source_contracts.log",
+      "status": "added",
+      "bytes": 1006,
+      "sha256": "10040590b796c38d01f039d48325d8096aaac0803ab418e794d291d0a5084b6d"
+    },
+    {
+      "path": "verification/feature_completion_pass2/backend_syntax.log",
+      "status": "added",
+      "bytes": 2895,
+      "sha256": "2495a3c12b42aaf246cd933f9a53fc61fbe6384a7859bc6abd6a364b1d4a4bd2"
+    },
+    {
+      "path": "verification/feature_completion_pass2/backend_tests.log",
+      "status": "added",
+      "bytes": 66956,
+      "sha256": "a7ccb7e5e984d50945a470a0265ee381100fb544431a4af97887b146e04ee64e"
+    },
+    {
+      "path": "verification/feature_completion_pass2/callables.log",
+      "status": "added",
+      "bytes": 178,
+      "sha256": "d9fc7001f1537857bc1ebf30b2980c9ed471b257c4180f9bfa7ff10dfc0bb2d9"
+    },
+    {
+      "path": "verification/feature_completion_pass2/client_access.log",
+      "status": "added",
+      "bytes": 220,
+      "sha256": "ec7321a19b21317c0cf443a0c2513e1fba2abe4858f61d35a6fa56e220c6e36d"
+    },
+    {
+      "path": "verification/feature_completion_pass2/gradle_build_attempt.log",
+      "status": "added",
+      "bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/feature_completion_pass2/offline_security.log",
+      "status": "added",
+      "bytes": 6085,
+      "sha256": "2dd9b28a7168c512cdcb510ddb124e14393753e17519aaea17c56647cb71f481"
+    },
+    {
+      "path": "verification/feature_completion_pass2/source_contracts.log",
+      "status": "added",
+      "bytes": 4640,
+      "sha256": "698bcdf89aadc79368a73ff91eef6bcf525908583aab4dfff609e526346124fe"
+    },
+    {
+      "path": "verification/feature_completion_pass2/ui_separation.log",
+      "status": "added",
+      "bytes": 146,
+      "sha256": "664895a678a86b3d05497f633864e573ab14c4fa6c5bb749e8db626427faa89f"
+    }
+  ]
+}

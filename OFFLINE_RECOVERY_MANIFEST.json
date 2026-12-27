@@ -1,0 +1,219 @@
+{
+  "files": [
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/app/navigation/KmcNavigation.kt",
+      "original": "5DA9018E5DDDE75D8EB3498ACC61E98A6794055CBA259896F7A6083627B73451",
+      "updated": "33096BDF04FFBBC7BE4B14CA51B8FA4640EE40D8A24D1A3C6400BACB17A2E4F3"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/app/startup/KmcStartupGate.kt",
+      "original": "C11EADB58075EE252C31256640BE6BBA5052EE14102BFB74269E770B2A3FE65A",
+      "updated": "0D0D4B1DE54B00A59AFCC6574746520FBAD0C6E8E00E6E4B4233B4777EED89AF"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/app/startup/OfflineHomeLease.kt",
+      "original": "C95C13C1D013CD0C0B10E189DF3B88F4866AC0E4AAA89CC3973B0FC263068FA0",
+      "updated": "EF0CE5B2F2A500B0AA0DF0AC42F596FD292F3E363743441A58459FB4C9B510A3"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/app/startup/OfflineHomeLeaseStore.kt",
+      "original": "69EE3BF492F2B4D6B39C52F8E109DF4A44EFCFE92232B454C45059788764AA14",
+      "updated": "1E3E5092947DD59E3F5484D60F03195B5A95AF8C3B5D7833E13CE80C42C1CCBC"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Blood/BloodPhotoReference.kt",
+      "original": "A31434A4EC5E010A9F2AA02E9A870233C8D415BAC1580DA01EF06045C8D9085B",
+      "updated": "D053677A67BF0379F6CEC186906CEF34830EAA767F76A892B02601A26C839C74"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Blood/BloodPhotoRepository.kt",
+      "original": "E2CC00D3C85B8E2A76BA4D6180888EDCB486256AF576ECEA17A488EF86490DB3",
+      "updated": "C81C8C0E179BD6BFB602B6B0914207D765DF45C1841124D87083AF0C3899270C"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Blood/BloodRepository.kt",
+      "original": "BF50EA3646777B514479F0064D4A109DBB6E83EE2EC46CC949A80F08F244CCFC",
+      "updated": "985E1EF620BDB92AC12F16A6AF66AD8B1B41A9EEAF2171E1C27AA5A964C40D14"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Blood/BloodUi.kt",
+      "original": "741EF07E5B6AAE826F56CE92261DAAF4822D4746318388A234807C10DBD4D2FF",
+      "updated": "2E519737AFA62CA6B843AB2992ABE186A21EB8BBD5BBB3F1496701E833A346E1"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/CorporateCandidateCard.kt",
+      "original": "C59CC33FD0852B010AC4497854D3C7DA04A16EAD60C2C406A380A40CB7CFBFF3",
+      "updated": "AFAD2E1C9647F071B8E8CB29BE82FFD073D058B1F9E825B342CC913303BEF012"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/JobCandidateProfilePage.kt",
+      "original": "ADE8F62CAA89E91FE5BDF1DCA312AE8FEACAAA1EC7514190F10D521E031A1DE3",
+      "updated": "318C12B41ED7E06EA9A17EF2F88BEFC77F8A60842475F5FCB019A956BFFDAFD0"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/JobPhotoReference.kt",
+      "original": "B57D8FDA9AB2293D4195BB0BD1B28588C8265176288E1089B2D4C36E77AF6655",
+      "updated": "47572A117B0B807E02D34522A8641F875E4BBC5F4F8CDE58733156D25793CC99"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/matrimonial/MatrimonialPhotoReference.kt",
+      "original": "E2F02DCE894CF1B4A5D20546C14302F984929A112EE21EC29E235EAED9C73511",
+      "updated": "AE401B551C6B86B7D37F5558D6FFF95269A7941B6AD01CC6F461F8ED3629B80C"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/matrimonial/MatrimonialPhotoRepository.kt",
+      "original": "A416983212800410A074A099E941381EB2B9B684BB44BD9774FD0388E703144E",
+      "updated": "46F4EEFE8B139DC70A5ADE20C27CA4749732888C63475EB332200EF398D43FED"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/matrimonial/MatrimonialScreen.kt",
+      "original": "CBD68EBF6AE60862E9B603D9BB8AA16DC598187D8622D2E7DBE2839895377051",
+      "updated": "ED67E1EFD8089DB3317CC52E4C528FE75A21C5084B41EE869A5610300047F81E"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/matrimonial/matrimonialUI.kt",
+      "original": "083FA5A30E43D9776D99B85267C3B8492E3ED7BFDBB7DA006E82164362F0E272",
+      "updated": "31DF2CE76AF6800EA71BBBD243D94DBB120993FC8098A2FE7FE03E5A27C30C8D"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/common/media/ProfileImageLogic.kt",
+      "original": "C4023BF03A1540D5C769ADD4C10F175803821667B3B83FCC61FB87F01D569C95",
+      "updated": "FA12012DBA7ECA51DE23C728259D7B678C51F41327A678D64A0CCBA79A6D786A"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/main/controller/MemberProfileController.kt",
+      "original": "88347F80DBC6C0C9A256F9AC0EB5DD191C934223745434863F91D814AD601280",
+      "updated": "B08E3850E34C0FEDE4FEE7739EBF14F73F2C42957A57227531FC5E0B0FA3CC0D"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionDirectoryCache.kt",
+      "original": "1C275223A789A874099EBE22F50402D5E0F94FAAE4F8A7968EA0FE25DAEC1F2C",
+      "updated": "796B43626D1CDF9AA5E5AE88B6A6DCF1019A2721D380E2C398F45BA1D59A0744"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/shared/DirectoryNetworkReads.kt",
+      "original": "247D6A5B10A115722FBFA480A42EA4FCFC4BB60A37E80400C782C100D7C00586",
+      "updated": "00ADA5D32F02C93F4B51336EFD8855C7668A3690CEFB6424D23EC89B33C61512"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/shared/OfflineContactGrants.kt",
+      "original": null,
+      "updated": "98796792A2EA6CD4C3D6D374DE738E55B07175A1DCE4CE32F97FCB16D5E76E15"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/shared/OfflineContactPolicy.kt",
+      "original": null,
+      "updated": "E75FED3BDABD985D17141910B120FA3AB89CC06E87CF9854B2D6EFBBDA694C8C"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/shared/OfflineDirectoryContact.kt",
+      "original": null,
+      "updated": "F194DAB35A49C9AEE161E7133F6441BD0A2C80AE8B2CE6F87AC032F703F232F0"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/shared/OfflineDirectoryLoader.kt",
+      "original": "6FF3A31C25C4799A2379E415E87A537E602C07E4E0C8A15AE0178537B6297D5E",
+      "updated": "31DCE0B61AF5692A1953A6BF95A2B327EC92CACA9AE8DE28E53E7B93262BDDA8"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/shared/OfflineDirectoryPortrait.kt",
+      "original": "9382A42937289CD3061823EA4DE04D8BA96EE8DD89F73E0B19A486DC0D390DD5",
+      "updated": "8F120F1ED846EC850C0491427B61E5CC9F12A37FE7C56B8847EC74E9B0CDA3F9"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/shared/OfflinePortraitGrants.kt",
+      "original": "9CD30A72B37E48C5E1D3EF5C8030A86792F5FDC96FDA900C9FF1F77FC4941D3D",
+      "updated": "0BC374523F91B66B6AA033ED7E77C3DF0E03BBA8BE3258EDF233E1B4AC34B3BD"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/shared/PersistentPhotoFiles.kt",
+      "original": null,
+      "updated": "B322E5F7018BF57F6034C68E07275D9893410776D44D3C0AC95433318F47C43B"
+    },
+    {
+      "path": "app/src/main/res/xml/backup_rules.xml",
+      "original": "0863A55EC88B0CCBF746980F0FA1C58F74C98E45AEF2406E7D7D30C92DA898E6",
+      "updated": "53762B47E71D7068E5DA00CDE0F6A5F74098EB63A5D52063BB568D96D7098293"
+    },
+    {
+      "path": "app/src/main/res/xml/data_extraction_rules.xml",
+      "original": "677EEB7690083EE4B418248686AB7281A47686F02EDC200CF9891D569714EF57",
+      "updated": "D3D62141D41EFF8C537605F7AE0E344748721DD86C80E1DD544DD8A2F38C5CC5"
+    },
+    {
+      "path": "app/src/test/java/com/kutchmuslim/enterprise/app/startup/OfflineHomeLeaseTest.kt",
+      "original": "8C873DBBF2C981A35223DE5E21627FA8ED7C6926385E9E5DF71EE861FA8DE199",
+      "updated": "AE32195E6D1C1E84D90C1E6F0213031731753333E929E024681E094C4F9A87B3"
+    },
+    {
+      "path": "app/src/test/java/com/kutchmuslim/enterprise/features/shared/OfflineContactPolicyTest.kt",
+      "original": null,
+      "updated": "57D28DF47BDCBFBB1CA9CF6F8DEAE45DE8C63036D843E6D51287368DCB27E949"
+    },
+    {
+      "path": "app/src/test/java/com/kutchmuslim/enterprise/features/shared/PersistentPhotoFilesTest.kt",
+      "original": null,
+      "updated": "C45FF1C1B5D15BA8890E7285D8403D33548B6621718F01363C46365E3781485D"
+    },
+    {
+      "path": "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/MemberLoginRepository.kt",
+      "original": "F299BEDAE744175E7FFABC149A3EFAC0D05D3C0FF11055C5D83F206BC424FA10",
+      "updated": "7D732468E479B1A7D73438F5A85C89649AB7182BD86B199675AE1CF8A8EC82AD"
+    },
+    {
+      "path": "tools/flash_v50_startup.test.cjs",
+      "original": "C05EFBF689BBC2B5110AD4CB3FF93FC1528616D68C3059268C40B06C615D4E9F",
+      "updated": "3D5A45BF34F70A4AD384DCA757E48FD62FD3D55DD60C02DFDE1A2D45CBDAA374"
+    },
+    {
+      "path": "tools/flash_v611b_cached_home.test.cjs",
+      "original": "AA84D6F85AE7BE7C8D3C66E3FE7B9995EBBC9E6BF3B7A7C6D4E8E5BE81B5EAAF",
+      "updated": "337A1FCEE16009D269FDA744FFFE80FEB1CC861F699FDF4FB6B6FA9F70BEE2A8"
+    },
+    {
+      "path": "tools/jobs_warm_return_contract.test.cjs",
+      "original": "FF55260B194222D3EF9ACCE1716A2B326F7600FA5DBCA895662476CBD7F03982",
+      "updated": "B6CDE87FF7A0827E590782BEE93858FFAB0B5E99798259552CD64F3791EAA16A"
+    },
+    {
+      "path": "tools/kotlin/flash_v50_lease_checks.kt",
+      "original": "B675E41102A9803AC24D7894711894043238FD6ED8E45DBACBB4A29A568ADE74",
+      "updated": "DB40CCC630BB8EAECC876FDEAD99348745FAA073DE63F55226E7B5F17D3D09D3"
+    },
+    {
+      "path": "tools/offline_contact_contract.test.cjs",
+      "original": null,
+      "updated": "F577C7EAD4E4FE128A864EF97A106DEE767006B6E7E022544B6FB0187784DDC4"
+    },
+    {
+      "path": "tools/offline_recovery_contract.test.cjs",
+      "original": "7CEBE6B7935B56FBE45A8505C4A12023ECFCACDF46B3D8CD68AAECD90318EFD8",
+      "updated": "5D9B4A543A584293366E6A609A255B0F915B537A0600621FC4216DCEA8A14362"
+    },
+    {
+      "path": "tools/permanent_offline_contract.test.cjs",
+      "original": null,
+      "updated": "1EE0FAC2E36E120098C1366D99677624F88F4074E98436FCB3CE902919AC51DA"
+    },
+    {
+      "path": "tools/test_offline_contacts.ps1",
+      "original": null,
+      "updated": "FFB47D82262B5894EE1CBD6F003AA314A0083CF2BDFA4254C01762B590B9422C"
+    },
+    {
+      "path": "tools/v50_offline_contract.test.cjs",
+      "original": "6E3986E0622420F51C810B45508C975783EF1EEBDDDEA257ED4EA551435E2BD2",
+      "updated": "BEE8803D2F3DC0BF44546860D773C69F039A95858CC97DDDE559D9F1595D37D9"
+    },
+    {
+      "path": "tools/v51_photo_work_contract.test.cjs",
+      "original": "2BA3E19E51D99BF9D8ABD9058E8E1F973C5D1AAB5EBD8F33E7E18BC988A300C5",
+      "updated": "844A8D790643C04DCD690FBCA0651B244DAF153AD2D1EA82D6D93C8790E408B3"
+    },
+    {
+      "path": "tools/v52_repository_contract.test.cjs",
+      "original": "E952A454A4DCEF29587758780113D6134A034A4A47F698752207325DADF578E8",
+      "updated": "4B193AA612DF880BE6EF31075CD2BBDD6DEDB79507537ADBF67D2AEBB8082430"
+    }
+  ]
+}

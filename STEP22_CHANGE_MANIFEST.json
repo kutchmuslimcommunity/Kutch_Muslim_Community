@@ -1,0 +1,29 @@
+{
+  "milestone": 22,
+  "baseline": "KMC_Step21_COMPLETE_NATIVE_SOURCE_20261113.zip",
+  "date": "2026-11-13",
+  "changed_files": [
+    ".github/workflows/kmc-verification.yml",
+    "security/staging/storage.rules",
+    "security/staging/tests/storage.rules.test.cjs",
+    "security/staging/tests/offline.guard.test.cjs",
+    "tools/check_release_readiness.js",
+    "tools/verify_step15_windows.ps1",
+    "tools/step22_verification.test.cjs"
+  ],
+  "new_documentation": [
+    "STEP22_BUILD_EMULATOR_VERIFICATION_STATUS.md",
+    "KMC_CONTINUATION_HANDOFF_STEP22.md"
+  ],
+  "verification": {
+    "backend": 193,
+    "security_offline": 30,
+    "step22_regression": 6,
+    "toolchain": 9,
+    "callable_names": "25/25",
+    "kotlin_identity_smoke": 8,
+    "android_build": "blocked before compiler",
+    "firebase_emulator": "blocked; CLI absent",
+    "production_deploy": false
+  }
+}

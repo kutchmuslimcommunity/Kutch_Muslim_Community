@@ -1,0 +1,76 @@
+{
+  "base": "KMC_Step6_OTP_Activation_STAGING_SOURCE_20261112.zip",
+  "stage": "Step 7: staging only; do not deploy to live Firebase",
+  "files": [
+    {
+      "path": "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/RegistrationRepository.kt",
+      "bytes": 9619,
+      "sha256": "250efc824c575b8b332c9b156cab4515f12096617e1d3a35da0d9e2199d303d7"
+    },
+    {
+      "path": "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/CensusIntakeClient.kt",
+      "bytes": 5845,
+      "sha256": "3b51b269a58bb9bfcd5ad41603bf7daadbab736fe32dae4b5598adcf59e94051"
+    },
+    {
+      "path": "core/localization/src/main/res/values/strings_registration.xml",
+      "bytes": 8048,
+      "sha256": "325b73d4d703c390090d31492a805601b4df732506940cd7c2f8667fe208362e"
+    },
+    {
+      "path": "core/localization/src/main/res/values-gu/strings_registration.xml",
+      "bytes": 11730,
+      "sha256": "a39f4d71f1a9ee90002a8bc15a3fa2627af824bc1e21740e79c40b3b8d5c5114"
+    },
+    {
+      "path": "functions/index.js",
+      "bytes": 12447,
+      "sha256": "221db810ba6e665bbb29f9abdee2d69d6844de73632604caaeb2a87a6661776d"
+    },
+    {
+      "path": "functions/package.json",
+      "bytes": 1272,
+      "sha256": "0b6a1b43ac6c632fd384a70ce91d659097bca943f0c46f75765fc19c85da94ba"
+    },
+    {
+      "path": "functions/census_registration.js",
+      "bytes": 7662,
+      "sha256": "c78571b74e78664a1c54bfd135f3b129f7714c1fc175e6c8d570474a64ce975d"
+    },
+    {
+      "path": "functions/census_registration_policy.js",
+      "bytes": 7783,
+      "sha256": "1170ff70832a62f204a14be55381250823892fd2554f867a3404cb43fd0e4b41"
+    },
+    {
+      "path": "functions/census_registration_policy.test.js",
+      "bytes": 5358,
+      "sha256": "58396cf6a478f5ebd3af47223a14d20305ceabd105efb269e070278c7b1f178a"
+    },
+    {
+      "path": "functions/community_statistics.js",
+      "bytes": 7975,
+      "sha256": "9bd914fc8f141511b5b83e2e0ec519bb64518510b4feea782614c1808aed1580"
+    },
+    {
+      "path": "functions/community_statistics_sources.js",
+      "bytes": 1167,
+      "sha256": "bf545276e25355fa49e565720e2c5e2a1dd06f645e36a3bcc0079a862415828f"
+    },
+    {
+      "path": "functions/community_statistics_sources.test.js",
+      "bytes": 1325,
+      "sha256": "cf2763af128af1ebfd521b82448e5a0da871afa34d85e39ab71a30e4a938c7e8"
+    },
+    {
+      "path": "functions/backfill_community_statistics_v2.js",
+      "bytes": 5294,
+      "sha256": "db74b09581c5a2a85e2a9d507cfe94ea7da3973880702f3b48c39d317fdf10a4"
+    },
+    {
+      "path": "STEP7_CENSUS_FIRST_STATUS.md",
+      "bytes": 5782,
+      "sha256": "7aa1c5c540e3cbc8c5fd9b2c84805345debeb4166eb4c59ab4afd81551241991"
+    }
+  ]
+}

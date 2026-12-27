@@ -1,0 +1,234 @@
+{
+  "date": "2026-11-15",
+  "baseline": "KMC_COMMUNITY_POPULATION_PASS25_COMPLETE_SOURCE_20261115.zip",
+  "changed_files_excluding_manifest": [
+    {
+      "path": "KMC_APP_WIDE_RULES_AUDIT_PASS26_ALL_CHANGED_FILES_COPY_PASTE.md",
+      "status": "added",
+      "bytes": 148644,
+      "sha256": "05a1fbc7420acf93c55df286f329d590f22d69ceb825733146b1918efcaf5c09"
+    },
+    {
+      "path": "KMC_APP_WIDE_RULES_AUDIT_PASS26_HANDOFF.md",
+      "status": "added",
+      "bytes": 1590,
+      "sha256": "45c99cb00e0d099fceca4dc6c422b914db48b21dd44271a2e9eac62c52f4541a"
+    },
+    {
+      "path": "KMC_APP_WIDE_RULES_AUDIT_PASS26_MATRIX.json",
+      "status": "added",
+      "bytes": 9540,
+      "sha256": "d17d7ae83e9a0b14f49f83f6c12a76ebe0f00c00517dfe541368db04320ab501"
+    },
+    {
+      "path": "KMC_APP_WIDE_RULES_AUDIT_PASS26_REPORT.md",
+      "status": "added",
+      "bytes": 9646,
+      "sha256": "afa1990d054714abe1149c7da4b0c472ed27d2cd0c24650683f0c2acc26f24a0"
+    },
+    {
+      "path": "functions/admin_roles.js",
+      "status": "modified",
+      "bytes": 15914,
+      "sha256": "f0017de227141180bfb62158bb17358be9ac6f6ab0113cd7a0113b1be07ae987"
+    },
+    {
+      "path": "functions/admin_step_up_policy.js",
+      "status": "modified",
+      "bytes": 2231,
+      "sha256": "93e1bc7af56eeaa0db3e944adc113f55040e02f63e9cd7414f64b3ba1631679f"
+    },
+    {
+      "path": "functions/census_member_activation_policy.js",
+      "status": "modified",
+      "bytes": 6030,
+      "sha256": "315e82b9dcf1ee580d725e3016575833ab514d18ef1130e6e138d4cc6519ff32"
+    },
+    {
+      "path": "functions/community_statistics_policy.js",
+      "status": "modified",
+      "bytes": 10356,
+      "sha256": "a15b78a403136f210dfe20f54686f63958eee0fe13801105cea93ded49cc464f"
+    },
+    {
+      "path": "functions/leadership_publication.js",
+      "status": "modified",
+      "bytes": 7719,
+      "sha256": "8e571464f0704422bc0edf71a4c4021b8c4939a24d54cefb00db90d2f2867e3a"
+    },
+    {
+      "path": "functions/leadership_publication_policy.js",
+      "status": "modified",
+      "bytes": 4086,
+      "sha256": "2e75cc92f7dec728f25db5d2822cda7f212204c170d5da08f79732bf94dcaa12"
+    },
+    {
+      "path": "functions/member_activation_policy.js",
+      "status": "modified",
+      "bytes": 1456,
+      "sha256": "53df23c335eb434632dec694ec5249318dbbdf444d69c299fc424bf29d3adeb3"
+    },
+    {
+      "path": "functions/member_directory.js",
+      "status": "modified",
+      "bytes": 6926,
+      "sha256": "9b4b7d939686f45aed65b4b37460bd340b657a4698ec1f48a3bef08cf888d66a"
+    },
+    {
+      "path": "functions/member_directory_policy.js",
+      "status": "modified",
+      "bytes": 4729,
+      "sha256": "d696c66e73b18e7f811fca4c7d2c3376b6d66ef94cdf90593d3efbcd95572ba4"
+    },
+    {
+      "path": "functions/member_lifecycle_policy.js",
+      "status": "added",
+      "bytes": 1792,
+      "sha256": "216ed5b0e4549eaf45a86a131bb63a0f60157d1aac066dfe8cb96e87fe0391b5"
+    },
+    {
+      "path": "functions/member_lifecycle_policy.test.js",
+      "status": "added",
+      "bytes": 7593,
+      "sha256": "00804cc9307cf9c35a433e23465ecd99a37f2a51bdda280e4571294c985d2bec"
+    },
+    {
+      "path": "functions/member_privacy_policy.js",
+      "status": "modified",
+      "bytes": 2856,
+      "sha256": "06998187c2b70440a9854bd94ed413d499ecbe83cc28edff947c2a588aa3177d"
+    },
+    {
+      "path": "functions/member_sign_in_policy.js",
+      "status": "modified",
+      "bytes": 1053,
+      "sha256": "503a3fdd9a8385193e32fa42fd99be0498208973208040e6f33d151ecbd618b1"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "bytes": 5920,
+      "sha256": "a1cba600129ebab9d0a9b886754201978ef7d82285d7dee070caafffaf81e5e3"
+    },
+    {
+      "path": "functions/password_recovery_policy.js",
+      "status": "modified",
+      "bytes": 5399,
+      "sha256": "83b8de7e9c1da1ab523a30b80361d169f0d1ab131c7b889c3c12a891b27aa238"
+    },
+    {
+      "path": "functions/polls_policy.js",
+      "status": "modified",
+      "bytes": 8358,
+      "sha256": "7b490a05cadd170a9af0f2ed4cfeba3d61ce1f32b2a0bc9279ba4399fa20e9fd"
+    },
+    {
+      "path": "functions/public_listing_policy.js",
+      "status": "modified",
+      "bytes": 7296,
+      "sha256": "70d30a7cac6adbf3c8d8dc1550f867d80a0862e77f21bd9058a595de76bd9197"
+    },
+    {
+      "path": "functions/public_listings.js",
+      "status": "modified",
+      "bytes": 6010,
+      "sha256": "edc8ec6b11fd0b7e3a38481adf87d5a17419c3095aed8013b4a86ada726d6e72"
+    },
+    {
+      "path": "functions/specialized_contact_policy.js",
+      "status": "modified",
+      "bytes": 4642,
+      "sha256": "926305864dd4c2a232243d4e602a9a3a2069286575ef49765fa58113a2839761"
+    },
+    {
+      "path": "functions/specialized_directory.js",
+      "status": "modified",
+      "bytes": 5049,
+      "sha256": "a9da6dcc239c6077df2ce537c63dcedfd5ddf2fb6f8a5a53f5e75b1757667c23"
+    },
+    {
+      "path": "functions/specialized_projection.js",
+      "status": "modified",
+      "bytes": 4330,
+      "sha256": "d6a9e622a86b868470d0a1d958fc35ae893836cfa0e842cd4baa10dfb235b574"
+    },
+    {
+      "path": "functions/specialized_write_policy.js",
+      "status": "modified",
+      "bytes": 6838,
+      "sha256": "5b66b9757fcc4cef75f4aa71dd39ff0139c146c32ac9e5c6ac65f75a15e7cdc4"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "status": "modified",
+      "bytes": 11311,
+      "sha256": "ed6d31cd882396783769393bf4087a3c248dbb993de88f4e97d64be53d257354"
+    },
+    {
+      "path": "security/staging/storage.rules",
+      "status": "modified",
+      "bytes": 5303,
+      "sha256": "848a2d384f2a4a7745da504e6751df5e4d3e78dfe7234042de57246eb15f2778"
+    },
+    {
+      "path": "tools/app_wide_lifecycle_contract.test.cjs",
+      "status": "added",
+      "bytes": 3600,
+      "sha256": "b28f411c7cf6af89c7b32ed06e1dec624716f0dbc469a47e34fc6fcd76ebe8e7"
+    },
+    {
+      "path": "verification/app_wide_pass26/android.log",
+      "status": "added",
+      "bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/app_wide_pass26/backend_final.log",
+      "status": "added",
+      "bytes": 98470,
+      "sha256": "6d75e2d21409d9b44234f87f9c67ce936dc216b413e518149ea60b1b022a831e"
+    },
+    {
+      "path": "verification/app_wide_pass26/bilingual_final.log",
+      "status": "added",
+      "bytes": 3053,
+      "sha256": "826c06d11e0691892bd4642aed1047a547a134393fded2d6337deedc74e57a90"
+    },
+    {
+      "path": "verification/app_wide_pass26/callable_final.log",
+      "status": "added",
+      "bytes": 178,
+      "sha256": "9475d6abdf6c3be995979220584b4aa00cbaedd6b433571beb249f8c8793efb6"
+    },
+    {
+      "path": "verification/app_wide_pass26/security_final.log",
+      "status": "added",
+      "bytes": 6276,
+      "sha256": "05f993d83adfe724db7232b8a7277aae286854380087df91b3a4a0e6a9eae4e5"
+    },
+    {
+      "path": "verification/app_wide_pass26/source_final.log",
+      "status": "added",
+      "bytes": 42669,
+      "sha256": "fc124ee02970deaabd2446d458badd40c53fab941d72f8f1b20e1885a0ae5982"
+    },
+    {
+      "path": "verification/app_wide_pass26/syntax_final.log",
+      "status": "added",
+      "bytes": 4004,
+      "sha256": "1834f0355fbefa14c7ed802c3cfa7086ce3b389bae93241789229077baa7ef3b"
+    },
+    {
+      "path": "verification/app_wide_pass26/ui_final.log",
+      "status": "added",
+      "bytes": 146,
+      "sha256": "664895a678a86b3d05497f633864e573ab14c4fa6c5bb749e8db626427faa89f"
+    }
+  ],
+  "verified_tests": {
+    "backend": 506,
+    "security": 31,
+    "source": 204
+  },
+  "release_status": "NOT_PRODUCTION_READY"
+}

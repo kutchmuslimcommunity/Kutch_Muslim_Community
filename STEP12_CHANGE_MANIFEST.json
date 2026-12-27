@@ -1,0 +1,69 @@
+{
+  "step": 12,
+  "source_baseline": "KMC_Step11_COMPLETE_NATIVE_SOURCE_20261112.zip",
+  "verification": {
+    "backend_unit_tests": "105/105 passed",
+    "offline_rule_guard_tests": "12/12 passed",
+    "javascript_syntax": "passed",
+    "android_compilation": "NOT VERIFIED: Gradle distribution unavailable",
+    "firebase_emulator": "NOT VERIFIED: Firebase CLI unavailable",
+    "live_firebase": "NOT DEPLOYED"
+  },
+  "changed_files": [
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP12.md",
+      "sha256": "361c3f74360fa4398a70770e113ac89725d1f6d7feb7f2ba9c70c51a7eef7a5b",
+      "bytes": 9159
+    },
+    {
+      "path": "STEP12_PROFILE_SECURITY_STATUS.md",
+      "sha256": "56bac3a4941e246588c907102a76879da7c08d07624b0f3bbdd98408267d4511",
+      "bytes": 5959
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+      "sha256": "56ad6309e31354235ab3feed1e1603611b87395f5df42629822be020b4de4da0",
+      "bytes": 101175
+    },
+    {
+      "path": "functions/index.js",
+      "sha256": "efa1a89edb5dd39f511df462ccdd5e61a0795f41eb5d5ece855488fe6e28d956",
+      "bytes": 13767
+    },
+    {
+      "path": "functions/member_preferences.js",
+      "sha256": "291dab47e075c2ade96611fe1ad7cdd4d2cf6d6c83624b231b37e75324cbdb23",
+      "bytes": 2181
+    },
+    {
+      "path": "functions/member_preferences_policy.js",
+      "sha256": "236af65a46a943336edd45f3d89c27f4d5f3083e74eda561bba5456514648b9d",
+      "bytes": 1986
+    },
+    {
+      "path": "functions/member_preferences_policy.test.js",
+      "sha256": "749e267bda4e7a4ac608df41cd6de81d2631193fe482396190f99bb507934ffd",
+      "bytes": 3990
+    },
+    {
+      "path": "functions/package.json",
+      "sha256": "31803d7ba7c12da36674690b4947ec09f1590a683cfbf0b5687fee0be90f5d60",
+      "bytes": 1965
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "sha256": "04688ccf839471226fac1d95c030c11d6d9f39150635db1e6073042c2a942c9e",
+      "bytes": 7059
+    },
+    {
+      "path": "security/staging/tests/firestore.rules.test.cjs",
+      "sha256": "096d9e74151316ce8d8cbe3fbef9dec94fa8f5a1b36fcaa7b0526458f08e5761",
+      "bytes": 12124
+    },
+    {
+      "path": "security/staging/tests/offline.guard.test.cjs",
+      "sha256": "4ac920c675048c11de84e36135fc79200ebbdbb261f9d0276258830feaddf7f5",
+      "bytes": 4287
+    }
+  ]
+}

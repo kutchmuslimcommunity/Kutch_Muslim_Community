@@ -1,0 +1,7 @@
+
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path
+        name="registration_camera"
+        path="registration_camera/" />
+    <cache-path name="specialized_private" path="specialized_private/" />
+</paths>

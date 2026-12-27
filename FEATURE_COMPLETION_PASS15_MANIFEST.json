@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-14",
+  "baseline": "KMC_FEATURE_COMPLETION_PASS14_COMPLETE_SOURCE_20261114.zip",
+  "stage": "Feature Completion Pass 15",
+  "summary": "Stabilize private Career/Matrimonial contact history pagination under status updates",
+  "changes": [
+    {
+      "path": "functions/specialized_contact.js",
+      "status": "modified",
+      "size_bytes": 15623,
+      "sha256": "1c6e58deece88e1eebaf65a3f3a3218faffea03c4167d265d9346aae9e5dde37"
+    },
+    {
+      "path": "functions/specialized_contact_pagination.test.js",
+      "status": "modified",
+      "size_bytes": 8893,
+      "sha256": "470d49ef66e853ecce2bf7d0194aace0b4a0320ebfa6b14608d23ace36955da6"
+    },
+    {
+      "path": "security/staging/firestore.indexes.json",
+      "status": "modified",
+      "size_bytes": 8245,
+      "sha256": "e6d41cabf60c5231f460be6309f0b8de64fa7f77c92257eaa79c697d4a1f7a4c"
+    },
+    {
+      "path": "FIRESTORE_CONTACT_INDEXES_MERGE.json",
+      "status": "modified",
+      "size_bytes": 1507,
+      "sha256": "f63d467572583641c877bf7bd739f4b98249878c4c65216c91b0146cf965e03c"
+    },
+    {
+      "path": "tools/pass14_contact_pagination_contract.test.cjs",
+      "status": "modified",
+      "size_bytes": 2211,
+      "sha256": "53f4794caf4764c171097fdf579c10d8e9b5b8d15b329eb5344c4261c3168371"
+    },
+    {
+      "path": "FEATURE_COMPLETION_PASS15_STATUS.md",
+      "status": "added",
+      "size_bytes": 2828,
+      "sha256": "a22bfa5463d64f0b8e215fb221eba481368b2f648ef29dffa70adb76a02cd1a9"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS15_HANDOFF_20261114.md",
+      "status": "added",
+      "size_bytes": 1810,
+      "sha256": "2b33c08a49ae4a24ca743e53169e5d185204a10030973a05b79a89659af4d92c"
+    },
+    {
+      "path": "verification/feature-completion-pass15/backend_tests.log",
+      "status": "added",
+      "size_bytes": 80875,
+      "sha256": "65574ab49c2414a24dca54e2eec1dfc8bbec36889d6e9ebc0e0bad415cd6f087"
+    },
+    {
+      "path": "verification/feature-completion-pass15/callable_contract.log",
+      "status": "added",
+      "size_bytes": 178,
+      "sha256": "6f565643402e390fe9e647e29dde974b9e2276612b59cfbf63d890ccddf2ede4"
+    },
+    {
+      "path": "verification/feature-completion-pass15/gradle_build_attempt.log",
+      "status": "added",
+      "size_bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/feature-completion-pass15/js_syntax.log",
+      "status": "added",
+      "size_bytes": 3286,
+      "sha256": "1e7ecd3bbda00547aaf467282fb223645880ea251fbd4818d11850a187af4677"
+    },
+    {
+      "path": "verification/feature-completion-pass15/offline_security.log",
+      "status": "added",
+      "size_bytes": 6089,
+      "sha256": "132fe52bc39cea76669cd77073d98cd0f759e22098b759da37d5707d5913d241"
+    },
+    {
+      "path": "verification/feature-completion-pass15/source_contracts.log",
+      "status": "added",
+      "size_bytes": 28483,
+      "sha256": "352ff6a775048e80b9d88c6439a40f42917e9c8f2a93e76fb8e969503b1dfce9"
+    }
+  ]
+}

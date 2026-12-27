@@ -1,0 +1,28 @@
+package com.kutchmuslim.enterprise.app.navigation
+
+fun main() {
+    val feature = HomeScrollBookmark(2, 460, HomeAnchor(4, 180))
+    check(feature.restoreIndex == 4 && feature.restoreOffset == -180)
+    val clipped = HomeScrollBookmark(4, 50, HomeAnchor(4, -50))
+    check(clipped.restoreIndex == 4 && clipped.restoreOffset == 50)
+    val raw = HomeScrollBookmark(2, 122, null)
+    check(raw.restoreIndex == 2 && raw.restoreOffset == 122)
+    val session = HomeReturnBookmark()
+    check(session.consume(0) == null)
+    session.depart(feature)
+    val restore = checkNotNull(session.consume(100))
+    check(restore.bookmark == feature && session.consume(101) == null)
+    check(restore.canAdjust(100, false) && restore.canAdjust(1000, false))
+    check(!restore.canAdjust(1001, false))
+    val gesture = HomeScrollRestore(raw, 100)
+    gesture.cancel()
+    check(!gesture.canAdjust(101, false))
+    val scrolling = HomeScrollRestore(raw, 100)
+    check(!scrolling.canAdjust(110, true) && !scrolling.canAdjust(111, false))
+    val newSession = HomeReturnBookmark()
+    check(newSession.consume(120) == null)
+    session.depart(raw); session.depart(clipped)
+    check(session.consume(120)?.bookmark == clipped)
+    check(!HomeScrollRestore(raw, 200).canAdjust(199, false))
+    println("V54.1 bookmark, anchor conversion, scope and bounded user-input checks passed (12 checks)")
+}

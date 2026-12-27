@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-14",
+  "stage": "Feature Completion Pass 17",
+  "baseline": "KMC_FEATURE_COMPLETION_PASS16_COMPLETE_SOURCE_20261114.zip",
+  "summary": "Revocation of pending and approved specialized contact access after member/profile deletion",
+  "changed_source_count": 4,
+  "changes": [
+    {
+      "path": "functions/specialized_contact.js",
+      "status": "modified",
+      "size_bytes": 18563,
+      "sha256": "ef446f362b87346661551718f66c0bea2d19f083844f4eda2837ea4d3d671875"
+    },
+    {
+      "path": "functions/specialized_contact_revocation.test.js",
+      "status": "added",
+      "size_bytes": 8556,
+      "sha256": "3897584506c7551f3136970e878a873a19ddcf4b95e4e8db20ba02275e798a0e"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "size_bytes": 5119,
+      "sha256": "066bb3256571e055e599e9a23a792b1ac152c019f3eeca486d4495394159b69d"
+    },
+    {
+      "path": "tools/pass13_contact_security_contract.test.cjs",
+      "status": "modified",
+      "size_bytes": 4131,
+      "sha256": "1a180d54cf8494aed794ac22bfadccc0882eb17b225d9a5fa8ad2b415177c755"
+    }
+  ],
+  "verification": {
+    "backend_pass": 438,
+    "offline_security_pass": 31,
+    "source_contracts_pass": 140,
+    "local_callables_matched": "42/42",
+    "android_compilation": "NOT VERIFIED \u2014 Gradle download DNS failure"
+  }
+}

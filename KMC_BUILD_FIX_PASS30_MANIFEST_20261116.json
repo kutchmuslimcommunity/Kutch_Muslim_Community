@@ -1,0 +1,22 @@
+{
+  "baseline": "KMC_UI_ARCHITECTURE_PASS29_COMPLETE_SOURCE_20261115.zip",
+  "date": "2026-11-16",
+  "changed_file_count": 14,
+  "modified_paths": [
+    "gradle/libs.versions.toml",
+    "app/src/debug/java/com/kutchmuslim/enterprise/ui/previews/KmcFeatureUiPreviews.kt",
+    "app/src/debug/java/com/kutchmuslim/enterprise/ui/previews/KmcStep27UiPreviews.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcFirstLoginOtpDialog.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/home/NearbyMasjid.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfileRepository.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/publish/PublicationRepository.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionSubmissionRepository.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/settings/KmcSettingsScreen.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/registration/RegistrationUi.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationUi.kt",
+    "tools/feature_completion_pass2_contract.test.cjs",
+    "tools/step37_institution_review_contract.test.cjs"
+  ],
+  "test_result": "220 source-contract tests passed; complete Android compilation unverified"
+}

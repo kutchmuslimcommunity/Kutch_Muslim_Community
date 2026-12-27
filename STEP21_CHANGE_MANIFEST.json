@@ -1,0 +1,118 @@
+{
+  "step": 21,
+  "date": "2026-11-13",
+  "base": "KMC_Step20_COMPLETE_NATIVE_SOURCE_20261112.zip",
+  "changedFiles": [
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP21.md",
+      "sha256": "9605df02d161633a912e125a02f9343f1e21beb8e10e91083ae7f519ee2b9799"
+    },
+    {
+      "path": "STEP21_CHANGE_MANIFEST.json",
+      "sha256": "a6a5084a752df3ee176c10ac5a0878a45732de22eb10ef8846e0169a299ec9e5"
+    },
+    {
+      "path": "STEP21_PUBLICATION_REVIEW_STATUS.md",
+      "sha256": "068ae1797611efb49d9cbb4509569d92d11e21bc73d7d33d8673d62d5f6fee7a"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/content/KmcUpdatesScreen.kt",
+      "sha256": "d441bff9ab894d6c51fc055f230ec430242085414ddb83809440998a31b0dea6"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/publish/KmcPublicationReviewScreen.kt",
+      "sha256": "6c41aaa10c7a32bf194579f9e805669796756c4262da3c774dfb68c47b4f504b"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/publish/KmcPublishScreen.kt",
+      "sha256": "9ddcf236c5a7a529f13932534f4d7f30336f2cbea764ba23cc31d749c68d922a"
+    },
+    {
+      "path": "functions/community_publication.js",
+      "sha256": "592326f9fde44f64de5252cbb0c2dac892ec6c65296446f100e17e2b4c0cefcf"
+    },
+    {
+      "path": "functions/community_publication_policy.js",
+      "sha256": "64e209fe620904424d1a7e446130f4bd39b81a8e47e549bb7d8cb0a5c559db30"
+    },
+    {
+      "path": "functions/community_publication_policy.test.js",
+      "sha256": "5ca8242fdfefa712ee338946e30e107f8c4fdeac268c14846c53ecf260d3cf7d"
+    },
+    {
+      "path": "functions/index.js",
+      "sha256": "0beead12abefe1cee6d6b64de7fc5ffa04b4c188874147b0d7536d425ebd02f9"
+    },
+    {
+      "path": "functions/package.json",
+      "sha256": "48a29121e52e61b90af532f45c0b25bd80a2263eacd354cf60418d95afbead09"
+    },
+    {
+      "path": "functions/publication_review.js",
+      "sha256": "67d40a6838c9aa134df17bdee91f066fa7b93cba8c2f8af5e42f9703715e6ecc"
+    },
+    {
+      "path": "functions/publication_review_callable.test.js",
+      "sha256": "0a9bfe3f0a3456d682baf4f4cb56c506ad67db443468c5245477570f0abf94c4"
+    },
+    {
+      "path": "functions/publication_review_policy.js",
+      "sha256": "ad21492356b43fb52a4d53a4a5fb5dc27a47db9267bc4603338252b8ef5fea33"
+    },
+    {
+      "path": "functions/publication_review_policy.test.js",
+      "sha256": "d3177a5b9ad5c0cb48bc89049b91b7f468b146a949565402789c6862ba275007"
+    },
+    {
+      "path": "security/staging/firestore.indexes.json",
+      "sha256": "9f4aca19e12b1dc0079da95d6af3c05be9fe4f42ab9071c9175399f1e77f452d"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "sha256": "f61e580123a55f9c9f4addb045a17151d1b6837af2c7a3aac00362a101814ac7"
+    },
+    {
+      "path": "security/staging/tests/offline.guard.test.cjs",
+      "sha256": "dca91db7372ca407d8ffb6f16c52e11d294af688f4222db26c7ea9808d451c90"
+    },
+    {
+      "path": "verification/step21/backend_tests.log",
+      "sha256": "83ea9d6c37b5628d9c8040dc3c609840a8b2d98f45441feaea86f5c810eec71f"
+    },
+    {
+      "path": "verification/step21/callable_contract.log",
+      "sha256": "4ed4eaf3741f32fc0b2c2ea5a30d4fe54716e143763d900bf2bfc4933abff52a"
+    },
+    {
+      "path": "verification/step21/client_audit.log",
+      "sha256": "0c75fc48bbc89234903d70827fcb40c2d6d1394056a38b502a9d134b52eed0eb"
+    },
+    {
+      "path": "verification/step21/gradle_attempt.log",
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/step21/js_syntax.log",
+      "sha256": "127ce33f3d5bdfa819d8197842b623b43bbf709c1a4a64d122102b5c21f18243"
+    },
+    {
+      "path": "verification/step21/offline_security_tests.log",
+      "sha256": "36a521b3c2506b9900b47650dc1c74bf6ff44d23a886664b2a7f30de12ef4c6f"
+    },
+    {
+      "path": "verification/step21/release_readiness.log",
+      "sha256": "9b3f5335b59e37af0a29aa84c7a57ec11e259b243edb80985c6c8379bc7b1f82"
+    }
+  ],
+  "verification": {
+    "nodeBackend": "193/193 pass",
+    "offlineGuard": "29/29 pass",
+    "callableSymbols": "25/25 matched",
+    "javascriptSyntax": "pass",
+    "androidBuild": "BLOCKED Gradle download / UnknownHostException",
+    "firebaseEmulator": "not run",
+    "realDevice": "not run",
+    "firebaseDeployment": "not performed",
+    "release": "not ready"
+  }
+}

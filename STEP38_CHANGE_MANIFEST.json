@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-13",
+  "baseline": "Step 37 COMPLETE native source archive",
+  "stage": "Step 38",
+  "source_file_count_before": 598,
+  "source_file_count_after": 616,
+  "changed_file_count_excluding_manifest": 27,
+  "removed": [],
+  "changes": [
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP38.md",
+      "status": "added",
+      "size_bytes": 5456,
+      "sha256": "b8c52513cb3fa6f18a92e0d7b18b4b5204d6ae78dbdcdb95049192075a14f489"
+    },
+    {
+      "path": "KMC_Step38_ALL_CHANGED_FILES_COPY_PASTE_20261113.md",
+      "status": "added",
+      "size_bytes": 135948,
+      "sha256": "6a509da6ef54826b8b00275345a25c6fe73a67e30a1b27377fe0af1169414fc3"
+    },
+    {
+      "path": "STEP38_INSTITUTION_HISTORY_STATUS.md",
+      "status": "added",
+      "size_bytes": 4670,
+      "sha256": "3aaeb2cd24e9ce38af27bd7783444cac7889de998dbd4bdb2992e8877fb108fc"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionHistoryRepository.kt",
+      "status": "added",
+      "size_bytes": 2280,
+      "sha256": "90c61550fda6a539dadf4754b1f9bdbcfffbbb98c42abe1a79ed6545b6804b81"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionHistoryUi.kt",
+      "status": "added",
+      "size_bytes": 6776,
+      "sha256": "449a2e4476997b9db44e1ddd0688c2e0d42d6126928814c3fb40bb527060e1f4"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/KmcInstitutionHistoryScreen.kt",
+      "status": "added",
+      "size_bytes": 3998,
+      "sha256": "ba5a09caae787335ac0d5f9107fa33c1432c1e6ae54659205d09f5fe44069c10"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/KmcReligiousScreen.kt",
+      "status": "modified",
+      "size_bytes": 12118,
+      "sha256": "3c9e21eca5a2970012456edb582790b156c06e89c0fdcb52b3ce14d291df7277"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/ReligiousUi.kt",
+      "status": "modified",
+      "size_bytes": 14275,
+      "sha256": "13959bbf25c78e81dd33e3619fea6823264b80470712ca84f885a4bba0423c73"
+    },
+    {
+      "path": "functions/index.js",
+      "status": "modified",
+      "size_bytes": 17360,
+      "sha256": "2b70dfb319693c4d0caff01096b995c0d7216f40b0836be245c44dd1845312bb"
+    },
+    {
+      "path": "functions/institution_history_consent.test.js",
+      "status": "added",
+      "size_bytes": 11031,
+      "sha256": "92e3716c3dd4ffe977fd5299d16b1780b5b62cc93f3b95238a18e88e9effc9be"
+    },
+    {
+      "path": "functions/institution_policy.js",
+      "status": "modified",
+      "size_bytes": 12851,
+      "sha256": "683d8d031a707f81b9a82f255a00ce8f6601963e0fee1cd7af6464db45ff4cf5"
+    },
+    {
+      "path": "functions/institutions.js",
+      "status": "modified",
+      "size_bytes": 16513,
+      "sha256": "133c9d012ec1a74398a36657b72a74d871742a210e693c6f4af5d470af6ca3fa"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "size_bytes": 4281,
+      "sha256": "54df6f63515b947c66f5798e5c5e6022f0b17ae248c525c4cd3a5c3255ce3370"
+    },
+    {
+      "path": "security/staging/firestore.indexes.json",
+      "status": "modified",
+      "size_bytes": 4601,
+      "sha256": "882cbc49dd3539f832815e946b20ff1e2c5d304881faffb51e9918385864ce91"
+    },
+    {
+      "path": "tools/step37_institution_review_contract.test.cjs",
+      "status": "modified",
+      "size_bytes": 3952,
+      "sha256": "94bfe3c4a509a7944cbfa666a479bc0f92771e837a421c07f1be90cec8bc8c3c"
+    },
+    {
+      "path": "tools/step38_institution_history_contract.test.cjs",
+      "status": "added",
+      "size_bytes": 3162,
+      "sha256": "2528e4c7047e18171a8d62062396dff296aa4bebd012dbc856e7af0f76dc2176"
+    },
+    {
+      "path": "tools/ui_bilingual_coverage.json",
+      "status": "modified",
+      "size_bytes": 6293,
+      "sha256": "bdc68aa28b7037355850e103817d366685fd46d190338bace17d7df32d03dbb6"
+    },
+    {
+      "path": "tools/verify_step15_windows.ps1",
+      "status": "modified",
+      "size_bytes": 4642,
+      "sha256": "7ff07b6206dbb5925261c76fce2416328d515d4e196a3b08335f0150524e3496"
+    },
+    {
+      "path": "verification/step38/android_build_attempt.log",
+      "status": "added",
+      "size_bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/step38/backend_syntax.log",
+      "status": "added",
+      "size_bytes": 2793,
+      "sha256": "e48351eaf701994e4288610a13ed1a9f3a90cf2cac0ffddbebd160ae4590174b"
+    },
+    {
+      "path": "verification/step38/backend_tests.log",
+      "status": "added",
+      "size_bytes": 60563,
+      "sha256": "78293ef6116d1146ff3a2100dc320e78c7496d154951a57c51e679bd4c57be70"
+    },
+    {
+      "path": "verification/step38/callable_contract.log",
+      "status": "added",
+      "size_bytes": 178,
+      "sha256": "45d4e5b4af007916238fa07d8d06ec4ebb544bbdd7eb8640c4c7497833ebbcb3"
+    },
+    {
+      "path": "verification/step38/integration_static_tests.log",
+      "status": "added",
+      "size_bytes": 4096,
+      "sha256": "f01685397a269f13eaf27aeef1ce100bcee4f5628ff9239d89aa5854e2f5bda4"
+    },
+    {
+      "path": "verification/step38/security_tests.log",
+      "status": "added",
+      "size_bytes": 6087,
+      "sha256": "9dbbd2d34b24c91dadf9076dfb07d01e99a62299f208e8f9c7e3e2d6c77929d7"
+    },
+    {
+      "path": "verification/step38/step36_contract.log",
+      "status": "added",
+      "size_bytes": 670,
+      "sha256": "8dd0f66a41b65bb684165a80de4e7a277b637157a300e5364e724c9b4a20a353"
+    },
+    {
+      "path": "verification/step38/ui_contract_tests.log",
+      "status": "added",
+      "size_bytes": 3083,
+      "sha256": "2954d77d5aa2ed66dd502d543b37bd2d73ffe0aae4de89f0d849e3a1df09693a"
+    },
+    {
+      "path": "verification/step38/ui_coverage.log",
+      "status": "added",
+      "size_bytes": 2282,
+      "sha256": "a0588c49248f5bd2111244f5400eea7d8c0b3f8cefdaf3ee48295f42e1628820"
+    }
+  ],
+  "verification": {
+    "node_backend_passed": 323,
+    "security_offline_passed": 30,
+    "ui_contract_passed": 15,
+    "android_compile": "BLOCKED_GRADLE_DOWNLOAD",
+    "release_status": "NOT_PRODUCTION_READY"
+  }
+}

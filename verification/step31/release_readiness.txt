@@ -1,0 +1,20 @@
+KMC 2.0 — Release readiness source gate
+
+SOURCE OK  AUTH-001  Census registration must not create a Firebase Auth account
+BLOCKED  AUTH-003  First-login OTP identity activation lacks end-to-end evidence
+         Basic census registration intentionally requires no OTP. Before release, verify first-login SMS OTP, atomic Member ID ownership, same UID activation and subsequent Member ID/password login on an isolated staging backend and real device.
+BLOCKED  AUTH-002  Password recovery is disabled
+         Do not flip the lock until OTP ownership and the complete recovery workflow pass staging tests.
+BLOCKED  SEC-001  App Check disabled in server callables
+         Register Android debug and Play Integrity providers, test, then enforce App Check in callables.
+BLOCKED  SEC-002  Staging security rules are not a verified production ruleset
+         The staging rules live under security/staging/. Reconcile with the actual deployed rules, then pass real Firestore/Storage Emulator permission tests before a controlled production deployment.
+SOURCE OK  SEC-003  Member data backups/transfer not explicitly excluded
+BLOCKED  DEPLOY-001  Staging Firebase project not configured
+         Create a separate Firebase staging project and record its alias; never deploy a trial to live.
+BLOCKED  BUILD-001  Release code optimization disabled
+         Configure R8/keep rules and verify a minified release on devices.
+SOURCE OK  HOME-001  Home statistics uses legacy fallback
+
+6 source or verification release blocker(s); 3 checks passed.
+Not covered: actual Firebase deployment, permission tests, full Android build, security audit or real-device QA.

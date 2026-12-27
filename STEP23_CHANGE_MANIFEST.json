@@ -1,0 +1,40 @@
+{
+  "step": 23,
+  "date": "2026-11-13",
+  "base": "KMC_Step22_COMPLETE_NATIVE_SOURCE_20261113.zip",
+  "description": "Verified first-login OTP retry and Windows offline Gradle helper",
+  "changed_source_files": [
+    {
+      "path": "functions/census_member_activation_policy.js",
+      "sha256": "5dbf7bb62c6b654a83390ea3fd99938e84cf77ad811cc7a30736f7c498bc9cdc"
+    },
+    {
+      "path": "functions/census_member_activation_policy.test.js",
+      "sha256": "e11cb228b4bba534ff0ac456c13c79929c4f7860200ccfa6893c84b360a5dddd"
+    },
+    {
+      "path": "functions/census_member_activation_callable.test.js",
+      "sha256": "e459169f05ddb7dae9113b20444861f3170eb110dfb025ab2aa6c15bb9d1906c"
+    },
+    {
+      "path": "functions/package.json",
+      "sha256": "ef01bde9d717694818ad851e080ff334051a878f4749b28ab62ed3bddaef383a"
+    },
+    {
+      "path": "tools/verify_step23_windows.ps1",
+      "sha256": "3bd94644546967f4b8bee62bac4cec384fa0ef8083f1285ab02b99096c168c5c"
+    }
+  ],
+  "new_documents": [
+    "STEP23_ACTIVATION_RETRY_STATUS.md",
+    "KMC_CONTINUATION_HANDOFF_STEP23.md"
+  ],
+  "verification": {
+    "backend": 202,
+    "security": 30,
+    "callable_names": "25/25",
+    "android_build": "blocked DNS before compilation",
+    "emulator": "not run"
+  },
+  "production_deploy": "none"
+}

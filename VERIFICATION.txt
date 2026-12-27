@@ -1,0 +1,38 @@
+Host Kotlin: 26/26 assertions passed.
+Source tests (baseline): 324/357 passed; 33 failed.
+Source tests (updated): # tests 367, # pass 334, # fail 33, # cancelled 0
+Unchanged failed test names:
+AGP release optimization enabled; all 18 optimized artwork IDs retained
+Career and Matrimonial directories offer real filters, clear and contact request history
+Career owner drafts are accepted locally without bypassing server publication eligibility
+Dependent conditional validation and catalog synchronization remain in coordinator
+Family graph UI preserves permission boundaries and interactive selection
+Form preserves original registration fields and conditional family fields
+Help state is keyed by current verified member
+Home and approved auth/profile/registration still have their original source files
+Institution UI retains all three tabs, reviewer/history, refresh, and approved-only notice
+Jobs page has working empty-state actions
+Registration screen still retains census submission and private member lookup
+Step 20 migrated known forbidden client collection queries to reviewed callables
+Trust page is a real paginated callable directory, not a placeholder
+all converted repositories remain free of composable visual widgets
+benchmark configuration is opt-in and never uses debug App Check
+career detail reuses supplied photo authorization instead of signing again
+directory layout and private thumbnail rendering delegate network operations
+directory shows reviewer action only for verified custom claim
+eight personal and family-name inputs reuse the isolated bilingual widget
+first four authorized photos prewarm without blocking list rendering; shared locks deduplicate downloads
+history reachable from existing institution directory
+home greeting displays stored bilingual value or legacy fallback
+institution screen fetches selected category and separate totals, not all categories concurrently
+jobs and matrimonial caches are independent and old matrimonial signature remains compatible
+member data keeps the original and saves bilingual data privately
+startup no longer initializes isolated apps; App Check remains before work
+tools/flash_integration.test.cjs
+tools/pass10_private_media_contract.test.cjs
+tools/pass29_final_boundaries_contract.test.cjs
+tools/pass7_profile_chrome_contract.test.cjs
+tools/pass8_member_profile_repository_contract.test.cjs
+tools/pass9_profile_validation_contract.test.cjs
+updated screen coordinators no longer call Firebase directly
+Android compile and device run: NOT RUN.

@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-14",
+  "stage": "Feature Completion Pass 5",
+  "baseline": "Feature Completion Pass 4",
+  "source_files_changed": [
+    "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcPasswordRecoveryScreen.kt",
+    "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/PasswordRecoveryRepository.kt",
+    "core/localization/src/main/res/values/strings_recovery_v2.xml",
+    "core/localization/src/main/res/values-gu/strings_recovery_v2.xml",
+    "functions/index.js",
+    "functions/package.json",
+    "functions/password_recovery_policy.js",
+    "functions/password_recovery_policy.test.js",
+    "tools/pass5_recovery_contract.test.cjs"
+  ],
+  "changes_excluding_this_manifest": {
+    "FEATURE_COMPLETION_PASS5_STATUS.md": {
+      "status": "added",
+      "bytes": 5235,
+      "sha256": "a284f682325082c886097968494bdfc4bc555626821e06b2c3792707fb1e11f3"
+    },
+    "KMC_FEATURE_COMPLETION_PASS5_CHANGED_FILES_COPY_PASTE_20261114.md": {
+      "status": "added",
+      "bytes": 64807,
+      "sha256": "671929873eaad9b6fe22c816f5d41ed27112c0b77eb4c7eeb2e269fdbbdfd94f"
+    },
+    "KMC_FEATURE_COMPLETION_PASS5_HANDOFF_20261114.md": {
+      "status": "added",
+      "bytes": 2409,
+      "sha256": "56834c80ef698eeb0eac52d58784ca850570d57c78b8009015de48b284ced126"
+    },
+    "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcPasswordRecoveryScreen.kt": {
+      "status": "modified",
+      "bytes": 18655,
+      "sha256": "4ccbee88e706dbff005b2e772fb75921a3b6bb1b791cbe3201337ee15a585323"
+    },
+    "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/PasswordRecoveryRepository.kt": {
+      "status": "modified",
+      "bytes": 7177,
+      "sha256": "9ad1ff29edaf07a07e5d92006b724da489302a1546a49d2576fb1ead0993235f"
+    },
+    "core/localization/src/main/res/values/strings_recovery_v2.xml": {
+      "status": "modified",
+      "bytes": 1179,
+      "sha256": "837e818deead74df54d22ac8ad66f633e10890e59959ea67939a974920d9ef7f"
+    },
+    "core/localization/src/main/res/values-gu/strings_recovery_v2.xml": {
+      "status": "modified",
+      "bytes": 2005,
+      "sha256": "666c1431e5e0237f9d51eb2cdffcecb7048feb9c5fb26d84098f6cc1427bbf1f"
+    },
+    "functions/index.js": {
+      "status": "modified",
+      "bytes": 17878,
+      "sha256": "da8af4bc7259d365b213836a5fe8eae4d4f2521cd958680a0c983655a1c56844"
+    },
+    "functions/package.json": {
+      "status": "modified",
+      "bytes": 4758,
+      "sha256": "5ba0774166678f1243fb46edbaa3de409aeac57c55ecde600fbd9c0cbe5a20ad"
+    },
+    "functions/password_recovery_policy.js": {
+      "status": "added",
+      "bytes": 4125,
+      "sha256": "cd2b7f34eb40e276ab4cd91de9fa48d0a8b74d5fb2c13249f913846d416d0ba4"
+    },
+    "functions/password_recovery_policy.test.js": {
+      "status": "added",
+      "bytes": 5213,
+      "sha256": "cb4de908b2499ed994352b34d6dd08f634800f441987a90b9613f089ac1f3051"
+    },
+    "tools/pass5_recovery_contract.test.cjs": {
+      "status": "added",
+      "bytes": 2913,
+      "sha256": "81553731f4d34be6149b9b4b156dd353875ce495f01ab7afa1253e25be54131f"
+    },
+    "verification/feature-completion-pass5/android_build_attempt.log": {
+      "status": "added",
+      "bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    "verification/feature-completion-pass5/backend_tests.log": {
+      "status": "added",
+      "bytes": 74963,
+      "sha256": "673a9697083aff56737960daa7c38067a4f2d7e80c6ca5aeb48ddfd7d2feb01c"
+    },
+    "verification/feature-completion-pass5/offline_security.log": {
+      "status": "added",
+      "bytes": 6085,
+      "sha256": "9d3d9d8732269cfe75b23313b252ca1a3cfc9324bf49bebe6386a5f1f1e3de80"
+    },
+    "verification/feature-completion-pass5/recovery_contract.log": {
+      "status": "added",
+      "bytes": 1071,
+      "sha256": "dfcc398b6d450aa5f1c62d741b08ead34853d5f1c3ea0dfc590fb5b1902f3563"
+    },
+    "verification/feature-completion-pass5/recovery_ui_static.log": {
+      "status": "added",
+      "bytes": 1108,
+      "sha256": "fd89e41b7002a04436bc014cfdb4dff08096359ab20316deaffa9306a7424784"
+    },
+    "verification/feature-completion-pass5/syntax_checks.log": {
+      "status": "added",
+      "bytes": 3183,
+      "sha256": "4445892f43179480a9368952574377c7e66071fe26866391ab9da17da712f145"
+    }
+  },
+  "removed": [],
+  "verification_note": "Android/Firebase integration and phone OTP not verified"
+}

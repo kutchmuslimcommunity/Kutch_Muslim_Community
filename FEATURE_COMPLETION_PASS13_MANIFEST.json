@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-14",
+  "stage": "Feature Completion Pass 13",
+  "baseline": "Pass 12 complete source",
+  "changed_source_config_count": 8,
+  "files": [
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/directory/SpecializedContactUi.kt",
+      "status": "modified",
+      "size_bytes": 14633,
+      "sha256": "1abef343af543fb680e9396092f118e701c891df9214ccb21a62e6cb95cd018f"
+    },
+    {
+      "path": "functions/specialized_contact.js",
+      "status": "modified",
+      "size_bytes": 14385,
+      "sha256": "692c42563710c0d4ddd81906b5f130ae7eb4a4bf3cde64a0caffcaa18f62969d"
+    },
+    {
+      "path": "functions/specialized_contact_policy.js",
+      "status": "modified",
+      "size_bytes": 4119,
+      "sha256": "bc1f88ffd7b72e26b18a0e0be028afcccb5ea3472f4db46f0b733b3e228993e5"
+    },
+    {
+      "path": "functions/specialized_contact_policy.test.js",
+      "status": "modified",
+      "size_bytes": 8045,
+      "sha256": "9aad849851e4cc59965dc5d249233ee098ee909696af56c9d50f5fa46107d07d"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "status": "modified",
+      "size_bytes": 9425,
+      "sha256": "2d274b8e24f52ff2b7ee965ceb5f8a41d794ac46b5674a38e11ebfd9bc6f8c6e"
+    },
+    {
+      "path": "security/staging/firestore.indexes.json",
+      "status": "modified",
+      "size_bytes": 7291,
+      "sha256": "0190856c28ce3fca0896d4afe121e17ceba41e997d5e38175806474a829957c3"
+    },
+    {
+      "path": "FIRESTORE_CONTACT_INDEXES_MERGE.json",
+      "status": "modified",
+      "size_bytes": 1507,
+      "sha256": "712b12101b653fee1d9d25dc729f4333d3a07785a0b83ba7c276fa0bcbe1d3ff"
+    },
+    {
+      "path": "tools/pass13_contact_security_contract.test.cjs",
+      "status": "added",
+      "size_bytes": 3939,
+      "sha256": "ee2da7fac8005ea08375f7c127b8abd9027fe952da8dd8563049937108e32ae0"
+    }
+  ],
+  "tests": {
+    "backend_passed": 414,
+    "security_offline_passed": 30,
+    "source_contracts_passed": 133
+  },
+  "android_build_verified": false,
+  "firebase_staging_verified": false
+}

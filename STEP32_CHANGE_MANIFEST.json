@@ -1,0 +1,37 @@
+{
+  "step": 32,
+  "baseline": "KMC_Step31_COMPLETE_NATIVE_SOURCE_20261113.zip",
+  "changed": [
+    "KMC_CONTINUATION_HANDOFF_STEP32.md",
+    "STEP32_BILINGUAL_PROFILE_STATUS.md",
+    "STEP32_CHANGE_MANIFEST.json",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/BilingualProfileInput.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/BilingualProfilePreview.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/ProfileBilingualFields.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedProfileContent.kt",
+    "core/common/src/main/java/com/kutchmuslim/enterprise/core/common/bilingual/BilingualText.kt",
+    "functions/package.json",
+    "functions/profile_bilingual_callable.test.js",
+    "functions/profile_bilingual_save.test.js",
+    "functions/profile_save.js",
+    "functions/profile_save_policy.js",
+    "tools/step32_bilingual_model_checks.kt",
+    "verification/step32/backend_tests.log",
+    "verification/step32/syntax_checks.log"
+  ],
+  "unchanged_previous_files": 494,
+  "previous_file_count": 500,
+  "new_file_count": 511,
+  "tests": {
+    "backend": 253,
+    "profile_policy_new": 14,
+    "callable_new": 3,
+    "kotlin_contracts": 13,
+    "static_source_assertions": 12
+  },
+  "release_ready": false,
+  "android_build_verified": false,
+  "emulator_verified": false,
+  "production_deployed": false
+}

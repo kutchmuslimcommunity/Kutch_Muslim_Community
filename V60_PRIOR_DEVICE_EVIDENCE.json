@@ -1,0 +1,26 @@
+{
+  "source": "V59-20261206-201836-98c10331.zip",
+  "metrics": {
+    "stage_seconds": 2219.4,
+    "navigation_entry_median_ms": 55.5,
+    "home_return_median_ms": 65.5,
+    "home_scroll_exact_count": 8,
+    "startup_home_ms": [
+      3869,
+      1050,
+      1007
+    ],
+    "network_starts": 31,
+    "network_successes": 23,
+    "network_failures": 8,
+    "decoded_hits": 22,
+    "scroll_moved": 24,
+    "frames": 2274,
+    "janky_frames": 0,
+    "peak_pss_mib": 188.9,
+    "search_samples": 32,
+    "photo_signed_attempts": 0,
+    "photo_inline_attempts": 0
+  },
+  "limitations": "Historical V59 observations, no new device benchmark; raw exact-scroll label and other statuses preserved in child reports. Metrics are not screen render, full functional or energy certification."
+}

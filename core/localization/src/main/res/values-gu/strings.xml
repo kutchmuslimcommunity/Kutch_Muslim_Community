@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="kmc_app_name">કચ્છ મુસ્લિમ સમાજ</string>
+    <string name="kmc_welcome">કચ્છ મુસ્લિમ સમાજમાં આપનું સ્વાગત છે</string>
+    <string name="kmc_enterprise">એન્ટરપ્રાઇઝ એન્ડ્રોઇડ એપ્લિકેશન</string>
+    <string name="kmc_design_connected">ડિઝાઇન સિસ્ટમ જોડાઈ ગઈ છે</string>
+
+    <string name="kmc_login">લોગિન</string>
+    <string name="kmc_register">નોંધણી કરો</string>
+    <string name="kmc_forgot_password">પાસવર્ડ ભૂલી ગયા છો?</string>
+    <string name="kmc_member_id">મેમ્બર ID</string>
+    <string name="kmc_password">પાસવર્ડ</string>
+
+    <string name="kmc_home">હોમ</string>
+    <string name="kmc_profile">મારી પ્રોફાઇલ</string>
+    <string name="kmc_jobs">નોકરીઓ</string>
+    <string name="kmc_matrimonial">લગ્ન સંબંધ</string>
+    <string name="kmc_family_tree">વંશવૃક્ષ</string>
+    <string name="kmc_help">મદદ</string>
+    <string name="kmc_publish">પ્રકાશિત કરો</string>
+    <string name="kmc_masjid">મસ્જિદ અને મદરેસા</string>
+    <string name="kmc_members">સભ્યો</string>
+    <string name="kmc_safety">સુરક્ષા</string>
+    <string name="kmc_settings">સેટિંગ્સ</string>
+
+    <string name="kmc_save">સાચવો</string>
+    <string name="kmc_cancel">રદ કરો</string>
+    <string name="kmc_back">પાછળ</string>
+    <string name="kmc_next">આગળ</string>
+    <string name="kmc_submit">સબમિટ કરો</string>
+    <string name="kmc_search">શોધો</string>
+    <string name="kmc_retry">ફરી પ્રયાસ કરો</string>
+    <string name="kmc_loading">લોડ થઈ રહ્યું છે…</string>
+    <string name="kmc_no_data">કોઈ માહિતી ઉપલબ્ધ નથી</string>
+    <string name="kmc_offline">તમે ઑફલાઇન છો</string>
+    <string name="kmc_logout">લોગઆઉટ</string>
+
+    <string name="kmc_test_button">એન્ટરપ્રાઇઝ બટન ચકાસો</string>
+    <string name="kmc_button_count">બટન દબાવ્યું: %1$d</string>
+
+    <string name="kmc_navigation_demo">આ ફક્ત નેવિગેશનનું પૂર્વદર્શન છે. વાસ્તવિક સુવિધાઓ આગળના તબક્કામાં જોડાશે.</string>
+    <string name="kmc_demo_home">ડેમો હોમ ખોલો (માત્ર ડિબગ)</string>
+
+    <string name="kmc_cache_demo_title">ઓફલાઇન ડેટાબેઝ પરીક્ષણ</string>
+    <string name="kmc_cache_demo_description">સ્થાનિક નમૂના આ ફોનમાં સાચવાય છે. ક્લાઉડ સિંક માટે અલગ પરીક્ષણ કલેક્શન વપરાય છે.</string>
+    <string name="kmc_cache_count">સાચવેલા નમૂના: %1$d</string>
+    <string name="kmc_cache_add">ઓફલાઇન નમૂનો ઉમેરો</string>
+    <string name="kmc_cache_update">છેલ્લો નમૂનો અપડેટ કરો</string>
+    <string name="kmc_cache_sample_title">નમૂના અપડેટ</string>
+    <string name="kmc_cache_sample_summary">આ ફોનમાં માહિતી સાચવવામાં આવી છે.</string>
+    <string name="kmc_cache_updated_prefix">ફોનમાં અપડેટનો સમય</string>
+    <string name="kmc_cache_empty">હજી કોઈ ઓફલાઇન નમૂનો સાચવેલો નથી.</string>
+    <string name="kmc_cache_error">સ્થાનિક ડેટાબેઝમાં પ્રક્રિયા નિષ્ફળ ગઈ.</string>
+
+    <string name="kmc_cloud_section_title">ફાયરબેઝ રિયલ-ટાઇમ સિંક</string>
+    <string name="kmc_cloud_signin">સભ્ય લોગિનની રાહ જોવાઈ રહી છે. ક્લાઉડ સિંક બંધ છે.</string>
+    <string name="kmc_cloud_connecting">ફાયરબેઝ સાથે જોડાઈ રહ્યું છે…</string>
+    <string name="kmc_cloud_cached">સાચવેલી ક્લાઉડ માહિતી દેખાડવામાં આવી રહી છે. નવા અપડેટ તપાસી રહ્યા છીએ…</string>
+    <string name="kmc_cloud_live">લાઇવ સિંક જોડાઈ ગયું છે.</string>
+    <string name="kmc_cloud_denied">ક્લાઉડ ઍક્સેસની મંજૂરી નથી. લોગિન અને સુરક્ષા નિયમો તપાસો.</string>
+    <string name="kmc_cloud_error">સિંક થઈ શક્યું નથી. અગાઉ સાચવેલી માહિતી ઉપલબ્ધ છે.</string>
+    <string name="kmc_cloud_count">સાચવેલા ક્લાઉડ અપડેટ: %1$d</string>
+    <string name="kmc_cloud_empty">કોઈ મંજૂર થયેલા ક્લાઉડ અપડેટ ઉપલબ્ધ નથી.</string>
+
+    <string name="kmc_login_brand_name">કચ્છ મુસ્લિમ કમ્યુનિટી</string>
+    <string name="kmc_login_tagline">ચાલો સાથે મળીએ</string>
+    <string name="kmc_login_member_hint">આધાર કાર્ડના છેલ્લા 8 આંકડા નાખો</string>
+    <string name="kmc_login_sign_in">લોગિન કરો</string>
+    <string name="kmc_remember_me">મને યાદ રાખો</string>
+    <string name="kmc_show_password">પાસવર્ડ બતાવો</string>
+    <string name="kmc_hide_password">પાસવર્ડ છુપાવો</string>
+    <string name="kmc_login_new_member">શું તમે નવા મેમ્બર છો?</string>
+    <string name="kmc_login_register_here">અહીં રજીસ્ટ્રેશન કરો</string>
+    <string name="kmc_register_here">નવા સભ્ય છો? અહીં નોંધણી કરો</string>
+    <string name="kmc_login_help">લોગિનમાં તકલીફ હોય તો અહીં ક્લિક કરો</string>
+    <string name="kmc_login_help_unavailable">આ ફોનમાં ઇમેઇલ એપ ઉપલબ્ધ નથી.</string>
+    <string name="kmc_login_founder">સ્થાપક (ફાઉન્ડર): અમીરશા સૈયદ +91 9925500914</string>
+
+    <string name="kmc_login_invalid_member_id">મેમ્બર ID બરાબર 8 અંકની હોવી જોઈએ.</string>
+    <string name="kmc_login_empty_password">કૃપા કરીને પાસવર્ડ દાખલ કરો.</string>
+    <string name="kmc_login_invalid_credentials">મેમ્બર ID અથવા પાસવર્ડ ખોટો છે.</string>
+    <string name="kmc_login_disabled">આ ખાતું બંધ કરવામાં આવ્યું છે. મદદ માટે સંપર્ક કરો.</string>
+    <string name="kmc_login_throttled">ઘણા લોગિન પ્રયાસો થયા છે. થોડી વાર પછી ફરી પ્રયાસ કરો.</string>
+    <string name="kmc_login_network_error">ઇન્ટરનેટ કનેક્શન તપાસો.</string>
+    <string name="kmc_login_backend_missing">લૉગિન ચકાસણી સેવા સર્વર પર ઉપલબ્ધ નથી. સહાય મેળવો.</string>
+    <string name="kmc_login_activation_unavailable">પ્રથમ વાર ખાતું સક્રિય કરવાની સુવિધા આ સર્વર પર હજુ ચાલુ નથી.</string>
+    <string name="kmc_login_verification_rejected">સર્વરે સુરક્ષિત લૉગિન ચકાસણી નકારી છે. આ એપનું App Check ડિબગ ટોકન નોંધાવો અને Cloud Function લોગ તપાસો.</string>
+    <string name="kmc_login_profile_error">સભ્ય પ્રોફાઇલ ચકાસી શકાઈ નથી. કનેક્શન તપાસો અથવા મદદ મેળવો.</string>
+    <string name="kmc_login_generic_error">લોગિન થઈ શક્યું નથી. ફરી પ્રયાસ કરો.</string>
+    <string name="kmc_login_mfa_required">આ ખાતા માટે બીજા તબક્કાની ચકાસણી જરૂરી છે. MFA જોડાય ત્યાં સુધી જૂની એપ વાપરો.</string>
+
+</resources>

@@ -1,0 +1,5 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const p=require('./member_owner_leadership_policy');
+const d={samaj:p.AKHIL,level:'district',role:'President',taluka:'',cityVillage:''};
+test('supports multiple explicit scopes and members',()=>{assert.equal(p.parsePositions([d,{...d,role:'Member'},{...d,samaj:'Memon',level:'taluka',taluka:'Bhuj'}],'Memon').length,3);assert.ok(p.recordId('some-owner',d).length<=128);});
+test('rejects cross-samaj, duplicate, invalid locality and forged role',()=>{for(const x of [[{...d,samaj:'Other'}],[d,d],[{...d,level:'city',taluka:'Bhuj',cityVillage:'INVALID'}],[{...d,role:'Admin'}]])assert.equal(p.parsePositions(x,'Memon'),null);});
+test('withdraw all and account/scope isolation',()=>{assert.deepEqual(p.parsePositions([],'Memon'),[]);const owner={uid:'member123',memberId:'12345678',samaj:'Memon'};const row={...d,memberUid:owner.uid,memberId:owner.memberId,active:true};assert.ok(p.eligible(row,owner,owner.uid,d));assert.equal(p.eligible(row,owner,'other',d),false);assert.equal(p.eligible(row,owner,owner.uid,{...d,level:'taluka',taluka:'Bhuj'}),false);});

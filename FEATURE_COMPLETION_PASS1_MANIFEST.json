@@ -1,0 +1,237 @@
+{
+  "date": "2026-11-14",
+  "baseline": "Step 40 complete native source uploaded in this chat",
+  "milestone": "Required feature completion pass 1 (Trust, separate Lawyer/Legal, basic Settings)",
+  "baseline_files": 638,
+  "final_files": 652,
+  "changed": [
+    {
+      "path": ".github/workflows/kmc-verification.yml",
+      "status": "modified",
+      "size_bytes": 4948,
+      "sha256": "e90af59c60980c40180c8145e649bd7f3cd37b5c3a072c1bb64602ad9b91c126"
+    },
+    {
+      "path": "FEATURE_COMPLETION_PASS1_STATUS.md",
+      "status": "added",
+      "size_bytes": 6101,
+      "sha256": "0154a7ed646de17eec39a501374adda0bc9fd01b0dc52f2137c74adf2df2267b"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS1_HANDOFF_20261114.md",
+      "status": "added",
+      "size_bytes": 2483,
+      "sha256": "e0b4bebbe55041ce9c805006c8303626264d57789803834abaf5774c4ad35917"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/app/navigation/KmcNavigation.kt",
+      "status": "modified",
+      "size_bytes": 11773,
+      "sha256": "5e6653cac06868e5d4202bb2e234705b85a259ef659aeee12eaea2c7a9c8f1ed"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/HelpModels.kt",
+      "status": "modified",
+      "size_bytes": 3714,
+      "sha256": "af0abfdfe659aa7a68c915951e087c34ae301e907e9c281b77be9d17fa65e3a5"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt",
+      "status": "modified",
+      "size_bytes": 6675,
+      "sha256": "3fe385638b58d1c906627030b9c372ad291aac51574a384b67aa72336f274009"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/home/KmcHomeScreen.kt",
+      "status": "modified",
+      "size_bytes": 13238,
+      "sha256": "443439e0e887a4a8301c8a6c07e13217bab02f130f0b52f75d95a74254c181de"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionBilingualFields.kt",
+      "status": "modified",
+      "size_bytes": 1356,
+      "sha256": "56bdffba00f45366cf9d965dd910a85918056fdfea1fb3b125f348acd76152ac"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionHistoryUi.kt",
+      "status": "modified",
+      "size_bytes": 7510,
+      "sha256": "2f1f0002b78d6d0f0627e6891982dc5a138ac0e62f726bd90374db1813ce8397"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionReviewUi.kt",
+      "status": "modified",
+      "size_bytes": 10565,
+      "sha256": "8e0b6f6b3699a0d3e6418adf4edda3b5c1b34bd4282388bf56bf5059f711fbff"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/KmcInstitutionHistoryScreen.kt",
+      "status": "modified",
+      "size_bytes": 4023,
+      "sha256": "e8437a512a65ad630389e830a39f5be37b87e04b8265efe5edc4334b6d3ccebb"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/KmcInstitutionReviewScreen.kt",
+      "status": "modified",
+      "size_bytes": 3322,
+      "sha256": "8b312c1c3bc3580089bdb1d3632d5faca8f548c6c6b9ef7f065598fda633bc91"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/KmcReligiousScreen.kt",
+      "status": "modified",
+      "size_bytes": 12313,
+      "sha256": "e732c1a55aee3321a0e22024a6a1d4a141e79d960eaee49da4f190a2fd23fbe0"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/ReligiousData.kt",
+      "status": "modified",
+      "size_bytes": 4921,
+      "sha256": "84747827249a8e7a774e23eb04affb9e265163cd2c2a5680b7f53e62ea979d24"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/ReligiousUi.kt",
+      "status": "modified",
+      "size_bytes": 15419,
+      "sha256": "d414ef77f7b7a297e0720470ff457540b1923e7925df08d90e1ba9f693b01dad"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/settings/KmcSettingsScreen.kt",
+      "status": "added",
+      "size_bytes": 2085,
+      "sha256": "49ee06337951b5c96a9df65bca20160703f71f75df654991372479c406b093d0"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/settings/SettingsUi.kt",
+      "status": "added",
+      "size_bytes": 4751,
+      "sha256": "5047fe3c49fadd69003abd919d91f51f29e5ec2c8cbbcd787259e67ea9bf637c"
+    },
+    {
+      "path": "app/src/test/java/com/kutchmuslim/enterprise/features/help/HelpSectionTest.kt",
+      "status": "modified",
+      "size_bytes": 930,
+      "sha256": "3fcc76cd4337db03b2aa7dbc065745094e2c875665179275abae23aef290f32f"
+    },
+    {
+      "path": "functions/institution_history_consent.test.js",
+      "status": "modified",
+      "size_bytes": 12373,
+      "sha256": "20ed03cb306acaedfbff3318698583d471bbe673671f070489434a1f9eacbab3"
+    },
+    {
+      "path": "functions/institution_policy.js",
+      "status": "modified",
+      "size_bytes": 13254,
+      "sha256": "24dd9b77ab3d15463c8f5b5e9c128b1873f38c3fd67dd78b292a9115cbf6c556"
+    },
+    {
+      "path": "functions/institution_policy.test.js",
+      "status": "modified",
+      "size_bytes": 7598,
+      "sha256": "7184ca25c9273e59949741d36e131193a6215a17ccfde3a18c201ce355fd3cbf"
+    },
+    {
+      "path": "functions/institutions_callable.test.js",
+      "status": "modified",
+      "size_bytes": 16277,
+      "sha256": "47c68f202ad51dd2e66b490a10956bfc46c80404a3cf8821c90d69fd2f1ee9cc"
+    },
+    {
+      "path": "functions/public_listing_policy.js",
+      "status": "modified",
+      "size_bytes": 7203,
+      "sha256": "210a93492842dc839fa3d931be40ada64e7e757b1638ff7afc1b797b4bc8afc5"
+    },
+    {
+      "path": "functions/public_listing_policy.test.js",
+      "status": "modified",
+      "size_bytes": 6995,
+      "sha256": "aac6b0d4bf0e67a055506f2696ab4965b349e50cac14002d6000f48f2773f972"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "status": "modified",
+      "size_bytes": 8260,
+      "sha256": "970e8390e3bf273cea598e650c15f44f7e1cd414c8f87913e270583f20eaa8e3"
+    },
+    {
+      "path": "tools/step41_feature_completion_contract.test.cjs",
+      "status": "added",
+      "size_bytes": 3548,
+      "sha256": "8666392a858340e8dd56a0002b9e50e38787dc5c69dcf6cda4bb81fb97e6a720"
+    },
+    {
+      "path": "tools/ui_bilingual_coverage.json",
+      "status": "modified",
+      "size_bytes": 6453,
+      "sha256": "ab623722b704867335470c6390da9ca29981326bbcc5235a58e5f64ec6a3361b"
+    },
+    {
+      "path": "verification/feature_completion_20261114/backend_tests.log",
+      "status": "added",
+      "size_bytes": 64327,
+      "sha256": "bd10e3b3054a1892018e699cea4dcfecec42bbbeb3e24b0d5907206b3795c46a"
+    },
+    {
+      "path": "verification/feature_completion_20261114/callable_names.log",
+      "status": "added",
+      "size_bytes": 178,
+      "sha256": "45d4e5b4af007916238fa07d8d06ec4ebb544bbdd7eb8640c4c7497833ebbcb3"
+    },
+    {
+      "path": "verification/feature_completion_20261114/coverage.log",
+      "status": "added",
+      "size_bytes": 2442,
+      "sha256": "fd47ae32dfff6e13482504ff3e6b3cde975bce0384510c17197144ad3d9f7c60"
+    },
+    {
+      "path": "verification/feature_completion_20261114/institution_source.log",
+      "status": "added",
+      "size_bytes": 670,
+      "sha256": "8dd0f66a41b65bb684165a80de4e7a277b637157a300e5364e724c9b4a20a353"
+    },
+    {
+      "path": "verification/feature_completion_20261114/javascript_syntax.log",
+      "status": "added",
+      "size_bytes": 2793,
+      "sha256": "e48351eaf701994e4288610a13ed1a9f3a90cf2cac0ffddbebd160ae4590174b"
+    },
+    {
+      "path": "verification/feature_completion_20261114/offline_security.log",
+      "status": "added",
+      "size_bytes": 6089,
+      "sha256": "60b8202a36846ef6ff783c05c4a168c352fa01d817d6b61009563c27da179430"
+    },
+    {
+      "path": "verification/feature_completion_20261114/source_and_toolchain_tests.log",
+      "status": "added",
+      "size_bytes": 7607,
+      "sha256": "798f8167a3c836b470380119ecb7ee864e6578ba64de9a2d754fd933e3c7cd6d"
+    },
+    {
+      "path": "verification/feature_completion_20261114/ui_separation.log",
+      "status": "added",
+      "size_bytes": 146,
+      "sha256": "664895a678a86b3d05497f633864e573ab14c4fa6c5bb749e8db626427faa89f"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS1_CHANGED_FILES_COPY_PASTE_20261114.md",
+      "status": "added",
+      "size_bytes": 192000,
+      "sha256": "c9c8ecb328ff6278c70ac2d9218f46faea5a2e7657a4b16932c8842e11d1d5f4"
+    }
+  ],
+  "removed": [
+    "app/src/main/java/com/kutchmuslim/enterprise/features/religious/TrustDirectoryUi.kt"
+  ],
+  "verification": {
+    "backend_tests": "340 passed",
+    "offline_security": "30 passed",
+    "source_contracts": "37 passed",
+    "android_build": "blocked before compilation",
+    "firebase_emulator": "not run",
+    "device": "not run",
+    "production_deployment": false
+  }
+}

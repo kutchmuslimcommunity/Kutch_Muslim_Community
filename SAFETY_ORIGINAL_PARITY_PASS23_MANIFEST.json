@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-14",
+  "baseline": "Safety Pass 22 complete ZIP",
+  "stage": "Safety Original Parity Pass 23",
+  "changed_count": 35,
+  "baseline_file_count": 966,
+  "test_results": {
+    "backend": 493,
+    "offline_security": 31,
+    "source_contracts": 192,
+    "android_compile": "blocked before compilation"
+  },
+  "changed": [
+    {
+      "path": "KMC_SAFETY_ORIGINAL_PARITY_PASS23_HANDOFF_20261114.md",
+      "status": "added",
+      "size": 4213,
+      "sha256": "c64be30ee19fd90bf0ce194d6a742d516bc417d24f44a5bbbd3ad27b7220da29"
+    },
+    {
+      "path": "SAFETY_ORIGINAL_PARITY_PASS23_STATUS_20261114.md",
+      "status": "added",
+      "size": 6286,
+      "sha256": "8e0810afbe12a77908df821e06e8ebfe2b5d8235b3a572ad4cdfbe398a3f6072"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "status": "modified",
+      "size": 3501,
+      "sha256": "a4643ec75d75fe000d1d84d14e52138367237d0713a566b11966e27c94dae73c"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/KmcSafetyMessagingService.kt",
+      "status": "modified",
+      "size": 2645,
+      "sha256": "289f43118ece4d2f80bb336a1d8c8763c89c0c6fb2636f9d3334d3ae3186bb97"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/KmcSafetyScreen.kt",
+      "status": "modified",
+      "size": 38262,
+      "sha256": "01e2f9d1aaec8d43471f56a93bc9450089434959311e92fdb030393b42b24eb1"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyExpectedRouteUi.kt",
+      "status": "added",
+      "size": 4345,
+      "sha256": "ca32380006ddb8fa0c583b3354593c5865d480f85348bbe9f4f61abfc81c1413"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationRepository.kt",
+      "status": "modified",
+      "size": 17230,
+      "sha256": "4d8f571c2e00ef4ae83bcb917f04c08e41d2523b7a78f74c88f343691a6bbe11"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationService.kt",
+      "status": "modified",
+      "size": 13868,
+      "sha256": "bd36150a6eceb3ae4005f56c4242f9e23108a4b4d1b4e73f3298b0f74a51ae51"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationUi.kt",
+      "status": "modified",
+      "size": 19113,
+      "sha256": "6950284c0da5c2d790eb9ac955648974b5a385e37e2fd6dcd21dcf87fc063576"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyMotionRecognition.kt",
+      "status": "added",
+      "size": 4027,
+      "sha256": "0e7db65a4e1bcdb81b656818adcd944f203e8580fa5f92ae6d59495ebaac2c4f"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyOfflineQueue.kt",
+      "status": "added",
+      "size": 5875,
+      "sha256": "c958340506d661935d5f359325ae6c5400dc4415472e829297c16f839ff492f8"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyRepository.kt",
+      "status": "modified",
+      "size": 8920,
+      "sha256": "845b5d511d6bd7f4031921fe3031e56513dbc15f20cbbb6bc4beadbec1177f56"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyTimelinePlaybackUi.kt",
+      "status": "added",
+      "size": 3633,
+      "sha256": "1e6c86cf7868dfeaaafe9c2dafb42809855b064f8c816833d9d5879421c961db"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyUi.kt",
+      "status": "modified",
+      "size": 32088,
+      "sha256": "78854d924ed67a713fb81ffdf3582ccccc785cb32a736ca5ea80ed11e5b63035"
+    },
+    {
+      "path": "functions/index.js",
+      "status": "modified",
+      "size": 20368,
+      "sha256": "b59a76be41f29b6d9d657cc52ae64e65256fb062c1163cc44a9668addbf37501"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "size": 5797,
+      "sha256": "d6d768265fdfe7dd57a739a292461d4e168ad4d0aa3bbd00b627f055cdc4d6d9"
+    },
+    {
+      "path": "functions/safety.js",
+      "status": "modified",
+      "size": 19157,
+      "sha256": "32791d470c7081756a3382c0c681b690442fd9c3a177842db08f1c6018faea6e"
+    },
+    {
+      "path": "functions/safety.test.js",
+      "status": "modified",
+      "size": 17699,
+      "sha256": "415417df7b8df6f800bd563bb59ac28cfa0079cd4a8284b2ae75a2cc905bccee"
+    },
+    {
+      "path": "functions/safety_alert_policy.js",
+      "status": "added",
+      "size": 4119,
+      "sha256": "89053dcc82c7a0d0052da15996e5648d634286b79a45a419346bbb3ffc913ca7"
+    },
+    {
+      "path": "functions/safety_alert_policy.test.js",
+      "status": "added",
+      "size": 2130,
+      "sha256": "049058f49a983db37cefb041f560d08a6c975384e2e5f7ffb36e11c9d85422c4"
+    },
+    {
+      "path": "functions/safety_batch_policy.js",
+      "status": "added",
+      "size": 2968,
+      "sha256": "365021c3e9651babe4462fa900f90413dfcfdf490f6e33d280b0ad013e640eb5"
+    },
+    {
+      "path": "functions/safety_batch_policy.test.js",
+      "status": "added",
+      "size": 2190,
+      "sha256": "1ef4df4cd4ad3f1e1604d7a30b27085e74d11d64b190c04b91a3328f1c7e6023"
+    },
+    {
+      "path": "functions/safety_location.js",
+      "status": "modified",
+      "size": 27115,
+      "sha256": "7381e6102493531106df43dfa94bdd3b7d325283ad0aca7e4dd2c266d566fd98"
+    },
+    {
+      "path": "functions/safety_location.test.js",
+      "status": "modified",
+      "size": 21097,
+      "sha256": "27caf82ee408a909aec7ac9d1e16c8a8c58ab61476aa33d5571a0fec6ef82186"
+    },
+    {
+      "path": "functions/safety_location_policy.js",
+      "status": "modified",
+      "size": 6129,
+      "sha256": "9496a32ffc56594a2b79a97af7eefecbb00097f9b99ddf6c81f471981cd50431"
+    },
+    {
+      "path": "functions/safety_policy.js",
+      "status": "modified",
+      "size": 5066,
+      "sha256": "2ae67b9b3a5ab34f965bdfd2e73e7a29753d918b50ed0b57cf7d9a293b81adcb"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "status": "modified",
+      "size": 10318,
+      "sha256": "2524ac003a948bb780ad9c8fe001e9b1fb40d46db9948e5a3746e228658c5b6f"
+    },
+    {
+      "path": "tools/feature_completion_pass18_contract.test.cjs",
+      "status": "modified",
+      "size": 2974,
+      "sha256": "55796efd93e25c73b95a5235f47c50062a91c625f43cb2e579f66d04d61fa86b"
+    },
+    {
+      "path": "tools/feature_completion_pass4_contract.test.cjs",
+      "status": "modified",
+      "size": 3835,
+      "sha256": "ad5dd92afdd6f5facaaa203bf599e2ae7d5c734c35c332c9dbac32e8e530d209"
+    },
+    {
+      "path": "tools/safety_pass23_contract.test.cjs",
+      "status": "added",
+      "size": 3543,
+      "sha256": "2c6e6e243f6ce7c526795fd84be4cd371958514ce3815280810767a4f0991508"
+    },
+    {
+      "path": "verification/safety-pass23/android_build_attempt.log",
+      "status": "added",
+      "size": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/safety-pass23/backend_tests.log",
+      "status": "added",
+      "size": 95716,
+      "sha256": "e42d1429e66b219f6a31371eb16c5bbac4415ab53a915e0f7463b87ff29a2b25"
+    },
+    {
+      "path": "verification/safety-pass23/javascript_syntax.log",
+      "status": "added",
+      "size": 3913,
+      "sha256": "33382870c9285a146de1e7f95383b089b1b93fc0372dc12de844452cbccd5455"
+    },
+    {
+      "path": "verification/safety-pass23/offline_security.log",
+      "status": "added",
+      "size": 6274,
+      "sha256": "e52bc39b827e464706a8d9bc2fee7ad66edc365795a47af87408224601d5ae2e"
+    },
+    {
+      "path": "verification/safety-pass23/source_contracts.log",
+      "status": "added",
+      "size": 39962,
+      "sha256": "c5d677ccb7724347044231c2125cabda3fe1d7b3370286691aaedea4b5771188"
+    }
+  ]
+}

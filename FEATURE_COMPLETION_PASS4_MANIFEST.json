@@ -1,0 +1,154 @@
+{
+  "date": "2026-11-14",
+  "stage": "Feature Completion Pass 4",
+  "baseline": "Feature Completion Pass 3",
+  "total_archived_file_count": 704,
+  "changed_files_excluding_this_manifest": {
+    "FEATURE_COMPLETION_PASS4_STATUS.md": {
+      "status": "added",
+      "bytes": 4969,
+      "sha256": "ab76e9d5d3427fd2f9ad00cb2f167d5165046621769c733ca90a9697a47340a7"
+    },
+    "KMC_FEATURE_COMPLETION_PASS4_CHANGED_FILES_COPY_PASTE_20261114.md": {
+      "status": "added",
+      "bytes": 116207,
+      "sha256": "a802a74e7d9953273839cbcd03036d6c2a3defbdf92e61f85d5809606c6003a5"
+    },
+    "KMC_FEATURE_COMPLETION_PASS4_HANDOFF_20261114.md": {
+      "status": "added",
+      "bytes": 2336,
+      "sha256": "b390b70a17931f2c39d9f92608237bb777539bcba127c9e4a77a6aa2d8bfce96"
+    },
+    "tools/ui_bilingual_coverage.json": {
+      "status": "modified",
+      "bytes": 6899,
+      "sha256": "e1b56dcb1d15a662fe44d1c92c5ae94e036072b06522ee9fc36b2e80985f074f"
+    },
+    "tools/feature_completion_pass4_contract.test.cjs": {
+      "status": "added",
+      "bytes": 3525,
+      "sha256": "9ed65ce310dc2d54c3e3b2a9d2a7b5f67c326675ffa2da133fd9258d789a64fc"
+    },
+    "functions/safety.js": {
+      "status": "added",
+      "bytes": 9379,
+      "sha256": "3677a5d5b24bb2eff62eb56e32c13b11a90c5bbb150d404088ec94bfb9d1d331"
+    },
+    "functions/safety_policy.js": {
+      "status": "added",
+      "bytes": 2887,
+      "sha256": "7f8c2a812d19ded0c643bc7a7f7169e2a58620bd0068060802011c1b1477daa8"
+    },
+    "functions/package.json": {
+      "status": "modified",
+      "bytes": 4632,
+      "sha256": "f167300b416e5e5f10fa36fea722413306a5ca68467fe517bd3e4de9aa198428"
+    },
+    "functions/safety.test.js": {
+      "status": "added",
+      "bytes": 10545,
+      "sha256": "ed163003742ea02b565e0295d51d55a6e6bfa7df0f9b336a4cfb2365233af68a"
+    },
+    "functions/index.js": {
+      "status": "modified",
+      "bytes": 18262,
+      "sha256": "fe32b8f91445613e3c56b70a79ab9f79daf32b70e9e577dff6ef15d862ebad81"
+    },
+    "security/staging/firestore.rules": {
+      "status": "modified",
+      "bytes": 9138,
+      "sha256": "0b7fc4fddc54c82ee8d188d5b5ba5b15c576eb4fd2c18339c535ec0b955a6704"
+    },
+    ".github/workflows/kmc-verification.yml": {
+      "status": "modified",
+      "bytes": 5354,
+      "sha256": "6a4e8bff45bd4ddf3228c7385e453b4e71515e1ff99e4f2e9914f4c8bbf73669"
+    },
+    "verification/feature-completion-pass4/ui_separation.log": {
+      "status": "added",
+      "bytes": 146,
+      "sha256": "664895a678a86b3d05497f633864e573ab14c4fa6c5bb749e8db626427faa89f"
+    },
+    "verification/feature-completion-pass4/callable_contract.log": {
+      "status": "added",
+      "bytes": 178,
+      "sha256": "8a9968771a5198ea364fe455cc1e062981bec3e75501af0fd937fe853d7b56dd"
+    },
+    "verification/feature-completion-pass4/safety_contract.log": {
+      "status": "added",
+      "bytes": 1120,
+      "sha256": "994e676496dcd799856fc530326dcd9e475e23301c2bef56f651b033b11afb81"
+    },
+    "verification/feature-completion-pass4/backend_syntax.log": {
+      "status": "added",
+      "bytes": 3090,
+      "sha256": "45504f494ebf4e6a57f034e6f1ff5e198d6cc3b8c407e6a40770114374889fcb"
+    },
+    "verification/feature-completion-pass4/previous_feature_regressions.log": {
+      "status": "added",
+      "bytes": 3074,
+      "sha256": "66632c9e60516a702360a1a0c3e26bee5ee94f003c3ad209e72b515b4629619a"
+    },
+    "verification/feature-completion-pass4/security_offline.log": {
+      "status": "added",
+      "bytes": 6090,
+      "sha256": "d866879a094a647ec7af91a05abab999e7bf114158c1094836fc5e9c9356f5f3"
+    },
+    "verification/feature-completion-pass4/ui_bilingual.log": {
+      "status": "added",
+      "bytes": 2879,
+      "sha256": "2c1cd9b3fbba2ecb701a754dd4d9070ffa31bad5e608bb8d469b67dec7eef903"
+    },
+    "verification/feature-completion-pass4/release_gate.log": {
+      "status": "added",
+      "bytes": 1940,
+      "sha256": "92c12f1501b2ddd6e804fb56d95a55eed834cf6832f3f64b0d0263ed67668229"
+    },
+    "verification/feature-completion-pass4/backend_tests.log": {
+      "status": "added",
+      "bytes": 73364,
+      "sha256": "1c5ce7b1c4eb18b738b0ffcc12554d49d0d4615c2cec08bfc75294a6a4411d6d"
+    },
+    "verification/feature-completion-pass4/toolchain.log": {
+      "status": "added",
+      "bytes": 1903,
+      "sha256": "b4c3bda5fb5bdafa4128342146af5ec9a8d53db46d57572c57b89ed22bc0cacd"
+    },
+    "verification/feature-completion-pass4/android_build_attempt.log": {
+      "status": "added",
+      "bytes": 1865,
+      "sha256": "18b57680a57ce90799c3e4f09992ae2bcc3c536e5ef649b9615a45cf4b6bb3d9"
+    },
+    "verification/feature-completion-pass4/client_rules_static.log": {
+      "status": "added",
+      "bytes": 1636,
+      "sha256": "0ece7fcacabc8ee044047512ad486215663ab9e6fe569326ae8f406482c0f10f"
+    },
+    "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyRepository.kt": {
+      "status": "added",
+      "bytes": 4142,
+      "sha256": "a55df94665b1b0a96cd2ac7286461a6e0533836ed21789139fa4b637b27bd642"
+    },
+    "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyUi.kt": {
+      "status": "added",
+      "bytes": 9602,
+      "sha256": "560da6c142f990d967bc378b141075fa3b1fd1a56111553e56cad9a2d8058538"
+    },
+    "app/src/main/java/com/kutchmuslim/enterprise/features/safety/KmcSafetyScreen.kt": {
+      "status": "added",
+      "bytes": 5298,
+      "sha256": "3bef0aaf202094dad43cce1bc9121a8f52a1fdadd1dab33ccd32fe32bbe76258"
+    },
+    "app/src/main/java/com/kutchmuslim/enterprise/features/home/KmcHomeScreen.kt": {
+      "status": "modified",
+      "bytes": 13181,
+      "sha256": "df6fcb9f359c2548d8ecbc9512c2f41ceb393388a4fea318b590eaf4aa7f661e"
+    },
+    "app/src/main/java/com/kutchmuslim/enterprise/app/navigation/KmcNavigation.kt": {
+      "status": "modified",
+      "bytes": 12179,
+      "sha256": "a07c58d35cc6c6b08855f8d42a70d323b10fc9ec8959d15fecf8235362656ad8"
+    }
+  },
+  "full_source_integrity": "verified after packaging"
+}

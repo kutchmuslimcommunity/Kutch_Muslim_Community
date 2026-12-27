@@ -1,0 +1,43 @@
+{
+  "baseline": "KMC_SAFETY_PASS24_COMPLETE_SOURCE_20261115.zip",
+  "date": "2026-11-15",
+  "changed_files": [
+    {
+      "path": "functions/publication_review.js",
+      "sha256": "c7d32fdf7ae710cbd71fc0f79aa4910a66ba0c28197c86f2ffdfb6677d9cc298",
+      "bytes": 8514
+    },
+    {
+      "path": "functions/community_statistics_policy.js",
+      "sha256": "7b44acb77c4b97fa56c1f2a2a7a69730998711deea3c833e2b9f90f9846907af",
+      "bytes": 11037
+    },
+    {
+      "path": "functions/publication_review_callable.test.js",
+      "sha256": "2963073c3fdc9161937f1e52e6da1da73bb60ad6e708d156f18743bfdb70a178",
+      "bytes": 12995
+    },
+    {
+      "path": "functions/community_statistics_policy.test.js",
+      "sha256": "b9d5a7a392f15283f23ee990c2191f4d12338452adf8859deb56b05b5ab2968a",
+      "bytes": 6299
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/home/HomeComponents.kt",
+      "sha256": "9c394d20523c168fea99f9bcda58492f8ff76c2412ab3a4cbaa0c5912b34d86d",
+      "bytes": 19210
+    },
+    {
+      "path": "COMMUNITY_POPULATION_DECEASED_UPDATE.md",
+      "sha256": "e4deab9cb4648d433f8c8041f38f255fb6ad1708a84903beb9a902d3b65a2f21",
+      "bytes": 2897
+    }
+  ],
+  "verified": {
+    "backend_tests": 499,
+    "security_tests": 31,
+    "syntax": true,
+    "android_build": false,
+    "firebase_staging": false
+  }
+}

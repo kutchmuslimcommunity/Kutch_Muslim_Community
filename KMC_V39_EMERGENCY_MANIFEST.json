@@ -1,0 +1,47 @@
+{
+  "baseline": "KMC_V38_MATRIMONIAL_COMPLETE_PROJECT(2).zip",
+  "unchanged": 1421,
+  "changed": [
+    "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Ambulance/AmbulanceScreen.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Ambulance/AmbulanceUi.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Blood/BloodModels.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Blood/BloodRepository.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Blood/BloodScreen.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Blood/BloodUi.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/EmergencyScreen.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/EmergencyShellUi.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/common/data/ProfileSaveWorker.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/main/controller/MemberProfileController.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/main/ui/CompactQuickPreference.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/main/ui/MemberProfileQuickPreferencesUi.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/main/ui/MemberProfileUi.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/registration/RegistrationUi.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/shared/OfflineDirectoryLoader.kt",
+    "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/CensusIntakeClient.kt",
+    "functions/census_directory.js",
+    "functions/census_directory_policy.js",
+    "functions/census_registration_field_storage.js",
+    "functions/census_registration_policy.js",
+    "functions/index.js",
+    "functions/legacy_candidate_phone_policy.js",
+    "functions/legacy_directory_bridge.js",
+    "functions/member_preferences.js",
+    "functions/member_preferences_policy.js",
+    "functions/package.json",
+    "functions/profile_photo_revision.js",
+    "functions/profile_save.js"
+  ],
+  "added": [
+    "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Blood/BloodPhotoReference.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Blood/BloodPhotoRepository.kt",
+    "functions/blood_directory_photos.js",
+    "functions/blood_directory_policy.js",
+    "functions/blood_directory_v39.test.js"
+  ],
+  "removed": [],
+  "backendTests": {
+    "passed": 753,
+    "failed": 0
+  },
+  "androidBuild": "Not run: Android SDK unavailable"
+}

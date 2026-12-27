@@ -1,0 +1,126 @@
+{
+  "baseline": "KMC_UI_ARCHITECTURE_PASS28_COMPLETE_SOURCE_20261115.zip",
+  "date": "2026-11-15",
+  "stage": "UI Architecture Pass 29",
+  "changed_source_files": 18,
+  "source_changes": [
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcPasswordRecoveryScreen.kt",
+      "operation": "modified",
+      "size": 15452,
+      "sha256": "d9502a4b74276b95ab032e0d8d31e0f3b779a44ec7c4371784894242d89ddfc4"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/auth/RecoveryErrorPresentation.kt",
+      "operation": "added",
+      "size": 2240,
+      "sha256": "71f316f9d8047d19c552938f0183a9215da6752608439393b4393763d8480bcf"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/auth/RecoveryInputRules.kt",
+      "operation": "added",
+      "size": 1425,
+      "sha256": "e73e597c7bd6ac3d2a0c10c36b7dfb80d45056d63b188fbbb3577ee350293ffa"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/auth/RecoveryOtpCoordinator.kt",
+      "operation": "added",
+      "size": 2013,
+      "sha256": "cf3ad897ba3733851f967a5c575bee45177732870c19241d20416e89b4c5bdb0"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/directory/ApprovedContactPhotoController.kt",
+      "operation": "added",
+      "size": 3280,
+      "sha256": "b2ea9277636ed91dfdf44ecaf4f231b8acbefcf21405d31e02c00ee139d1c22e"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/directory/SpecializedContactRequestsController.kt",
+      "operation": "added",
+      "size": 4503,
+      "sha256": "d75883d46abcc0f6e86e3d652bfdc5107e830af7880d0c7a2f3871d73172b322"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/directory/SpecializedContactUi.kt",
+      "operation": "modified",
+      "size": 11893,
+      "sha256": "f2bb3c98b8e4aecff93c043126f45eeec38b2469abf43ab90dd9ba94274a6646"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+      "operation": "modified",
+      "size": 57264,
+      "sha256": "bfc19ffe8e8f3466f726844e13d8988fd7d316c88096c69a12c2dffab44cb28c"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfileEducationTabUi.kt",
+      "operation": "added",
+      "size": 5216,
+      "sha256": "ce814dad3885b4fe62890bae72982ce695531f138f411ae0fcbd1ecc26b10841"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfileFamilyTabUi.kt",
+      "operation": "added",
+      "size": 14434,
+      "sha256": "b883710bcf97ae08199d17d4cef2c231f318c0b39ecbab1823efac39d2df834d"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfilePersonalTabUi.kt",
+      "operation": "added",
+      "size": 6745,
+      "sha256": "0a7c5a3574c4dbdaf9fce07c58151126b4a0b994a0120c1ac9ad0fcc18999068"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfileQuickPreferencesUi.kt",
+      "operation": "added",
+      "size": 14583,
+      "sha256": "5f819e3a5dd7b15061503d12ab1b9f57523f873483ef6ea2829089e89d9912ed"
+    },
+    {
+      "path": "tools/pass14_contact_pagination_contract.test.cjs",
+      "operation": "modified",
+      "size": 2357,
+      "sha256": "a723bc83204cab9f58ec11adb4571724ed1fa01592a3fa3d1b8d3d825bf2641b"
+    },
+    {
+      "path": "tools/pass29_final_boundaries_contract.test.cjs",
+      "operation": "added",
+      "size": 4550,
+      "sha256": "21d45680d338b7942b876351fee522942bc7a9adc2fb8d1a1e95162941260f5e"
+    },
+    {
+      "path": "tools/pass5_recovery_contract.test.cjs",
+      "operation": "modified",
+      "size": 3238,
+      "sha256": "8fbd82d158c998331705072df317ce9850a98713832b457917abe6216fff205e"
+    },
+    {
+      "path": "tools/pass7_profile_chrome_contract.test.cjs",
+      "operation": "modified",
+      "size": 4147,
+      "sha256": "1179b5c1aa6013e85693b0cdccc46964f177e244705c3a137e827113e63fc3cb"
+    },
+    {
+      "path": "tools/pass8_member_profile_repository_contract.test.cjs",
+      "operation": "modified",
+      "size": 5357,
+      "sha256": "b2fb5d70bc5b47f46542aa96ed31a65a1ba351ac659844cc830dc7dad74b5ccf"
+    },
+    {
+      "path": "tools/verify_step15_windows.ps1",
+      "operation": "modified",
+      "size": 4761,
+      "sha256": "909598183be0eb938c4245c8ab61560e07e8614b524bd1591c04634c03461bfc"
+    }
+  ],
+  "verification": {
+    "backend_tests_passed": 516,
+    "security_offline_passed": 32,
+    "source_contracts_passed": 220,
+    "isolated_kotlin_assertions_passed": 12,
+    "android_build": "blocked before Kotlin compile by unavailable Gradle distribution",
+    "staging": "not run",
+    "real_device": "not run"
+  },
+  "production_firebase_changed": false
+}

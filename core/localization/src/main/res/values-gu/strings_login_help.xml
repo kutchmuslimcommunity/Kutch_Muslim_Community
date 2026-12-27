@@ -1,0 +1,10 @@
+<resources>
+    <string name="kmc_login_help_link">લોગિન કરવામાં મુશ્કેલી છે? અહીં ક્લિક કરો</string>
+    <string name="kmc_login_help_title">લોગિન સહાયતા</string>
+    <string name="kmc_login_help_description">તમારા ખાતામાં લોગિન કરવામાં મુશ્કેલી હોય તો નીચે આપેલી વિગતો દ્વારા કચ્છ મુસ્લિમ કમ્યુનિટીનો સંપર્ક કરો.</string>
+    <string name="kmc_login_help_email_label">ઈમેલ સરનામું</string>
+    <string name="kmc_login_help_phone_label">સંપર્ક નંબર</string>
+    <string name="kmc_login_help_copy">કૉપી કરો</string>
+    <string name="kmc_login_help_copied">ક્લિપબોર્ડમાં કૉપી થયું</string>
+    <string name="kmc_login_help_close">બંધ કરો</string>
+</resources>

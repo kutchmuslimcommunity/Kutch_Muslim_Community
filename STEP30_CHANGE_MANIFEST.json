@@ -1,0 +1,31 @@
+{
+  "baseline": "KMC_Step29_COMPLETE_NATIVE_SOURCE_20261113.zip",
+  "changed_existing": [
+    "app/src/main/java/com/kutchmuslim/enterprise/features/registration/KmcRegistrationScreen.kt"
+  ],
+  "new_files": [
+    "app/src/main/java/com/kutchmuslim/enterprise/features/registration/RegistrationUi.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/registration/RegistrationUiState.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/registration/RegistrationUiPreview.kt",
+    "tools/step30_registration_ui.test.cjs",
+    "STEP30_REGISTRATION_UI_STATUS.md",
+    "KMC_CONTINUATION_HANDOFF_STEP30.md",
+    "verification/step30/backend_syntax.log",
+    "verification/step30/backend_tests.log",
+    "verification/step30/callables.log",
+    "verification/step30/firestore_audit.log",
+    "verification/step30/gradle_attempt.log",
+    "verification/step30/security.log",
+    "verification/step30/ui_contract.log"
+  ],
+  "unchanged_existing_files": 464,
+  "checks": {
+    "backend": 215,
+    "offline_security": 30,
+    "registration_ui": 10,
+    "callable_static_match": "26/26",
+    "android_build": "BLOCKED: Gradle download DNS",
+    "firebase_emulator": "NOT EXECUTED"
+  },
+  "no_production_firebase_operations": true
+}

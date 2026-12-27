@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-14",
+  "stage": "Feature Completion Pass 12",
+  "baseline": "Feature Completion Pass 11 complete ZIP",
+  "changed_source_files": 8,
+  "source_changes": [
+    {
+      "path": "functions/specialized_directory.js",
+      "sha256": "bcb731ddda7ba87d404fcace7ad821e46a0e99b3a984c95cbd73a1c307046d32",
+      "bytes": 4527,
+      "status": "modified"
+    },
+    {
+      "path": "functions/specialized_directory_policy.js",
+      "sha256": "5a18366a5326604963c5c1b36c20392d6ad3df4a87cb7fbe243dabf2940f5cdc",
+      "bytes": 2878,
+      "status": "new"
+    },
+    {
+      "path": "functions/specialized_directory_policy.test.js",
+      "sha256": "1bd5ad39f19cf9783425d3eab2922633f230599b785cd85d8381dc216fc5bc2f",
+      "bytes": 4188,
+      "status": "new"
+    },
+    {
+      "path": "functions/specialized_projection.js",
+      "sha256": "16fe3b1ca27cea7ee9cb31ee67100c285e3b88126d69532930bf6c6c03befd3e",
+      "bytes": 4237,
+      "status": "modified"
+    },
+    {
+      "path": "functions/specialized_projection.test.js",
+      "sha256": "513d4a361e94723cf5d9d42926db09d1eb44e31b56fa2e6592d7daff8e09bcf4",
+      "bytes": 3576,
+      "status": "modified"
+    },
+    {
+      "path": "functions/specialized_contact_policy.test.js",
+      "sha256": "a5a16577242f5f5f9752c7789a4747e4fccec410260178299b897198940b729f",
+      "bytes": 3636,
+      "status": "modified"
+    },
+    {
+      "path": "functions/package.json",
+      "sha256": "6852f065eab77c51eb0baaca1e690979a7fc89404f261d4d211cdfef1731709d",
+      "bytes": 4843,
+      "status": "modified"
+    },
+    {
+      "path": "tools/pass12_directory_access_contract.test.cjs",
+      "sha256": "66c2a3e7d6b6e555a3fe88f657496294b64328abc923ff22e993c5ded3c4177d",
+      "bytes": 1663,
+      "status": "new"
+    }
+  ],
+  "checks": {
+    "backend_tests_passed": 409,
+    "offline_security_checks_passed": 30,
+    "tool_source_contracts_passed": 126,
+    "android_compilation": "blocked before Kotlin by Gradle distribution DNS resolution",
+    "release_source_gate_blockers": 7
+  }
+}

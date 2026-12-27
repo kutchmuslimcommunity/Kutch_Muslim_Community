@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="kmc_recovery_title">પાસવર્ડ રીસેટ કરો</string>
+    <string name="kmc_recovery_intro">તમારા રજિસ્ટર્ડ મોબાઇલ નંબર પર વેરિફિકેશન કોડ મેળવવા માટે મેમ્બર ID અને જન્મ તારીખ દાખલ કરો.</string>
+    <string name="kmc_recovery_dob">જન્મ તારીખ</string>
+    <string name="kmc_recovery_send_otp">OTP મોકલો</string>
+
+    <string name="kmc_recovery_otp_intro">તમારા રજિસ્ટર્ડ મોબાઇલ પર આવેલો 6 અંકનો વેરિફિકેશન કોડ દાખલ કરો.</string>
+    <string name="kmc_recovery_sent_to">%1$s નંબર પર વેરિફિકેશન કોડ મોકલવામાં આવ્યો છે.</string>
+    <string name="kmc_recovery_otp">6 અંકનો OTP</string>
+    <string name="kmc_recovery_verify">OTP ચકાસો</string>
+    <string name="kmc_recovery_start_over">ફરી શરૂ કરો</string>
+
+    <string name="kmc_recovery_password_intro">મોબાઇલ વેરિફિકેશન સફળ થયું. હવે નવો પાસવર્ડ બનાવો.</string>
+    <string name="kmc_recovery_new_password">નવો પાસવર્ડ</string>
+    <string name="kmc_recovery_confirm_password">પાસવર્ડની પુષ્ટિ કરો</string>
+    <string name="kmc_recovery_reset">પાસવર્ડ અપડેટ કરો</string>
+
+    <string name="kmc_recovery_invalid_id">માન્ય 8 અંકની મેમ્બર ID દાખલ કરો.</string>
+    <string name="kmc_recovery_invalid_dob">જન્મ તારીખ DD/MM/YYYY ફોર્મેટમાં દાખલ કરો.</string>
+    <string name="kmc_recovery_invalid_otp">વેરિફિકેશન કોડ ખોટો છે. ફરી પ્રયાસ કરો.</string>
+    <string name="kmc_recovery_short_password">પાસવર્ડ ઓછામાં ઓછા 6 અક્ષરનો હોવો જોઈએ.</string>
+    <string name="kmc_recovery_mismatch">બંને પાસવર્ડ સરખા હોવા જોઈએ.</string>
+
+    <string name="kmc_recovery_not_found">મેમ્બર ID અથવા જન્મ તારીખ ચકાસી શકાઈ નથી.</string>
+    <string name="kmc_recovery_throttled">ઘણા પ્રયાસો થયા છે. થોડી વાર પછી ફરી પ્રયાસ કરો.</string>
+    <string name="kmc_recovery_network">ઇન્ટરનેટ કનેક્શન તપાસો.</string>
+    <string name="kmc_recovery_assisted">આ ખાતાનો પાસવર્ડ અહીં રીસેટ કરી શકાતો નથી. મદદ માટે સંપર્ક કરો.</string>
+    <string name="kmc_recovery_expired">વેરિફિકેશનનો સમય પૂરો થયો છે. ફરી શરૂ કરો.</string>
+    <string name="kmc_recovery_generic">પ્રક્રિયા પૂર્ણ થઈ શકી નથી. ફરી પ્રયાસ કરો.</string>
+    <string name="kmc_recovery_success">પાસવર્ડ સફળતાપૂર્વક અપડેટ થયો. હવે લોગિન કરો.</string>
+    <string name="kmc_recovery_no_activity">મોબાઇલ વેરિફિકેશન શરૂ થઈ શકતું નથી. એપ ફરી ખોલો.</string>
+
+</resources>

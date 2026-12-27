@@ -1,0 +1,17 @@
+// Add ONLY these match blocks INSIDE your existing
+// match /databases/{database}/documents { ... } block.
+// DO NOT replace unrelated Firestore rules or deploy without staging review.
+// Admin SDK Cloud Functions can still access these protected records.
+
+match /community_statistics_member_index_v2/{uid} {
+  allow read, write: if false;
+}
+match /community_statistics_rollups_v2/{rollupId}/shards/{shardId} {
+  allow read, write: if false;
+}
+match /community_statistics_config_v2/{documentId} {
+  allow read, write: if false;
+}
+
+// IMPORTANT: A more general permissive ancestor match can still grant access
+// because Firestore overlapping allow rules are OR-ed. Audit the full ruleset!

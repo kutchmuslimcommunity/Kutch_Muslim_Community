@@ -1,0 +1,91 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function eligibleLife(profile) {
+      // Client media must stop being readable/writable after death, deletion,
+      // suspension or revocation, regardless of a still-valid Auth token.
+      return (!('isAlive' in profile) || !(profile.isAlive in [false, 'No', 'no', 'false', 'Deceased', 'deceased', 'DECEASED', 'dead', 'expired', 'મૃત', 'અવસાન પામેલ']))
+        && (!('isDeceased' in profile) || profile.isDeceased != true)
+        && (!('deleted' in profile) || profile.deleted != true)
+        && (!('isDeleted' in profile) || profile.isDeleted != true)
+        && (!('lifeStatus' in profile) || !(profile.lifeStatus in ['deceased', 'Deceased', 'DECEASED', 'dead', 'expired', 'મૃત', 'અવસાન પામેલ']))
+        && (!('status' in profile) || !(profile.status in ['deceased', 'Deceased', 'DECEASED', 'dead', 'expired', 'મૃત', 'અવસાન પામેલ']))
+        && (!('deathDate' in profile) || profile.deathDate == '' || profile.deathDate == null)
+        && (!('dateOfDeath' in profile) || profile.dateOfDeath == '' || profile.dateOfDeath == null)
+        && (!('deceasedAt' in profile) || profile.deceasedAt == null)
+        && (!('deathRecordedAt' in profile) || profile.deathRecordedAt == null);
+    }
+
+    function activeOwner(uid) {
+      return request.auth != null && request.auth.uid == uid
+        && firestore.exists(/databases/(default)/documents/users/$(uid))
+        && firestore.get(/databases/(default)/documents/users/$(uid)).data.accountStatus == 'active'
+        && firestore.get(/databases/(default)/documents/users/$(uid)).data.accountActivated == true
+        && firestore.get(/databases/(default)/documents/users/$(uid)).data.phoneOwnershipVerified == true
+        && eligibleLife(firestore.get(/databases/(default)/documents/users/$(uid)).data)
+        // A member whose activation was revoked must lose media access, too.
+        // Older records may omit these optional flags, so first check presence.
+        && (!('suspended' in firestore.get(/databases/(default)/documents/users/$(uid)).data)
+            || firestore.get(/databases/(default)/documents/users/$(uid)).data.suspended != true)
+        && (!('disabled' in firestore.get(/databases/(default)/documents/users/$(uid)).data)
+            || firestore.get(/databases/(default)/documents/users/$(uid)).data.disabled != true)
+        && (('phone_number' in request.auth.token && request.auth.token.phone_number == '+91' +
+              firestore.get(/databases/(default)/documents/users/$(uid)).data.mobile)
+          || ('email' in request.auth.token && request.auth.token.email ==
+              firestore.get(/databases/(default)/documents/users/$(uid)).data.memberId +
+              '@kutchmuslim.com'));
+    }
+
+    function jpegUnder(maxBytes) {
+      return request.resource != null && request.resource.size <= maxBytes
+        && request.resource.contentType == 'image/jpeg';
+    }
+    function pdfUnder(maxBytes) {
+      return request.resource != null && request.resource.size <= maxBytes
+        && request.resource.contentType == 'application/pdf';
+    }
+
+    match /member_profile_photos/{uid}/{name} {
+      allow read: if activeOwner(uid) && (name == 'profile.jpg' || name.matches('photo_[0-9a-f-]{36}\\.jpg'));
+      allow create, update: if activeOwner(uid) && name == 'profile.jpg'
+        && jpegUnder(6 * 1024 * 1024);
+      allow delete: if activeOwner(uid) && name == 'profile.jpg';
+    }
+
+    match /specialized_photos/{uid}/{name} {
+      allow read: if activeOwner(uid) && name.matches('photo_[A-Za-z0-9_-]+\\.jpg');
+      // Attachments are immutable: the server verifies metadata before saving
+      // a pointer. Replacing an object after verification must not be possible.
+      allow create: if activeOwner(uid)
+        && name.matches('photo_[A-Za-z0-9_-]+\\.jpg')
+        && jpegUnder(6 * 1024 * 1024);
+      allow update: if false;
+      allow delete: if activeOwner(uid) && name.matches('photo_[A-Za-z0-9_-]+\\.jpg');
+    }
+
+    match /specialized_profiles/{uid}/career/{name} {
+      allow read: if activeOwner(uid) && name.matches('resume_[A-Za-z0-9_-]+\\.pdf');
+      // New CV replacement generates a new UUID path. Existing bytes cannot
+      // be modified after a callable verifies the original file's metadata.
+      allow create: if activeOwner(uid)
+        && name.matches('resume_[A-Za-z0-9_-]+\\.pdf')
+        && pdfUnder(5 * 1024 * 1024);
+      allow update: if false;
+      allow delete: if activeOwner(uid) && name.matches('resume_[A-Za-z0-9_-]+\\.pdf');
+    }
+
+    // Submission photos are readable only by their active owner. Approval and
+    // public publishing require a separately moderated server workflow.
+    match /community_publication_photos/{uid}/{name} {
+      allow read: if activeOwner(uid) && name.matches('draft_[A-Za-z0-9_-]{1,128}\\.jpg');
+      allow create, update: if activeOwner(uid)
+        && name.matches('draft_[A-Za-z0-9_-]{1,128}\\.jpg')
+        && jpegUnder(3 * 1024 * 1024);
+      allow delete: if activeOwner(uid);
+    }
+
+    // In particular: census-intake-private/* can be written only via Admin SDK.
+    // No Storage download token is created by the census intake callable.
+    match /{allPaths=**} { allow read, write: if false; }
+  }
+}

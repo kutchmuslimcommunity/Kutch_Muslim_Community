@@ -1,0 +1,358 @@
+TAP version 13
+# Subtest: actual callable: partial bilingual update preserves surname and canonical name
+ok 1 - actual callable: partial bilingual update preserves surname and canonical name
+  ---
+  duration_ms: 15.743326
+  type: 'test'
+  ...
+# Subtest: actual callable: specialist translation merges existing independent fields
+ok 2 - actual callable: specialist translation merges existing independent fields
+  ---
+  duration_ms: 1.028221
+  type: 'test'
+  ...
+# Subtest: actual callable: unverified text or admin translation is rejected
+ok 3 - actual callable: unverified text or admin translation is rejected
+  ---
+  duration_ms: 0.934725
+  type: 'test'
+  ...
+# Subtest: actual callable: incomplete Career stays hidden and complete eligible Career auto-publishes
+ok 4 - actual callable: incomplete Career stays hidden and complete eligible Career auto-publishes
+  ---
+  duration_ms: 1.587805
+  type: 'test'
+  ...
+# Subtest: profile saves bilingual English name without modifying source spelling
+ok 5 - profile saves bilingual English name without modifying source spelling
+  ---
+  duration_ms: 16.565835
+  type: 'test'
+  ...
+# Subtest: Gujarati original is canonical and English counterpart is stored
+ok 6 - Gujarati original is canonical and English counterpart is stored
+  ---
+  duration_ms: 0.773467
+  type: 'test'
+  ...
+# Subtest: alternate language alone can be updated without unrelated main writes
+ok 7 - alternate language alone can be updated without unrelated main writes
+  ---
+  duration_ms: 1.086257
+  type: 'test'
+  ...
+# Subtest: unsaved original or spoofed canonical text is rejected
+ok 8 - unsaved original or spoofed canonical text is rejected
+  ---
+  duration_ms: 0.918541
+  type: 'test'
+  ...
+# Subtest: identity, phone, roles and arbitrary paths cannot be bilingual fields
+ok 9 - identity, phone, roles and arbitrary paths cannot be bilingual fields
+  ---
+  duration_ms: 2.366439
+  type: 'test'
+  ...
+# Subtest: wrong target script and misleading status are rejected
+ok 10 - wrong target script and misleading status are rejected
+  ---
+  duration_ms: 0.81649
+  type: 'test'
+  ...
+# Subtest: manual absent suggestion can be stored pending
+ok 11 - manual absent suggestion can be stored pending
+  ---
+  duration_ms: 0.456161
+  type: 'test'
+  ...
+# Subtest: mixed text retains its original without fabricated translation
+ok 12 - mixed text retains its original without fabricated translation
+  ---
+  duration_ms: 0.226964
+  type: 'test'
+  ...
+# Subtest: oversized description is rejected
+ok 13 - oversized description is rejected
+  ---
+  duration_ms: 0.499985
+  type: 'test'
+  ...
+# Subtest: specialized career objective supports translation without role claims
+ok 14 - specialized career objective supports translation without role claims
+  ---
+  duration_ms: 0.929256
+  type: 'test'
+  ...
+# Subtest: specialized translation cannot be forged for a protected or absent field
+ok 15 - specialized translation cannot be forged for a protected or absent field
+  ---
+  duration_ms: 1.849779
+  type: 'test'
+  ...
+# Subtest: specialized translation must match changed text exactly
+ok 16 - specialized translation must match changed text exactly
+  ---
+  duration_ms: 0.698036
+  type: 'test'
+  ...
+# Subtest: existing legacy Save payload remains compatible
+ok 17 - existing legacy Save payload remains compatible
+  ---
+  duration_ms: 0.882077
+  type: 'test'
+  ...
+# Subtest: Kotlin and backend allowlists agree
+ok 18 - Kotlin and backend allowlists agree
+  ---
+  duration_ms: 0.332478
+  type: 'test'
+  ...
+# Subtest: profile saving stays disabled on live Firebase even with matching flag
+ok 19 - profile saving stays disabled on live Firebase even with matching flag
+  ---
+  duration_ms: 1.211952
+  type: 'test'
+  ...
+# Subtest: explicit same-project staging flag is required
+ok 20 - explicit same-project staging flag is required
+  ---
+  duration_ms: 0.266953
+  type: 'test'
+  ...
+# Subtest: simple personal bio is validated and trimmed
+ok 21 - simple personal bio is validated and trimmed
+  ---
+  duration_ms: 12.708844
+  type: 'test'
+  ...
+# Subtest: unverified phone and DOB changes rejected
+ok 22 - unverified phone and DOB changes rejected
+  ---
+  duration_ms: 0.248405
+  type: 'test'
+  ...
+# Subtest: all unsupported keys rejected
+ok 23 - all unsupported keys rejected
+  ---
+  duration_ms: 0.950568
+  type: 'test'
+  ...
+# Subtest: identity names cannot be blank or unbounded
+ok 24 - identity names cannot be blank or unbounded
+  ---
+  duration_ms: 0.1493
+  type: 'test'
+  ...
+# Subtest: date and family Member ID validation
+ok 25 - date and family Member ID validation
+  ---
+  duration_ms: 0.441549
+  type: 'test'
+  ...
+# Subtest: cannot enable marriage/job when age ineligible
+ok 26 - cannot enable marriage/job when age ineligible
+  ---
+  duration_ms: 0.57076
+  type: 'test'
+  ...
+# Subtest: job opt in allowed for adult and donor eligibility enforced
+ok 27 - job opt in allowed for adult and donor eligibility enforced
+  ---
+  duration_ms: 0.779036
+  type: 'test'
+  ...
+# Subtest: dependent lookup result is always unverified, regardless of malicious input
+ok 28 - dependent lookup result is always unverified, regardless of malicious input
+  ---
+  duration_ms: 0.409222
+  type: 'test'
+  ...
+# Subtest: duplicated, self and malformed dependent IDs blocked
+ok 29 - duplicated, self and malformed dependent IDs blocked
+  ---
+  duration_ms: 0.185522
+  type: 'test'
+  ...
+# Subtest: dependent verified IDs cannot be chosen from client
+ok 30 - dependent verified IDs cannot be chosen from client
+  ---
+  duration_ms: 0.2994
+  type: 'test'
+  ...
+# Subtest: specialized arbitrary fields and verified status are rejected
+ok 31 - specialized arbitrary fields and verified status are rejected
+  ---
+  duration_ms: 0.535307
+  type: 'test'
+  ...
+# Subtest: specialized roles are self-reported editable fields only
+ok 32 - specialized roles are self-reported editable fields only
+  ---
+  duration_ms: 0.077194
+  type: 'test'
+  ...
+# Subtest: career save requires adult opt-in
+ok 33 - career save requires adult opt-in
+  ---
+  duration_ms: 0.377615
+  type: 'test'
+  ...
+# Subtest: career education and employment record fields must be bounded
+ok 34 - career education and employment record fields must be bounded
+  ---
+  duration_ms: 0.39396
+  type: 'test'
+  ...
+# Subtest: matrimonial private draft requires explicit interest
+ok 35 - matrimonial private draft requires explicit interest
+  ---
+  duration_ms: 0.31297
+  type: 'test'
+  ...
+# Subtest: payload rejects injected keys and empty submission
+ok 36 - payload rejects injected keys and empty submission
+  ---
+  duration_ms: 0.646991
+  type: 'test'
+  ...
+# Subtest: malformed revision is rejected
+ok 37 - malformed revision is rejected
+  ---
+  duration_ms: 0.321272
+  type: 'test'
+  ...
+# Subtest: overlapping career employment months count once
+ok 38 - overlapping career employment months count once
+  ---
+  duration_ms: 0.269136
+  type: 'test'
+  ...
+# Subtest: malformed employment intervals and duplicate current employment are rejected
+ok 39 - malformed employment intervals and duplicate current employment are rejected
+  ---
+  duration_ms: 0.287353
+  type: 'test'
+  ...
+# Subtest: future or fabricated donor dates do not enter the profile
+ok 40 - future or fabricated donor dates do not enter the profile
+  ---
+  duration_ms: 0.197921
+  type: 'test'
+  ...
+# Subtest: specialized draft carries a non-forgeable revision expectation
+ok 41 - specialized draft carries a non-forgeable revision expectation
+  ---
+  duration_ms: 0.315904
+  type: 'test'
+  ...
+# Subtest: backend specialized key contract includes every Kotlin profile form field
+ok 42 - backend specialized key contract includes every Kotlin profile form field
+  ---
+  duration_ms: 1.277699
+  type: 'test'
+  ...
+# Subtest: invalid fresher input cannot bypass the Career profile form
+ok 43 - invalid fresher input cannot bypass the Career profile form
+  ---
+  duration_ms: 0.325158
+  type: 'test'
+  ...
+# Subtest: Matrimonial age and height must be bounded and ordered
+ok 44 - Matrimonial age and height must be bounded and ordered
+  ---
+  duration_ms: 1.963767
+  type: 'test'
+  ...
+# Subtest: Career auto-publication requires complete records, keeps partial owner drafts hidden
+ok 45 - Career auto-publication requires complete records, keeps partial owner drafts hidden
+  ---
+  duration_ms: 0.70759
+  type: 'test'
+  ...
+# Subtest: Pass 11: incomplete Career employment rows stay private drafts, not auto-published
+ok 46 - Pass 11: incomplete Career employment rows stay private drafts, not auto-published
+  ---
+  duration_ms: 0.502569
+  type: 'test'
+  ...
+# Subtest: Pass 11: malformed, future, reversed and duplicate-current employment cannot save
+ok 47 - Pass 11: malformed, future, reversed and duplicate-current employment cannot save
+  ---
+  duration_ms: 0.6869
+  type: 'test'
+  ...
+# Subtest: live project always blocked even with matching flags
+ok 48 - live project always blocked even with matching flags
+  ---
+  duration_ms: 0.80305
+  type: 'test'
+  ...
+# Subtest: canonical owner-only PDF and photo Storage paths
+ok 49 - canonical owner-only PDF and photo Storage paths
+  ---
+  duration_ms: 0.253082
+  type: 'test'
+  ...
+# Subtest: CV set and removal are constrained to career field
+ok 50 - CV set and removal are constrained to career field
+  ---
+  duration_ms: 0.657908
+  type: 'test'
+  ...
+# Subtest: photo list is owner-only, unique, bounded and cannot force publication
+ok 51 - photo list is owner-only, unique, bounded and cannot force publication
+  ---
+  duration_ms: 1.146516
+  type: 'test'
+  ...
+# Subtest: bad revisions and extra request fields are rejected
+ok 52 - bad revisions and extra request fields are rejected
+  ---
+  duration_ms: 0.161547
+  type: 'test'
+  ...
+# Subtest: specialized record ownership is not inferred from client assertions
+ok 53 - specialized record ownership is not inferred from client assertions
+  ---
+  duration_ms: 0.166755
+  type: 'test'
+  ...
+# Subtest: matrimonial publication requires adult opt-in and explicit photo consent
+ok 54 - matrimonial publication requires adult opt-in and explicit photo consent
+  ---
+  duration_ms: 0.634393
+  type: 'test'
+  ...
+# Subtest: restrict inappropriate matrimonial and inconsistent partner age
+ok 55 - restrict inappropriate matrimonial and inconsistent partner age
+  ---
+  duration_ms: 0.174827
+  type: 'test'
+  ...
+# Subtest: stored object metadata must have exact MIME type and size
+ok 56 - stored object metadata must have exact MIME type and size
+  ---
+  duration_ms: 0.283066
+  type: 'test'
+  ...
+# Subtest: Pass 11: children disclosures are validated before Matrimonial publication
+ok 57 - Pass 11: children disclosures are validated before Matrimonial publication
+  ---
+  duration_ms: 0.493966
+  type: 'test'
+  ...
+# Subtest: Pass 11: Matrimonial height and privacy settings cannot be forged at publication
+ok 58 - Pass 11: Matrimonial height and privacy settings cannot be forged at publication
+  ---
+  duration_ms: 0.368612
+  type: 'test'
+  ...
+1..58
+# tests 58
+# suites 0
+# pass 58
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 137.205723

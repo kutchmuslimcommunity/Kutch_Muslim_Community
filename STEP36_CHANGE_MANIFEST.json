@@ -1,0 +1,143 @@
+{
+  "step": 36,
+  "date": "2026-11-13",
+  "baseline": "KMC_Step35_COMPLETE_NATIVE_SOURCE_20261113.zip",
+  "previous_file_count": 564,
+  "new_file_count": 582,
+  "changed_files_count": 25,
+  "changed_files": [
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP36.md",
+      "status": "added",
+      "sha256": "4b2707024f15e8ae6c3c0d412eaf09339b614a127e924526d34064c19d0cdbd9"
+    },
+    {
+      "path": "STEP36_RELIGIOUS_BILINGUAL_SECURITY_STATUS.md",
+      "status": "added",
+      "sha256": "bd489e2f8f5d2366fc303f2e0fe56dad7c611daabbbd43277e132d4b7ab0f0ee"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionBilingualFields.kt",
+      "status": "added",
+      "sha256": "ef6b1b16597be057fbcd1cdab3953d6ddba71e3605f151a6dd375355b58eac6a"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionTimePickerUi.kt",
+      "status": "added",
+      "sha256": "1a3c3995319465d80652f1453986817b4523dc0bbdd843cbc74dcabab277d99b"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/KmcReligiousScreen.kt",
+      "status": "modified",
+      "sha256": "e8fe2bc154c2e7ea6c0570eb8258c272ddb4f77e2de829ce6e901260ce0fc986"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/ReligiousData.kt",
+      "status": "modified",
+      "sha256": "ba537794b939d183dc229170695e66d1d7966d74ce66734f9b6cb5fe5e0e0973"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/ReligiousUi.kt",
+      "status": "modified",
+      "sha256": "6f794c715c313b65f067f87e6a68c50e2f9719f2f824c916f67c8dc8fc713b4a"
+    },
+    {
+      "path": "functions/index.js",
+      "status": "modified",
+      "sha256": "c027dabd5adf988ab25dcce635d59198da1d38abc39331591047c29e879a7408"
+    },
+    {
+      "path": "functions/institution_policy.js",
+      "status": "added",
+      "sha256": "85c275f68908bb74dbde5d777282fd3a29af571efc45aa059cc9980e3cd440f5"
+    },
+    {
+      "path": "functions/institution_policy.test.js",
+      "status": "added",
+      "sha256": "0f46e4ab78eced96146a9da7671337c3f0e91d601370e5c6f865302aa8f99d9c"
+    },
+    {
+      "path": "functions/institutions.js",
+      "status": "added",
+      "sha256": "e05710f9c1f7567fcac35b63ded899aaba56448bc78a1f1c30f112970458d083"
+    },
+    {
+      "path": "functions/institutions_callable.test.js",
+      "status": "added",
+      "sha256": "9680927ae8532cbda476be9c251f4a77fdc0248c74239f2ffc913fc61799041c"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "sha256": "1d4a787c63bb790196097e1f60ee569c38d05a435003ab7d2f0eadc40a4bd9a3"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "status": "modified",
+      "sha256": "f664e33fc2033d65dd70de2e38d94a37fef2d66ed15c124a5ef82132e047e42c"
+    },
+    {
+      "path": "tools/ui_bilingual_coverage.json",
+      "status": "modified",
+      "sha256": "338972cc5b85748799274d730790d9d1d1e75d0af3bfceaf83b196d35a34b965"
+    },
+    {
+      "path": "tools/verify_step36_institutions.py",
+      "status": "added",
+      "sha256": "88569490936b15ca2b8fc8adaea70689b97d4fc840ec6415e0409ff2215b870f"
+    },
+    {
+      "path": "verification/step36/android_compile_attempt.log",
+      "status": "added",
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/step36/backend_tests.log",
+      "status": "added",
+      "sha256": "32ba31d0dedddc6cd6edcf288846dd40d8b7cfb38b1a5496d1f047f67a9e80da"
+    },
+    {
+      "path": "verification/step36/callable_contract.log",
+      "status": "added",
+      "sha256": "b5f2655f7e4b539cc7b8202e952fb135fe3f0d82a327a92e8773f3790c97da9b"
+    },
+    {
+      "path": "verification/step36/institution_security_contract.log",
+      "status": "added",
+      "sha256": "8dd0f66a41b65bb684165a80de4e7a277b637157a300e5364e724c9b4a20a353"
+    },
+    {
+      "path": "verification/step36/js_syntax.log",
+      "status": "added",
+      "sha256": "baf1c87cb5ecac06ceade614bdaebc3a6c8c0edffcaa08cecf1455b87f833e9d"
+    },
+    {
+      "path": "verification/step36/kotlin_models.log",
+      "status": "added",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "verification/step36/release_gate.log",
+      "status": "added",
+      "sha256": "ab5d728076069064638a65cb3336dcd137115fd505f0162817ba56fc5948aae2"
+    },
+    {
+      "path": "verification/step36/ui_bilingual_coverage.log",
+      "status": "added",
+      "sha256": "c6a916a4c687a5087001d51de6f4329820d20af12d8f399909aae16dde5251e1"
+    },
+    {
+      "path": "verification/step36/ui_separation.log",
+      "status": "added",
+      "sha256": "664895a678a86b3d05497f633864e573ab14c4fa6c5bb749e8db626427faa89f"
+    }
+  ],
+  "checks": {
+    "backend_tests": "301 passed",
+    "ui_contract": "15 passed",
+    "firebase_callable_names": "29/29",
+    "full_android_build": "BLOCKED before compile: Gradle DNS error",
+    "emulator_and_device": "NOT RUN",
+    "release": "BLOCKED"
+  }
+}

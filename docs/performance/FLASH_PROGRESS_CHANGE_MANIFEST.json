@@ -1,0 +1,41 @@
+{
+  "baseline": "KMC_V49_FLASH_FOUNDATION_COMPLETE_PROJECT.zip",
+  "status": "partial source candidate; not V60 complete",
+  "added": [
+    "app/src/androidTest/java/com/kutchmuslim/enterprise/features/flash/FlashDirectoryRoomTest.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/shared/FlashResourcePolicy.kt",
+    "core/database/src/main/java/com/kutchmuslim/enterprise/core/database/FlashDirectoryDao.kt",
+    "core/database/src/main/java/com/kutchmuslim/enterprise/core/database/FlashDirectoryPage.kt",
+    "docs/performance/FLASH_BENCHMARK_RESULTS.md",
+    "docs/performance/FLASH_IMPLEMENTATION_STATUS.md",
+    "docs/performance/FLASH_NEXT_IMPLEMENTATION_GATES.md",
+    "tools/flash_integration.test.cjs",
+    "tools/flash_storage_sqlite_test.py",
+    "verification/flash_backend_node.log",
+    "verification/flash_js_syntax.log",
+    "verification/flash_selected_contracts.log",
+    "verification/flash_source_suite_comparison.md",
+    "verification/flash_sqlite.log"
+  ],
+  "modified": [
+    ".github/workflows/kmc-verification.yml",
+    "app/src/main/java/com/kutchmuslim/enterprise/KmcApplication.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/emergency/Ambulance/AmbulanceRepository.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/home/HomeOfflineCache.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/home/NearbyMasjid.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/CandidatePhotoBitmap.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/common/data/PrivateProfileSaveOutbox.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionDirectoryFirebase.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionDirectoryRepository.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/shared/CallablePages.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/shared/OfflineDirectoryLoader.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/shared/PagedList.kt",
+    "core/database/src/main/java/com/kutchmuslim/enterprise/core/database/KmcDatabase.kt",
+    "functions/institutions.js",
+    "functions/institutions_callable.test.js",
+    "tools/jobs_warm_return_contract.test.cjs"
+  ],
+  "removed": [],
+  "unchanged_count": 1473,
+  "protected_files_checked": 52
+}

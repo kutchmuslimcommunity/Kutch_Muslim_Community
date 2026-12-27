@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-14",
+  "baseline": "Step 39 complete source",
+  "files": [
+    {
+      "path": "functions/institutions.js",
+      "size": 18676,
+      "sha256": "f54a5611d699564573159c1bc8771337a5ca5c4c33837f49c9e79f213aab6c65"
+    },
+    {
+      "path": "functions/institutions_callable.test.js",
+      "size": 14198,
+      "sha256": "39d37cfb429df0898a4b0ba3d85e15be642d689008d23457209e303e53448fde"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionHistoryUi.kt",
+      "size": 7452,
+      "sha256": "5f6d52370f122d6c41426a1b6ad5c25ee8c95a24ce64a48c963d9c679373d7de"
+    },
+    {
+      "path": "STEP40_CONTACT_IDENTITY_STATUS.md",
+      "size": 3613,
+      "sha256": "8dcb414ed079222ac467e82c44143a17e288336f993331c6fd2416760e3a7a97"
+    },
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP40.md",
+      "size": 4515,
+      "sha256": "ba227f6ebd1b57fe1f9b7305f68b1eac3b3bcd164d84ef8cf98baf94e0d26b8d"
+    },
+    {
+      "path": "KMC_Step40_ALL_CHANGED_FILES_COPY_PASTE_20261114.md",
+      "size": 40759,
+      "sha256": "8fd1e15fcf24b9cdeff8030cdcb8f7eb9ae2930dca7369939925e1bd29635350"
+    }
+  ]
+}

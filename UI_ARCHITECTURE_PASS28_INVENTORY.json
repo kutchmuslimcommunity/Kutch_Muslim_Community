@@ -1,0 +1,340 @@
+{
+  "baseline": "App-Wide Logic Pass 27 full ZIP",
+  "pass": "UI Architecture Pass 28",
+  "date": "2026-11-15",
+  "scope": "static source audit of every Kotlin feature module, UI-to-repository separation checks",
+  "counts": {
+    "featureKotlinFiles": 150,
+    "dedicatedUiFiles": 40,
+    "screenFiles": 22,
+    "featureDirectories": 19,
+    "dedicatedUiFilesWithDirectFirebaseAccess": 0
+  },
+  "featureAreas": [
+    {
+      "area": "admin",
+      "kotlinFiles": 7,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/admin/KmcAdminDeskScreen.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/admin/KmcAdminRoleScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/admin/AdminDeskUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/admin/AdminRoleUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/admin/AdminDeskRepository.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/admin/AdminOtpStepUpRepository.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/admin/AdminRoleRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/admin/KmcAdminRoleScreen.kt"
+      ]
+    },
+    {
+      "area": "auth",
+      "kotlinFiles": 9,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcLoginScreen.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcPasswordRecoveryScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/auth/LoginSupportUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/auth/LoginUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/auth/RecoveryUi.kt"
+      ],
+      "repositoryFiles": [],
+      "composableFilesWithFirebaseImportsOrCalls": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcCensusActivationDialog.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcFirstLoginOtpDialog.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcPasswordRecoveryScreen.kt"
+      ]
+    },
+    {
+      "area": "bilingual",
+      "kotlinFiles": 4,
+      "screenFiles": [],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/bilingual/BilingualEntryUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/bilingual/BilingualConversionRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    },
+    {
+      "area": "content",
+      "kotlinFiles": 4,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/content/KmcUpdatesScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/content/UpdatesUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/content/UpdatesRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    },
+    {
+      "area": "directory",
+      "kotlinFiles": 5,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/directory/KmcSpecializedDirectoryScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/directory/SpecializedContactUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/directory/SpecializedDirectoryUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/directory/SpecializedContactRepository.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/directory/SpecializedDirectoryRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    },
+    {
+      "area": "family",
+      "kotlinFiles": 5,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/family/KmcFamilyTreeScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/family/FamilyTreeUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/family/FamilyRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/family/KmcFamilyTreeScreen.kt"
+      ]
+    },
+    {
+      "area": "feedback",
+      "kotlinFiles": 5,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/KmcFeedbackScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/FeedbackUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/FeedbackRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    },
+    {
+      "area": "help",
+      "kotlinFiles": 4,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/help/HelpUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/help/HelpRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    },
+    {
+      "area": "home",
+      "kotlinFiles": 9,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/home/KmcHomeScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/home/NearbyMasjidUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/home/HomeRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/home/KmcHomeScreen.kt"
+      ]
+    },
+    {
+      "area": "jobs",
+      "kotlinFiles": 3,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/KmcJobsScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/JobsUi.kt"
+      ],
+      "repositoryFiles": [],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    },
+    {
+      "area": "members",
+      "kotlinFiles": 4,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/members/KmcLeadershipScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/members/LeadershipUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/members/LeadershipRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    },
+    {
+      "area": "polls",
+      "kotlinFiles": 4,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/polls/KmcPollsScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/polls/PollsUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/polls/PollsRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    },
+    {
+      "area": "profile",
+      "kotlinFiles": 28,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberPrivacyConsentUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfileChromeUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfileFormUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/PrivateProfileThumbnailUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedMediaContent.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedMediaUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedProfileContent.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedStructuredContent.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberPrivacyConsentRepository.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfileRepository.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/PrivateThumbnailRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt"
+      ]
+    },
+    {
+      "area": "publish",
+      "kotlinFiles": 9,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/publish/KmcPublicationReviewScreen.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/publish/KmcPublishScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/publish/PublicationBilingualInputUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/publish/PublicationReviewUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/publish/PublishUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/publish/PublicationRepository.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/publish/PublicationReviewRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    },
+    {
+      "area": "registration",
+      "kotlinFiles": 11,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/registration/KmcRegistrationScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/registration/RegistrationUi.kt"
+      ],
+      "repositoryFiles": [],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    },
+    {
+      "area": "religious",
+      "kotlinFiles": 12,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/religious/KmcInstitutionHistoryScreen.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/religious/KmcInstitutionReviewScreen.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/religious/KmcReligiousScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionHistoryUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionReviewUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionTimePickerUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/religious/ReligiousUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionHistoryRepository.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionReviewRepository.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionSubmissionRepository.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/religious/ReligiousData.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    },
+    {
+      "area": "safety",
+      "kotlinFiles": 19,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/KmcSafetyScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyConfirmationsUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyExpectedRouteUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyFamilyMapUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyMemberDetailsUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyPlacesUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyTimelinePlaybackUi.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationRepository.kt",
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyRepository.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/safety/KmcSafetyScreen.kt"
+      ]
+    },
+    {
+      "area": "settings",
+      "kotlinFiles": 2,
+      "screenFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/settings/KmcSettingsScreen.kt"
+      ],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/settings/SettingsUi.kt"
+      ],
+      "repositoryFiles": [],
+      "composableFilesWithFirebaseImportsOrCalls": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/settings/KmcSettingsScreen.kt"
+      ]
+    },
+    {
+      "area": "shared",
+      "kotlinFiles": 6,
+      "screenFiles": [],
+      "visualUiFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/shared/MemberFeatureUi.kt"
+      ],
+      "repositoryFiles": [
+        "app/src/main/java/com/kutchmuslim/enterprise/features/shared/PagedData.kt"
+      ],
+      "composableFilesWithFirebaseImportsOrCalls": []
+    }
+  ],
+  "unfinished": [
+    "KmcMemberProfileScreen large inline layout/state, not yet completely view-model-separated",
+    "KmcPasswordRecoveryScreen staged workflow still has embedded controller/platform logic and password-write disabled",
+    "Safety foreground and GPS pipeline requires full Android/Firebase integration",
+    "SpecializedContactRequestsDialog receives repository and needs deeper view/state decoupling",
+    "Other screen coordinators may still have Firebase Auth and UI platform calls, static scan cannot certify separation end to end",
+    "10 bilingual source areas flagged previously require field-by-field verification"
+  ],
+  "verification": {
+    "backendTests": "516 passed",
+    "offlineSecurityTests": "32 passed",
+    "existingAndNewSourceTests": "215 passed",
+    "androidBuild": "blocked before compilation by gradle distribution download",
+    "firebaseEmulator": "not run",
+    "realDevice": "not run"
+  },
+  "warning": "A source-level scan cannot certify every button, form, visual layout or server workflow."
+}

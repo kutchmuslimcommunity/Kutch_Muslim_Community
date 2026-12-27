@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-15",
+  "baseline": "KMC_SAFETY_ORIGINAL_PARITY_PASS23_COMPLETE_SOURCE_20261114.zip",
+  "stage": "Safety Pass 24",
+  "source_changed_or_added": 6,
+  "changes": [
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyOfflineQueue.kt",
+      "size_bytes": 6124,
+      "sha256": "a76bd4b44493c8dfb189ed5efee26b2bf8e493e31bc06b324e92cee009ff5637"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationService.kt",
+      "size_bytes": 14608,
+      "sha256": "f1943ba475c8babb65eab67ff8cb6c1b4f1d6790b1a0378e5d03475dd1447c85"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyBatchAcknowledgement.kt",
+      "size_bytes": 926,
+      "sha256": "2a38873445973c239d6ce91fe8fc99d314af509b8b1e733d8b8e26fafc025f80"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationRepository.kt",
+      "size_bytes": 17603,
+      "sha256": "ae5106c6fe6cfdb973fba69301dfcb167cfc2bef85a5a91b90a8f403413d0856"
+    },
+    {
+      "path": "tools/safety_pass24_ack_smoke.kt",
+      "size_bytes": 1406,
+      "sha256": "236831c43c842d5042661584757281b1364163df9a982f206b6444d8f14098de"
+    },
+    {
+      "path": "tools/safety_pass24_lifecycle.test.cjs",
+      "size_bytes": 2636,
+      "sha256": "1fa3ef9cc490cb0205725f0b60f2227816f881eeec7e2acbb9128962e272e100"
+    }
+  ],
+  "logs": [
+    "verification/pass24/android_compile_attempt.log",
+    "verification/pass24/backend_tests.log",
+    "verification/pass24/js_syntax.log",
+    "verification/pass24/kotlin_ack_smoke.log",
+    "verification/pass24/kotlin_smoke_compile.log",
+    "verification/pass24/lifecycle_tests.log",
+    "verification/pass24/security_tests.log",
+    "verification/pass24/source_contracts.log"
+  ],
+  "full_android_build": "blocked: Gradle distribution not available; services.gradle.org DNS failed",
+  "tests": {
+    "backend_pass": 493,
+    "offline_security_pass": 31,
+    "source_contracts_pass": 196,
+    "new_kotlin_smoke_pass": 10
+  }
+}

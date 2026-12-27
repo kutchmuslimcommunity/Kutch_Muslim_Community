@@ -1,0 +1,15 @@
+{
+  "step": 16,
+  "runtime": "local Node 22; no Firebase CLI/Android SDK/Gradle distribution",
+  "backend_tests": 150,
+  "backend_failed": 0,
+  "offline_security_checks": 23,
+  "offline_security_failed": 0,
+  "javascript_syntax": "pass",
+  "kotlin_callable_contract": 19,
+  "missing_local_exports": [],
+  "firebase_emulator": "not executed",
+  "android_build": "not executed",
+  "real_device": "not executed",
+  "firebase_deployment": "not performed"
+}

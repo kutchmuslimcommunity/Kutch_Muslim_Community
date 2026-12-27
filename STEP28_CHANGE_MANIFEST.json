@@ -1,0 +1,66 @@
+{
+  "step": 28,
+  "base": "KMC_Step27_COMPLETE_NATIVE_SOURCE_20261113.zip",
+  "updated_at": "2026-11-13",
+  "changed_files": [
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcLoginScreen.kt",
+      "sha256": "242656ab42d1f76adad2898d96d851694f13524e9a28fafff6cd195571ed0c85",
+      "action": "modified",
+      "size": 9446
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/auth/LoginUi.kt",
+      "sha256": "afd0fedde3f03e14d0f854738f25f0a1268a29360c4ef760515486520183ae1d",
+      "action": "added",
+      "size": 28160
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/auth/LoginSupportUi.kt",
+      "sha256": "bf67f99da46bdd0effb0ea8caf4faab77d37ceb50001210878e00e51fc0f5806",
+      "action": "added",
+      "size": 13812
+    },
+    {
+      "path": ".github/workflows/kmc-verification.yml",
+      "sha256": "8441035c925e11de77e752b6982f341955c0adf4ab595cb30fb84963138e6f78",
+      "action": "modified",
+      "size": 4823
+    },
+    {
+      "path": "tools/verify_ui_separation.py",
+      "sha256": "87ab541b371fd32ffdebfd2629d2ae89fffecdf4cecfab89855b101af504194f",
+      "action": "modified",
+      "size": 4994
+    },
+    {
+      "path": "tools/step28_login_ui_test.py",
+      "sha256": "60f65540d77c1d1c2cbd2ad272af90012a957032591ce8ba7f81f1197561854b",
+      "action": "added",
+      "size": 3457
+    },
+    {
+      "path": "STEP28_LOGIN_UI_STATUS.md",
+      "sha256": "019b31eacc958c82c8a5f604172499d4196a0e7d901157cc2e66720844f10cce",
+      "action": "added",
+      "size": 3090
+    },
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP28.md",
+      "sha256": "ad9a61231db469957bfff02013f86dd3eda0ee1658a2b54a68e8bf50162fbf39",
+      "action": "added",
+      "size": 53931
+    }
+  ],
+  "unchanged_files_verified": 443,
+  "verification": {
+    "backend_tests": 215,
+    "offline_security_tests": 30,
+    "login_ui_contract_tests": 8,
+    "step27_ui_contract_tests": 6,
+    "matched_callable_names": "26/26",
+    "android_build": "blocked: Gradle distribution download",
+    "firebase_emulator": "not executed",
+    "real_device": "not executed"
+  }
+}

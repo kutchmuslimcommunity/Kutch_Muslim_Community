@@ -1,0 +1,195 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // COMPLETE, ISOLATED STAGING RULESET — NEVER merge fragments into live rules.
+    // Firebase Admin SDK bypasses client rules; privileged callables must still
+    // authenticate/authorize every caller and be protected by IAM/App Check.
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function activeProfile(profile) {
+      return profile.get('accountStatus', '') == 'active'
+        && profile.get('accountActivated', false) == true
+        && profile.get('phoneOwnershipVerified', false) == true
+        && profile.get('suspended', false) != true
+        && profile.get('disabled', false) != true
+        && profile.get('deleted', false) != true
+        && profile.get('isDeleted', false) != true
+        // A reviewed death instantly invalidates direct client reads/writes,
+        // even when an existing Firebase Auth token has not expired.
+        && !(profile.get('isAlive', true) in [false, 'No', 'no', 'false', 'Deceased', 'deceased', 'DECEASED', 'dead', 'expired', 'મૃત', 'અવસાન પામેલ'])
+        && profile.get('isDeceased', false) != true
+        && !(profile.get('lifeStatus', '') in ['deceased', 'Deceased', 'DECEASED', 'dead', 'expired', 'મૃત', 'અવસાન પામેલ'])
+        && !(profile.get('status', '') in ['deceased', 'Deceased', 'DECEASED', 'dead', 'expired', 'મૃત', 'અવસાન પામેલ'])
+        && profile.get('deathDate', '') in ['', null]
+        && profile.get('dateOfDeath', '') in ['', null]
+        && profile.get('deceasedAt', null) == null
+        && profile.get('deathRecordedAt', null) == null
+        && profile.get('mobile', '') is string
+        // Phone OTP activation tokens have phone_number. Later email/password
+        // sessions may carry email rather than phone_number. Both are bound
+        // to the same already-activated Firebase UID and server-owned profile.
+        && (request.auth.token.get('phone_number', '') == '+91' + profile.get('mobile', '')
+          || request.auth.token.get('email', '') == profile.get('memberId', '') + '@kutchmuslim.com');
+    }
+
+    function activeOwner(uid) {
+      return signedIn() && request.auth.uid == uid
+        && exists(/databases/$(database)/documents/users/$(uid))
+        && activeProfile(get(/databases/$(database)/documents/users/$(uid)).data);
+    }
+
+    function activeMember() {
+      return signedIn() && activeOwner(request.auth.uid);
+    }
+
+    function selfEditOnly() {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+        // Identity, consent, discovery and statistics edits need server checks.
+        'bio', 'profilePhotoUrl', 'updatedAt'
+      ]);
+    }
+
+    match /users/{uid} {
+      // A Phone Auth UID alone is not an active community account.
+      // NOTE: encrypted/PIN-protected data require a separate solution;
+      // a guessed mobile-number password is still a high-risk credential.
+      allow get: if activeOwner(uid);
+      allow list, create, delete: if false;
+      allow update: if activeOwner(uid) && selfEditOnly()
+        && request.resource.data.get('bio', '') is string
+        && request.resource.data.get('bio', '').size() <= 2000;
+
+      match /specializedProfiles/{type} {
+        // All specialized records are PRIVATE. Search uses a server-generated
+        // allowlisted projection, not a client query of these documents.
+        allow get, list: if activeOwner(uid);
+        // ALL mutations are server-controlled. Profile Save, attachment
+        // metadata and Matrimonial visibility use separately authorized
+        // callables. Owner-only reads remain permitted.
+        allow create, update, delete: if false;
+      }
+    }
+
+    match /news/{id} {
+      // Client queries must include whereEqualTo('status','Approved').
+      // Firestore rules do not filter out pending records automatically.
+      allow get, list: if activeMember() && resource.data.status == 'Approved';
+      allow create, update, delete: if false;
+    }
+
+    match /feedback_tickets/{id} {
+      // Server-owned identity, assignee, replies and status. A client must not
+      // forge moderator routing, member details, or admin responses.
+      // submitMyFeedbackV2/listMyFeedbackV2 expose only owner-approved fields.
+      allow read, write: if false;
+    }
+    match /enterpriseMemberFeedbackLimitsV2/{uid} { allow read, write: if false; }
+    // Server-only one-active-invitation lock; never expose tracking pairs.
+    match /enterpriseSafetyInvitationPairsV2/{id} { allow read, write: if false; }
+
+
+    // Admin SDK/Cloud Functions ONLY. Client-created submissions are NEVER
+    // accepted; unauthenticated intake is restricted to the callable.
+    // Server-approved opt-in leadership projections + lookup throttling state.
+    // Step 11: all consent changes and appointment approvals are server-owned.
+    match /enterpriseMemberPrivacyAuditV2/{id} { allow read, write: if false; }
+    match /enterpriseMemberPreferenceAuditV2/{id} { allow read, write: if false; }
+    match /enterpriseProfileSaveReceiptsV1/{id} { allow read, write: if false; }
+    match /enterpriseMemberProfileAuditV2/{id} { allow read, write: if false; }
+    match /enterpriseSpecializedMediaAuditV2/{id} { allow read, write: if false; }
+    match /enterpriseMatrimonialVisibilityAuditV2/{id} { allow read, write: if false; }
+    match /enterpriseLeadershipAppointmentsV2/{id} { allow read, write: if false; }
+    match /enterpriseLeadershipReviewerScopesV2/{id} { allow read, write: if false; }
+    match /enterpriseLeadershipPublicationAuditV2/{id} { allow read, write: if false; }
+    match /enterprisePublicLeadershipV2/{id} { allow read, write: if false; }
+    match /enterpriseMemberDirectoryRateLimitsV2/{id} { allow read, write: if false; }
+    // Step 16: poll publishing scopes, poll identities, ballots, aggregates and
+    // rate budgets are server-owned. No client may enumerate vote/identity docs.
+    match /enterpriseCommunityPollsV2/{pollId} {
+      allow read, write: if false;
+      match /votes/{uid} { allow read, write: if false; }
+      match /voteShards/{shard} { allow read, write: if false; }
+    }
+    match /enterprisePollPublisherScopesV2/{uid} { allow read, write: if false; }
+    match /enterprisePollPublishingAuditV2/{id} { allow read, write: if false; }
+    match /enterprisePollRequestLimitsV2/{uid} { allow read, write: if false; }
+    match /enterpriseCensusSubmissionsV2/{id} { allow read, write: if false; }
+    match /enterpriseCensusMembersV2/{id} { allow read, write: if false; }
+    // Field-wise census data is private, including every dependent subdocument.
+    // Only the Admin SDK callable writes these paths.
+    match /enterpriseCensusMembersV4/{id} {
+      allow read, write: if false;
+      match /dependents/{dependentId} { allow read, write: if false; }
+    }
+    match /enterpriseMemberIdClaimsV2/{id} { allow read, write: if false; }
+    match /enterpriseCensusSubmissionLimitsV2/{id} { allow read, write: if false; }
+    match /enterpriseCensusReviewAuditV2/{id} { allow read, write: if false; }
+    match /enterpriseCensusActivationAuditV2/{id} { allow read, write: if false; }
+    match /enterpriseRecoverySessionsV2/{id} { allow read, write: if false; }
+    match /enterpriseRecoveryLimitsV2/{id} { allow read, write: if false; }
+    match /enterprise_specialized_directory/{id} { allow read, write: if false; }
+    // Contact grants and quotas are private; only authorized callables expose them.
+    match /enterprise_contact_requests/{id} { allow read, write: if false; }
+    // Stable pair pointer is transaction-owned; clients never see UID links.
+    match /enterprise_contact_pairs/{id} { allow read, write: if false; }
+    match /enterprise_contact_request_limits/{id} { allow read, write: if false; }
+    // Defensive legacy collection guard.
+    match /enterprise_specialized_contact_requests/{id} { allow read, write: if false; }
+    match /community_statistics_member_index_v2/{id} { allow read, write: if false; }
+    match /community_statistics_rollups_v2/{id}/shards/{shard} { allow read, write: if false; }
+    match /community_statistics_config_v2/{id} { allow read, write: if false; }
+
+    // Step 20: moderated public listings, booking requests and catalogs are
+    // Admin SDK-only. Only allowlisted Cloud Functions return approved fields.
+    match /enterpriseCommunitySubmissionsV2/{id} { allow read, write: if false; }
+    match /enterpriseCommunitySubmissionLimitsV2/{id} { allow read, write: if false; }
+    match /enterprisePublicationReviewerScopesV2/{uid} { allow read, write: if false; }
+    match /enterprisePublicationReviewAuditV2/{id} { allow read, write: if false; }
+    match /enterprisePublicListingRateLimitsV2/{id} { allow read, write: if false; }
+    match /enterprisePublicListingsV2/{id} { allow read, write: if false; }
+    match /enterpriseAmbulanceRequestsV2/{id} { allow read, write: if false; }
+    match /enterpriseAmbulanceRequestLimitsV2/{id} { allow read, write: if false; }
+    // Step 36: private moderation and audit documents. Legacy institution
+    // collections stay closed; authorized callables serve approved projections.
+    match /enterpriseInstitutionSubmissionsV2/{id} { allow read, write: if false; }
+    match /enterpriseInstitutionRequestLimitsV2/{id} { allow read, write: if false; }
+    match /enterpriseInstitutionReviewerScopesV2/{id} { allow read, write: if false; }
+    match /enterpriseInstitutionReviewAuditV2/{id} { allow read, write: if false; }
+    match /masjids/{id} { allow read, write: if false; }
+    match /madresas/{id} { allow read, write: if false; }
+    // Step 41: reviewed Trusts are returned only by authenticated, allowlisted callables.
+    match /trusts/{id} { allow read, write: if false; }
+    match /registration_catalogs/{id} { allow read, write: if false; }
+    match /catalogs/{id} { allow read, write: if false; }
+
+    // Administration source is backend-only. No mobile client can self-appoint.
+    match /enterpriseAdminAuthorityV2/{uid} { allow read, write: if false; }
+    match /enterpriseAdminProposalsV2/{id} { allow read, write: if false; }
+    match /enterpriseAdminAuditV2/{id} { allow read, write: if false; }
+    match /enterpriseAdminRequestLimitsV2/{id} { allow read, write: if false; }
+    match /enterpriseAdminOtpChallengesV2/{id} { allow read, write: if false; }
+    match /enterpriseAdminOtpLimitsV2/{id} { allow read, write: if false; }
+
+    // Safety consent and check-in signals: only callable APIs perform authorization.
+    // Do not expose UID pairs, emergency status, or tracking relationships through Firestore.
+    match /enterpriseSafetyRelationshipsV2/{id} { allow read, write: if false; }
+    match /enterpriseSafetySignalsV2/{id} { allow read, write: if false; }
+    match /enterpriseSafetySosAcknowledgementsV3/{id} { allow read, write: if false; }
+    match /enterpriseSafetySignalAuditV2/{id} { allow read, write: if false; }
+    match /enterpriseSafetyLimitsV2/{id} { allow read, write: if false; }
+    match /enterpriseSafetyPushDevicesV2/{id} { allow read, write: if false; }
+    // Safety push delivery receipts are callable-only; no direct client access.
+    match /enterpriseSafetyPushReceiptsV4/{id} { allow read, write: if false; }
+    match /enterpriseSafetyLocationSessionsV3/{id} { allow read, write: if false; }
+    match /enterpriseSafetyPlacesV3/{id} { allow read, write: if false; }
+    match /enterpriseSafetyLocationTimelineV3/{uid}/{document=**} { allow read, write: if false; }
+
+
+    // All other collections (including old public directories and admin_roles)
+    // remain closed until explicit, privacy-reviewed contracts are implemented.
+    match /{document=**} { allow read, write: if false; }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "date": "2026-11-14",
+  "baseline": "Pass 10 full Kotlin project",
+  "stage": "Feature Completion Pass 11",
+  "baseline_file_count": 787,
+  "new_or_changed": [
+    {
+      "path": "functions/profile_save_policy.js",
+      "status": "modified",
+      "size_bytes": 21710,
+      "sha256": "ac054a76fb113fe2dcb0b808c6806cd7f19d100354e604c33d5418f6e887a3fc"
+    },
+    {
+      "path": "functions/profile_save_policy.test.js",
+      "status": "modified",
+      "size_bytes": 13288,
+      "sha256": "71646d9630b854a24a4a933a23bdfac1a96443d5554aaff353b3e92a6d992d52"
+    },
+    {
+      "path": "functions/specialized_write_policy.js",
+      "status": "modified",
+      "size_bytes": 6745,
+      "sha256": "93c05e6ced580be2178f3503e14899cb9bb0450e22a150a2a1dfba0ed73083f7"
+    },
+    {
+      "path": "functions/specialized_write_policy.test.js",
+      "status": "modified",
+      "size_bytes": 7505,
+      "sha256": "ebb82b851004bdc4a393a074b9eb69970647685fa2d042c08ced2408b94c9fc4"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedStructuredRules.kt",
+      "status": "modified",
+      "size_bytes": 6438,
+      "sha256": "27ab6a2870f59103296f325996ed83af261c19cc5ee02931cf152c64addba7b2"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedStructuredContent.kt",
+      "status": "modified",
+      "size_bytes": 10152,
+      "sha256": "e7b9eccabc26671ee554b498b01b0aa94f835beb4f05e454888331308e2f30b7"
+    },
+    {
+      "path": "tools/pass11_specialized_contract.test.cjs",
+      "status": "added",
+      "size_bytes": 1948,
+      "sha256": "b4b8c5c1e48def63e5382b89e92666e083b5c7dd93bd23993bb998a4c3211db4"
+    },
+    {
+      "path": "tools/pass11_structured_smoke.kt",
+      "status": "added",
+      "size_bytes": 2108,
+      "sha256": "39263223e8ef369a5c0a1b3050f125eed1a69a0fb8bcd918af6fb2a7f8296d0e"
+    },
+    {
+      "path": "FEATURE_COMPLETION_PASS11_STATUS.md",
+      "status": "added",
+      "size_bytes": 3578,
+      "sha256": "b33d00387546ed8f29ca8adedc5ec13cbfd52a6b8f01613ee731c488fff85c66"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS11_HANDOFF_20261114.md",
+      "status": "added",
+      "size_bytes": 2988,
+      "sha256": "3d627a8c42e5269e84e036ed64eef5fab6da56ecba9ce5febf15c1f1ec352683"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS11_CHANGED_FILES_COPY_PASTE_20261114.md",
+      "status": "added",
+      "size_bytes": 70838,
+      "sha256": "20cd6990de5a03c9fc96a13d74f4d181449ff95e3d31919d9dd42dea87d5c426"
+    },
+    {
+      "path": "verification/pass11/backend_tests.log",
+      "status": "added",
+      "size_bytes": 77170,
+      "sha256": "380eb54b2e4bafcfc972641acf5bdee9831b73f31e6295197bc38ad1a8619f80"
+    },
+    {
+      "path": "verification/pass11/security_offline.log",
+      "status": "added",
+      "size_bytes": 6089,
+      "sha256": "d0521b728c09d9d814fe5caef1b127ef493c9a8edf563e97eda8885d80321828"
+    },
+    {
+      "path": "verification/pass11/source_contracts.log",
+      "status": "added",
+      "size_bytes": 2547,
+      "sha256": "0e7cd8ac63e7fc9431dc95411677dc82b218c51fbef282dd447d206f595597ef"
+    },
+    {
+      "path": "verification/pass11/all_source_tool_contracts.log",
+      "status": "added",
+      "size_bytes": 25543,
+      "sha256": "f6f882f8642536c2da09942e4d6ae863683ff152cf7e35bcff587bc58732d699"
+    },
+    {
+      "path": "verification/pass11/kotlin_structured_smoke.log",
+      "status": "added",
+      "size_bytes": 56,
+      "sha256": "3cdb02994040ea435ddd470e234c5679649ad3e144191147d9315613caaa8368"
+    },
+    {
+      "path": "verification/pass11/android_build_attempt.log",
+      "status": "added",
+      "size_bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/pass11/ui_separation.log",
+      "status": "added",
+      "size_bytes": 146,
+      "sha256": "664895a678a86b3d05497f633864e573ab14c4fa6c5bb749e8db626427faa89f"
+    },
+    {
+      "path": "verification/pass11/bilingual_forms.log",
+      "status": "added",
+      "size_bytes": 728,
+      "sha256": "00114b2d5d3c9ad3c238f586ffcbf06aead1a6cf517631a655822b577f8695c5"
+    },
+    {
+      "path": "verification/pass11/js_syntax_check.log",
+      "status": "added",
+      "size_bytes": 3183,
+      "sha256": "4445892f43179480a9368952574377c7e66071fe26866391ab9da17da712f145"
+    }
+  ],
+  "backend_tests_passed": 403,
+  "offline_security_tests_passed": 30,
+  "source_contract_tests_passed": 123,
+  "kotlin_smoke_assertions_passed": 6,
+  "android_build_verified": false,
+  "firebase_emulator_verified": false,
+  "live_firebase_mutation": false,
+  "new_or_changed_file_count": 21
+}

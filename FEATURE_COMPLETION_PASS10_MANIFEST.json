@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-14",
+  "baseline": "KMC_FEATURE_COMPLETION_PASS9_COMPLETE_SOURCE_20261114.zip",
+  "stage": "Feature Completion Pass 10",
+  "source_and_test_changed_files": [
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedMediaContent.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedMediaPaths.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedPrivateMedia.kt",
+    "security/staging/storage.rules",
+    "security/staging/tests/storage.rules.test.cjs",
+    "tools/pass10_media_paths_smoke.kt",
+    "tools/pass10_private_media_contract.test.cjs"
+  ],
+  "changed_existing": 4,
+  "added_before_manifest": 15,
+  "removed": [],
+  "files": [
+    {
+      "path": "FEATURE_COMPLETION_PASS10_STATUS.md",
+      "status": "added",
+      "bytes": 4199,
+      "sha256": "40882ca7b9fd9bd28e24178e85766a6a84593727a989829c3ee73eb05d62028a"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS10_CHANGED_FILES_COPY_PASTE_20261114.md",
+      "status": "added",
+      "bytes": 37624,
+      "sha256": "abb260f670eef210441bac1b49330941c0a2be824ed1864701d5e904d1ce1b5e"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS10_HANDOFF_20261114.md",
+      "status": "added",
+      "bytes": 3309,
+      "sha256": "29e7d19129ae96571b98c6e92b848fc3372ccb8b9e098261abd8f61da4bfa6e5"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedMediaContent.kt",
+      "status": "modified",
+      "bytes": 12003,
+      "sha256": "89fcbb385f1312acc8c426dbf480e9a4828eefdbbe48c5d3ca65b8b3c8a3ec4a"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedMediaPaths.kt",
+      "status": "added",
+      "bytes": 920,
+      "sha256": "d2347761e9fea76b757c8bb8d7a203d69e9d62f4daed74634297fee99a2d4c33"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedPrivateMedia.kt",
+      "status": "modified",
+      "bytes": 8889,
+      "sha256": "f0d26136ad1025b823327da6450a7f1a6415dc1a32bfa81b57a385667dfc3ef3"
+    },
+    {
+      "path": "security/staging/storage.rules",
+      "status": "modified",
+      "bytes": 3935,
+      "sha256": "6c763ff09ac39fc5ceb478b7acaa8154f3cd1140b4a539a089930e54a29ef2b2"
+    },
+    {
+      "path": "security/staging/tests/storage.rules.test.cjs",
+      "status": "modified",
+      "bytes": 6815,
+      "sha256": "6a64baf4bb48da581b68747916f68bc4ff6ffd1df559df98c191027b4f83b1b1"
+    },
+    {
+      "path": "tools/pass10_media_paths_smoke.kt",
+      "status": "added",
+      "bytes": 1006,
+      "sha256": "52a95eeaac9fff21eaef4af98157ee0e56aa999a5690dbcb101ca7c9b26d8797"
+    },
+    {
+      "path": "tools/pass10_private_media_contract.test.cjs",
+      "status": "added",
+      "bytes": 3130,
+      "sha256": "ccbe69b9957d4238b2f91fa1aadefef71571874613ff050dc0d27ddf7451f684"
+    },
+    {
+      "path": "verification/pass10/android_build_attempt.log",
+      "status": "added",
+      "bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/pass10/backend_tests.log",
+      "status": "added",
+      "bytes": 76253,
+      "sha256": "f7da46ea3cefbb85cc9f6b9b80118101db74414518c8a8425489ac3a070c0611"
+    },
+    {
+      "path": "verification/pass10/bilingual_coverage.log",
+      "status": "added",
+      "bytes": 490,
+      "sha256": "a3ed7c2e6f6d6788f237645f67739d33a8dcdac0ab3e7a0a2b82c588b0f73556"
+    },
+    {
+      "path": "verification/pass10/media_paths_smoke.log",
+      "status": "added",
+      "bytes": 45,
+      "sha256": "7023683ece135d45456776cc27c1b99112a0baa3a29bce989434c2c550818902"
+    },
+    {
+      "path": "verification/pass10/private_media_contract.log",
+      "status": "added",
+      "bytes": 1487,
+      "sha256": "8f4dbb8748071c82380f38c6aa4027bb099da6f6fa2d91b2090f34cb6eae160e"
+    },
+    {
+      "path": "verification/pass10/profile_regression.log",
+      "status": "added",
+      "bytes": 988,
+      "sha256": "f8a088c65debe2f2815f1b43d696cbbff7b98529583d0c07d34453ad110da9d5"
+    },
+    {
+      "path": "verification/pass10/security_offline.log",
+      "status": "added",
+      "bytes": 6091,
+      "sha256": "470dd9bf54714f7c6ab555b7fc1caf9c871bfec242c79eb03eb2670e60bd3a24"
+    },
+    {
+      "path": "verification/pass10/toolchain_contract.log",
+      "status": "added",
+      "bytes": 1902,
+      "sha256": "4615c09a3768c7097ec62ee3893c39435f93c47d4fe3b3dc98fc9c4d5271e031"
+    },
+    {
+      "path": "verification/pass10/ui_separation.log",
+      "status": "added",
+      "bytes": 146,
+      "sha256": "664895a678a86b3d05497f633864e573ab14c4fa6c5bb749e8db626427faa89f"
+    }
+  ],
+  "build_status": "Gradle wrapper network download failed; Android module not compiled; no Firebase deployment"
+}

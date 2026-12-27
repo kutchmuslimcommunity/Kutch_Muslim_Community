@@ -1,0 +1,156 @@
+{
+  "baseline": "V33.9",
+  "version": "V34.0",
+  "changes": [
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/matrimonial/MatrimonialFirebase.kt",
+      "type": "modified",
+      "sha256": "423dbdabece99b8b4424efbcc8a890ba4624357f996493c7f77186ecaf8a5c1d"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/matrimonial/matrimonialUI.kt",
+      "type": "modified",
+      "sha256": "956ba438ea069644e382558f8ed32eae92c0fc5f79f3b5a11dcfb70e07d06d8a"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/common/bilingual/ProfileBilingualFields.kt",
+      "type": "modified",
+      "sha256": "358640f9f1dc78141fb7db5d69b42e4dcf2bd4d942b264d14cde5c4555cf3199"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/common/data/ProfileSaveWorker.kt",
+      "type": "modified",
+      "sha256": "db5b6fafcda1b4f04e07d19442860573ea3119d87f04e3fda267a22424397aa4"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/main/controller/MemberProfileController.kt",
+      "type": "modified",
+      "sha256": "c299ae11010be0f26f4fc9b1a985cd7a96a4cb2f6e44586a0d468fcb84a4f2fc"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/main/controller/MemberProfileEffects.kt",
+      "type": "modified",
+      "sha256": "ec783750f7610e2dace381135b6e6c8b4ad4eb64968af03b60264f9463ff42f1"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/main/logic/MemberProfileSaveLogic.kt",
+      "type": "modified",
+      "sha256": "0b9d2e8e3796937e20c5fff3d259813ea059e010ebbf14f8b33b45ea0dbf9ef5"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/main/state/MemberProfileState.kt",
+      "type": "modified",
+      "sha256": "9c66a3e682795f7291aa821cef6182cb981d5cfdba43654a2b833620a94e4bc9"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/main/ui/MemberProfileUi.kt",
+      "type": "modified",
+      "sha256": "fefbb5692b15f9bb7cd04554e82fd77bc4493ce169c71a63ab5513073c5fde88"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/specialized/common/data/SpecializedProfileFirebaseDataSource.kt",
+      "type": "modified",
+      "sha256": "b4106cf59a7667801e82c4c5c1e464fa50f001dcc87a6fab001ceb2257b77287"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/specialized/common/logic/SpecializedFieldVisibility.kt",
+      "type": "modified",
+      "sha256": "8753119c4617d2ff3e2aa1ba2e97bd4832cefe33e582a8c8f01c0bf8ed7d488d"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/specialized/common/media/SpecializedMediaContent.kt",
+      "type": "modified",
+      "sha256": "56ede6622e6510002f0ea23164da1bae58f0aecb4c27602ee0e2a961c5c33d48"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/specialized/common/media/SpecializedMediaUi.kt",
+      "type": "modified",
+      "sha256": "eeeb0c2b03da7364021acd857a92d954dfc1af9fb682203c1fa6b0ff81112be5"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/specialized/common/validation/SpecializedProfileValidation.kt",
+      "type": "modified",
+      "sha256": "e0e5a69a79c25868218037cd12f44fcc91790ffcb107fb226145b9da215dd0eb"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/specialized/matrimonial/MatrimonialChildrenUi.kt",
+      "type": "modified",
+      "sha256": "aaea68c7384a511968559936c7cb7090362aa4c0cb53035e43c85b2d1cbe7897"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/specialized/matrimonial/MatrimonialChoiceUi.kt",
+      "type": "added",
+      "sha256": "589da54929dd5c602bcde7d0b3f8983e3171600a7a0add383a8c01515e7e2f19"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/specialized/matrimonial/MatrimonialProfileLogic.kt",
+      "type": "modified",
+      "sha256": "8786f0ac5497b7f5f2404ddbba4f8dc8dc22ef13526a31ee24b9edd16adfbc21"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/specialized/matrimonial/MatrimonialProfileUi.kt",
+      "type": "modified",
+      "sha256": "94c4ef5dd19112f1009b4c2699518ab7894b1cb4323a5ac57f1727ea7bfbba41"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/specialized/matrimonial/MatrimonialRecordsValidation.kt",
+      "type": "modified",
+      "sha256": "baf5207b196d54e4a0f58886949814973c1295d773c20f9a1ffd43c9b89ca4ed"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/specialized/matrimonial/MatrimonialValidationV34.kt",
+      "type": "added",
+      "sha256": "4060cbb378211a2530887d1d8a20b6ec155f79696220c6a626cb2a99e53e13e8"
+    },
+    {
+      "path": "functions/census_directory.js",
+      "type": "modified",
+      "sha256": "dcfb0ca34a8ddc0b3313e6b9945b396619da00fbad03f8e8d8384ce675a4ed18"
+    },
+    {
+      "path": "functions/matrimonial_directory_overlay.js",
+      "type": "added",
+      "sha256": "98296f80464632f67d405ec12865d258fc6eaec85e1546164eaf5db423aaecaa"
+    },
+    {
+      "path": "functions/matrimonial_listing_fields.js",
+      "type": "added",
+      "sha256": "2db7edb327920ecc6ab325b27fb0680cf882372f71e47749b8b7b752b5ecb8e1"
+    },
+    {
+      "path": "functions/matrimonial_owner_save_policy.js",
+      "type": "added",
+      "sha256": "92f7c1e76b71046dfeb661a17f5f2a747fc1802ede21035716f4e509b71f4a07"
+    },
+    {
+      "path": "functions/matrimonial_v34.test.js",
+      "type": "added",
+      "sha256": "653d4dbcec21f4dc9bf405c3f6f9edd7f09700b5fc152a8fb7381372bdb3afce"
+    },
+    {
+      "path": "functions/package.json",
+      "type": "modified",
+      "sha256": "9cf2b9bd29147593021054d1425e26b3238277049010545aaefd11ddb3b88af1"
+    },
+    {
+      "path": "functions/profile_save.js",
+      "type": "modified",
+      "sha256": "11815c4815f1cb315637057c09eac674c6aeb8494dee633602bc9a64707507a7"
+    },
+    {
+      "path": "functions/profile_save_policy.js",
+      "type": "modified",
+      "sha256": "1a095a9fc80b0985a203d1db89b92f0da56832029c5dd0d92dfe2e7e98f3425b"
+    },
+    {
+      "path": "functions/specialized_projection.js",
+      "type": "modified",
+      "sha256": "4434a3a29e5c8b45804d18d771b391b00c750f2160a1ca5407074a77bfa1f0e6"
+    },
+    {
+      "path": "KMC_V34_0_MATRIMONIAL_HANDOFF.md",
+      "type": "added",
+      "sha256": "293e8b109d6ff260fd7b9cc8f4d713d185f8a32a5eb1fa951c439a12ea7dcb0a"
+    }
+  ]
+}

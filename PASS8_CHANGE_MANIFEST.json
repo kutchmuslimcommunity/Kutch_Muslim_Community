@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-14",
+  "baseline": "Feature Completion Pass 7 complete source",
+  "stage": "Feature Completion Pass 8",
+  "file_count_before_manifest": 753,
+  "changes": [
+    {
+      "path": "FEATURE_COMPLETION_PASS8_STATUS.md",
+      "change": "added",
+      "sha256": "1cc2b8292678e858ae5bc85f071a456f7141ac5a46be999bdb57a6e3763bdee5"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS8_CHANGED_FILES_COPY_PASTE_20261114.md",
+      "change": "added",
+      "sha256": "4707b083b800bad0f4a7b0302322bf6977b2edb11fa681d50b4536bf37e195b8"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS8_HANDOFF_20261114.md",
+      "change": "added",
+      "sha256": "b9b1e528b60a74ff7107feddeb61ecaa26882080adbcdae9facaa177027f46d1"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+      "change": "modified",
+      "sha256": "5f2f21d4a38440f3dd56bdfa6b7c0050cc56acf03d5e91b1a099c5195aeada2c"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfileRepository.kt",
+      "change": "added",
+      "sha256": "b1073d2b3f965add7e5331f523365d228889a962571b281d0d7ada59620c5e2c"
+    },
+    {
+      "path": "security/staging/tests/offline.guard.test.cjs",
+      "change": "modified",
+      "sha256": "a200c8f8222eb6f6dc91d2a03a86e28a3731b032cdbe86dc6a532bccf2594463"
+    },
+    {
+      "path": "tools/pass8_member_profile_repository_contract.test.cjs",
+      "change": "added",
+      "sha256": "babdfadd03dc1f8021268f2e12b5d2378cc02789f4d400388a5d2123e03484dc"
+    },
+    {
+      "path": "verification/feature-completion-pass8/android_build_attempt.log",
+      "change": "added",
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/feature-completion-pass8/backend_tests.log",
+      "change": "added",
+      "sha256": "f45b1d7154da368f72aebd05cc340d78ed6fa9446c2115e4a56d2ff3ccc19b74"
+    },
+    {
+      "path": "verification/feature-completion-pass8/previous_contracts.log",
+      "change": "added",
+      "sha256": "f6292ac9ec056ae29536898579ea8f10c890e6ee47a835d7378a6c997034603b"
+    },
+    {
+      "path": "verification/feature-completion-pass8/profile_source_contracts.log",
+      "change": "added",
+      "sha256": "070ce112ac2d3aaaab6e1d2517c4dfb0eceb9ffd70f777807a22eb4739ab3532"
+    },
+    {
+      "path": "verification/feature-completion-pass8/security_tests.log",
+      "change": "added",
+      "sha256": "9c3aac1839961a607fa4bc3fd524656cc9c9da530a9873f3c07ae28d35e6e189"
+    }
+  ],
+  "removed": [],
+  "verification": {
+    "backend_tests_passed": 395,
+    "offline_security_tests_passed": 30,
+    "profile_source_contracts_passed": 17,
+    "previous_source_contracts_passed": 19,
+    "android_compiled": false,
+    "firebase_staging_deployed": false
+  }
+}

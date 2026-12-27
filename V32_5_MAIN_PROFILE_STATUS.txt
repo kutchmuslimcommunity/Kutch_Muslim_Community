@@ -1,0 +1,107 @@
+KMC 2.0 V32.5 - Scoped Main Profile functionality
+28 November 2026
+
+Baseline: KMC_V32_4_MODERN_MAIN_PROFILE_FULL_PROJECT.zip
+Baseline SHA-256: 106f031be23ba4c7936d420acbea6391d7e4c69396807877bbb9d0b84cfe66aa
+Existing Firebase project: kutchmuslimcommunity-12f45
+
+Implemented
+
+Main Profile now validates changed supported text before sending Save: first name
+and surname up to 100 UTF-16 code units, bio up to 500, social/political positions
+up to 160. Server limits match the existing bilingual contract. Invalid control
+characters and multiline names are rejected; English/Gujarati and multiline
+descriptions remain supported. Errors select the affected existing tab. Untouched
+historical text is preserved without truncation and excluded from the new client
+text checks. Existing required identity/date/family checks still apply.
+
+Quick Preferences now sends the displayed profile's updatedAt revision with the
+selected key/value. The authenticated server checks it again inside the transaction
+before any writes. Stale, malformed and unauthorized requests fail without partial
+writes or audits. The app reports success only for saved:true with the matching
+key/value. Existing users-document observation remains the source of displayed
+saved values and specialized-page availability; no new reads/listeners or local
+optimistic preference changes were added.
+
+Existing ownership/App Check/eligibility checks and atomic users/Census V2/V4
+synchronization remain. The first three choices synchronize only their selected
+canonical field. The four professional/leadership choices remain private flags
+and grant no roles. Current-revision no-op retries create no duplicate audits;
+selected-field census repair remains server-side. No specialized details are
+deleted on opt-out. Conflicting Firebase project aliases now fail the staging
+preference gate closed.
+
+Scope deliberately remains small. Main Profile production saving still accepts
+only the existing name/surname/monthly-income/private-text boundary and supported
+bilingual changes. Unsupported family/demographic/catalog/consent/specialized edits
+still fail atomically. This increment does not complete all Main Profile fields or
+enable any production feature. The existing UI continues to expose fields that
+are awaiting their verified save workflows.
+
+Verification
+
+Final backend discovery suite: 666/666 PASS, zero failures/skips.
+Focused Main Profile/preference suite: 90/90 PASS (included in the 666 total).
+Checked-in backend syntax check: PASS.
+Runtime: Node v24.20.0; deployed functions declare Node 22, which was not tested.
+Backend tests use pure policies and mocked Firebase/in-memory transactions.
+They do not verify actual Firestore rules, deployed triggers or live security.
+
+Focused Kotlin/JUnit: 17/17 PASS, including 10 new tests and 7 existing regression
+tests. Compiled the actual eight pure Kotlin source files and four JUnit classes
+with cached Kotlin 2.4.10, Java 21.0.13, JVM target 11 and JUnit 4.13.2; no source
+stubs. This verifies logic, not the Android app or Firebase SDK wiring.
+Android :app:testDebugUnitTest and :app:assembleDebug: BLOCKED/FAILED before app
+source compilation. Two offline Gradle 9.6 attempts exited 1. The stacktrace shows
+GeneratedClassCompilationException caused by AccessDeniedException while closing
+the cached gradle-base-services-9.6.0.jar during generated catalog compilation.
+An elevated retry was submitted but interrupted without a completed execution
+result. It was not an automatic approval rejection. No known build remains active.
+No verified APK, Android Gradle unit-test run, installation or release build.
+The installed Java 21/SDK 37 toolchain was used without changing project build
+configuration. Full Android/Firebase SDK wiring compilation remains unverified.
+
+Compose instrumentation/device testing and Firebase emulator testing: NOT RUN.
+Legacy tools/pass9_profile_validation_contract.test.cjs uses pre-modularization
+paths in V32.4 and was not counted as an executed verification gate.
+
+Preservation and delivery
+
+875 original files compared against the exact V32.4 ZIP: 864 byte-identical,
+11 modified, zero removed. Added: 3 Kotlin source/test files plus this status file.
+All UI/rendering/style files, Family Tree, registration/authentication, specialized
+profiles, Firebase configuration, rules and feature gate files are byte-identical.
+No existing live member data was read or written. No Firebase deployment, rules
+deployment, installation, migration, environment-file edit or gate activation ran.
+
+The full-project ZIP contains every original file plus the scoped changes.
+The changed-files ZIP contains complete files at their exact project paths.
+KMC_V32_5_COMPLETE_CHANGED_FILES.txt also contains their full text, not diffs.
+The manifest lists before/after SHA-256 hashes. Every delivered ZIP entry was
+read back and matched to the inspected source. Generated caches/build outputs
+and machine-specific configuration are excluded.
+
+Release compatibility and status
+
+No live deployment is authorized or performed. Existing production gates remain
+unchanged. Actual deployed state/rules/App Check/triggers were not inspected.
+This archive is a tested source increment, not production-readiness evidence.
+
+The quick-preference contract now requires {key,value,revision} and acknowledges
+{saved:true,key,value}. Older two-field clients are rejected; the updated app also
+rejects older responses without saved:true. The updated callable and Android app
+must be coordinated before enabling the feature. Never turn on gates merely to
+make these tests pass. Earlier production authorization/deployment prerequisites
+in V32_1_MAIN_PROFILE_SAVE_STATUS.md remain outstanding.
+
+Reproduce backend checks from the project functions directory:
+  node --test
+  node --test profile_save_policy.test.js profile_bilingual_save.test.js profile_bilingual_callable.test.js member_preferences_policy.test.js member_preferences_callable.test.js
+  npm run check
+
+Android checks to run with a working local Android toolchain:
+  .\gradlew.bat :app:testDebugUnitTest :app:assembleDebug
+
+Next bounded step: choose one currently unsupported Main Profile field group and
+define its server validation and field-wise synchronization before enabling its
+save path. Preserve the frozen UI and existing family/auth/specialized workflows.

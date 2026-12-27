@@ -1,0 +1,169 @@
+{
+  "title": "KMC Safety Advanced Implementation Pass 21",
+  "date": "2026-11-14",
+  "baseline": "KMC_SAFETY_COMPLETION_COMPLETE_SOURCE_20261114.zip",
+  "not_production_ready": true,
+  "backend_tests": 472,
+  "offline_security_tests": 31,
+  "source_contract_tests": 177,
+  "android_build_status": "Blocked before Kotlin compilation by DNS resolution of services.gradle.org",
+  "staging_deployed": false,
+  "source_changes": [
+    {
+      "path": "KMC_SAFETY_ADVANCED_PASS21_HANDOFF_20261114.md",
+      "status": "added",
+      "size_bytes": 2642,
+      "sha256": "ae3774500e79d594e39e9a23a909589d1199eff6c93be90d77ff09bae16616f0"
+    },
+    {
+      "path": "SAFETY_ADVANCED_PASS21_STATUS.md",
+      "status": "added",
+      "size_bytes": 7068,
+      "sha256": "101d3bc669fb0f05d2209c5d0d32fb909cde357a7d5d7c2f9f25ee188f51bf0e"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kutchmuslim/enterprise/features/safety/SafetyManifestDeviceTest.kt",
+      "status": "added",
+      "size_bytes": 1917,
+      "sha256": "3b4f57eeba1854eee691e7097e9135ec05ff0115ffbb17a97465a695de968529"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/KmcSafetyScreen.kt",
+      "status": "modified",
+      "size_bytes": 24534,
+      "sha256": "a41d1080d0f4e8e096171b0461b2610f3526cbff2a34d7c73d20863b9e369f79"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationRepository.kt",
+      "status": "modified",
+      "size_bytes": 10726,
+      "sha256": "59261a6232311bf7b28cc050efbb1aba469d08388d620fdc24e82e9b2c7d8608"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationService.kt",
+      "status": "modified",
+      "size_bytes": 10873,
+      "sha256": "382f37f26a83ac18dba8d30f8db80fcf3277d3c7f9422783f14aa717379cf37c"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationUi.kt",
+      "status": "modified",
+      "size_bytes": 15742,
+      "sha256": "caed3108f35064555930a2211206429060f0e974d6a3badf8555f07c4d899c53"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyRouteSketch.kt",
+      "status": "added",
+      "size_bytes": 2158,
+      "sha256": "38ebf0d82be0977edde0d0139142445c154f47900b67f1b6a8ba3cddce3b8f89"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyUi.kt",
+      "status": "modified",
+      "size_bytes": 19789,
+      "sha256": "2999f6c124ef4996fdde9ec592b6ee877a942bb7d1d8c618ac6f3553acf066a7"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "size_bytes": 5575,
+      "sha256": "010d254b19fef3ef1f0d0cf180d36d62484f30ca71fd669404af0405430e413e"
+    },
+    {
+      "path": "functions/safety_location.js",
+      "status": "modified",
+      "size_bytes": 16604,
+      "sha256": "17512a2e199eecf32003a5e1e3d9898ef91d2d189389e0941cd9756073986cfa"
+    },
+    {
+      "path": "functions/safety_location.test.js",
+      "status": "modified",
+      "size_bytes": 14245,
+      "sha256": "5f6ac99d5b96ad8b7c5284f09be3f17de032317496075770eb0ff9eba4336bc0"
+    },
+    {
+      "path": "functions/safety_location_policy.js",
+      "status": "modified",
+      "size_bytes": 5110,
+      "sha256": "bfc69d8d8ca9fd28956e536f94ecf00d2b8a03189b9c2e00da6a042dfedafc0e"
+    },
+    {
+      "path": "functions/safety_trip_policy.js",
+      "status": "added",
+      "size_bytes": 6644,
+      "sha256": "7aab106ccfb5308185673e31984fe94e49a30d12fd6ec1672abb085b02a9a5fc"
+    },
+    {
+      "path": "functions/safety_trip_policy.test.js",
+      "status": "added",
+      "size_bytes": 3344,
+      "sha256": "85f7d4ac2a8dc8723e8afd1ff0e617f6706039aab6b0f4cfb040366d795eb650"
+    },
+    {
+      "path": "tools/run_safety_emulator_route.ps1",
+      "status": "added",
+      "size_bytes": 2121,
+      "sha256": "d8e546b8e147f609f3361c9ab6b6cbcb25f7faffe3bb61f591282204610e1a35"
+    },
+    {
+      "path": "tools/safety_trip_completion_contract.test.cjs",
+      "status": "added",
+      "size_bytes": 3396,
+      "sha256": "8c060f2b5e7a368f2e14172a76941da0e7703e204fb386cc4ae70eb710d42a1c"
+    },
+    {
+      "path": "tools/ui_bilingual_coverage.json",
+      "status": "modified",
+      "size_bytes": 7068,
+      "sha256": "bea18f3731c6e4809619ed14eea6f3aa8649dedc95bae733393dc8496199e9f7"
+    },
+    {
+      "path": "verification/safety-trip-final/android_build_attempt.log",
+      "status": "added",
+      "size_bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/safety-trip-final/backend_syntax.log",
+      "status": "added",
+      "size_bytes": 3747,
+      "sha256": "3f40b6d052e32f7b2bd8bc55fa8b26b9eb5f52ee7447b0965102b8d963063756"
+    },
+    {
+      "path": "verification/safety-trip-final/backend_tests.log",
+      "status": "added",
+      "size_bytes": 91238,
+      "sha256": "ef46ae963c0356e786a637a2787a9bd851efde9584811abf04dfc7a2911eccdf"
+    },
+    {
+      "path": "verification/safety-trip-final/bilingual_coverage.log",
+      "status": "added",
+      "size_bytes": 3053,
+      "sha256": "826c06d11e0691892bd4642aed1047a547a134393fded2d6337deedc74e57a90"
+    },
+    {
+      "path": "verification/safety-trip-final/offline_security.log",
+      "status": "added",
+      "size_bytes": 6275,
+      "sha256": "ca91d0355935a1ebf7b3f0cf7985ee2142244e14beae60ae75ba9748bfa202f1"
+    },
+    {
+      "path": "verification/safety-trip-final/repository_kotlinc_with_stubs.log",
+      "status": "added",
+      "size_bytes": 1083,
+      "sha256": "b60f9d31bcdc4494a382c3d6b203e3d766b15ff6d5d34a122a8f63e9c2387b48"
+    },
+    {
+      "path": "verification/safety-trip-final/source_contracts.log",
+      "status": "added",
+      "size_bytes": 36832,
+      "sha256": "832309801187a33d373ba166ab0fa46d51108e39d09b74dc28a7fdb6443e468e"
+    },
+    {
+      "path": "verification/safety-trip-final/ui_separation.log",
+      "status": "added",
+      "size_bytes": 146,
+      "sha256": "664895a678a86b3d05497f633864e573ab14c4fa6c5bb749e8db626427faa89f"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "step": 17,
+  "date": "2026-11-12",
+  "base": "KMC_Step16_COMPLETE_NATIVE_SOURCE_20261112.zip",
+  "release_status": "NOT_READY",
+  "verified": {
+    "backend_tests": 154,
+    "offline_security_tests": 24,
+    "callable_export_pairs": 19,
+    "js_syntax": "pass",
+    "standalone_kotlin_compile": "pass"
+  },
+  "blocked": [
+    "gradle_distribution_download",
+    "android_sdk_unavailable",
+    "firebase_cli_unavailable",
+    "physical_android_device_unavailable",
+    "live_staging_not_tested"
+  ],
+  "modified_or_added_files": [
+    {
+      "path": "functions/polls_callable.test.js",
+      "sha256": "4bc56104e7aaf303c001870fc23f4c8f9ae263f2399476d22f42130fe81404fe"
+    },
+    {
+      "path": "functions/package.json",
+      "sha256": "6f5f2a46c8f02fffd05d6c1772b85d8ab2f07b98dc617580a1e8f1b713f8d490"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "sha256": "f19b249f7a9356c8bf2661cc2f96c52b83cbce2fb8aa92c96acb1ed0c0ad1815"
+    },
+    {
+      "path": "security/staging/storage.rules",
+      "sha256": "4c2ca68c7eeccd334feaa99e00094b0e371ccbac57f06a3fde628030a12d989a"
+    },
+    {
+      "path": "security/staging/tests/offline.guard.test.cjs",
+      "sha256": "c7786b4e3672e0cf9f6ebecfe4715767510c4362d51762ff399e04370dae2646"
+    },
+    {
+      "path": "STEP17_BUILD_AND_RULES_REPORT.md",
+      "sha256": "ebeb395498a3860ae07d10f64fe77a23bedcc35d14bfac397ad48a40ef7272cb"
+    },
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP17.md",
+      "sha256": "63982e417022cd38dac0ee09832edea7921dd5a7c1f06fa29382ba164c5ccaac"
+    }
+  ],
+  "deployed_changes": false,
+  "notes": "Backend handler tests use stubs. Static rules checks do not compile/emulate Firebase rules."
+}

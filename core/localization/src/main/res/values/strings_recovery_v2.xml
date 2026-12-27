@@ -1,0 +1,12 @@
+<resources>
+    <string name="kmc_recovery_v2_intro">Enter your Member ID, date of birth and registered mobile number to recover your password.</string>
+    <string name="kmc_recovery_v2_mobile">Registered Mobile Number</string>
+    <string name="kmc_recovery_v2_mobile_hint">Enter 10-digit mobile number</string>
+    <string name="kmc_recovery_v2_invalid_mobile">Enter a valid 10-digit mobile number.</string>
+    <string name="kmc_recovery_v2_invalid_details">Please check your recovery details and try again.</string>
+    <string name="kmc_recovery_v2_password_rules">Use 10 to 128 characters, including letters and numbers. Do not include your Member ID or mobile number.</string>
+    <string name="kmc_recovery_v2_updates_locked">Password updates are currently disabled for development testing. Your existing password has not been changed.</string>
+    <string name="kmc_recovery_v2_signed_in">An account is already signed in. Please sign out before starting password recovery.</string>
+    <string name="kmc_recovery_v2_resend">Resend OTP</string>
+    <string name="kmc_recovery_v2_auto_code">SMS verification was detected. Tap Verify OTP to continue.</string>
+</resources>

@@ -1,0 +1,76 @@
+﻿{
+    "feature":  "FLASH 3.0 Jobs V61.2",
+    "date":  "2026-12-11",
+    "productionDeployed":  false,
+    "schemaVersionChanged":  false,
+    "files":  [
+                  {
+                      "path":  "app/src/main/java/com/kutchmuslim/enterprise/features/shared/CallablePages.kt",
+                      "sha256":  "1f027283c8af6347d01ee86dda93629f390c8ec1e127297c09694e07684998ec"
+                  },
+                  {
+                      "path":  "app/src/main/java/com/kutchmuslim/enterprise/features/shared/DirectoryReadState.kt",
+                      "sha256":  "10dcddfcd4f99b07c74033f982a70abdadc07f9d803e2d61d8927332bfa16173"
+                  },
+                  {
+                      "path":  "app/src/main/java/com/kutchmuslim/enterprise/features/shared/OfflineDirectoryLoader.kt",
+                      "sha256":  "ed718f2db7698fbedd4f2877b4c94bc151701e6c1ee42a4977f14b5e773c4071"
+                  },
+                  {
+                      "path":  "app/src/main/java/com/kutchmuslim/enterprise/features/directory/SpecializedDirectoryRepository.kt",
+                      "sha256":  "1e08b1f2063544846abfff5387ae6bac95f3a10fa348f4fd5a63c11ae0bbc7ef"
+                  },
+                  {
+                      "path":  "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/KmcJobsScreen.kt",
+                      "sha256":  "953f45db8c59c8247b43bcc0c4a0b3c50f88daff3888be15a8e98ea4cbb9dc60"
+                  },
+                  {
+                      "path":  "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/CachedJobsScreen.kt",
+                      "sha256":  "a9bbff88d8e5ec0a0131a62453d315a6af1be935e0baac471e7df7ec11f7b357"
+                  },
+                  {
+                      "path":  "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/JobsUi.kt",
+                      "sha256":  "8061f987671296c9670d9cf38e811e778662cf55e8f31083d4c884ec63d1d4f9"
+                  },
+                  {
+                      "path":  "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/JobsModels.kt",
+                      "sha256":  "c7c7f3e13b37297ae72940d6e08eb446ee954e32d24df84f11e5cb610043afd3"
+                  },
+                  {
+                      "path":  "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/JobsAccessPolicy.kt",
+                      "sha256":  "ec07499f681b24a31fd10ce28b5129e2cb4ed307abcb489dff1d28a75db27eda"
+                  },
+                  {
+                      "path":  "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/JobsErrorPresentation.kt",
+                      "sha256":  "e66394ad4ec2d6a067e44e594c18e704349f7df0740f367648d549bc4e1025ea"
+                  },
+                  {
+                      "path":  "core/database/src/main/java/com/kutchmuslim/enterprise/core/database/DirectoryPageDao.kt",
+                      "sha256":  "6158c67f563df2809972dbdb7a31e699b9607b1bf8e15c65b2c8fd4677bc2ac0"
+                  },
+                  {
+                      "path":  "app/src/test/java/com/kutchmuslim/enterprise/features/shared/CallablePagesTest.kt",
+                      "sha256":  "73989d15d0a652eaed9ad35677d76c93c0fd084089a9b9223b06f35081e1901e"
+                  },
+                  {
+                      "path":  "app/src/test/java/com/kutchmuslim/enterprise/features/shared/DirectoryCachePolicyTest.kt",
+                      "sha256":  "7120eb965a72de0757d738db11ebbfb6e1ef01365956b5a3595130329e4b2c50"
+                  },
+                  {
+                      "path":  "app/src/test/java/com/kutchmuslim/enterprise/features/jobs/JobsAccessPolicyTest.kt",
+                      "sha256":  "5f6fd574b873202eae9c9d56ce75b3b589cec964ff614c32e101b233e13de50e"
+                  },
+                  {
+                      "path":  "app/src/test/java/com/kutchmuslim/enterprise/features/jobs/JobsErrorPresentationTest.kt",
+                      "sha256":  "2d810508f495ae5bf5263fa59dcbf04f55da2d7dc1d62ddd4864210488070512"
+                  },
+                  {
+                      "path":  "tools/flash3_jobs_cache_test.py",
+                      "sha256":  "84ab92ce7ab78c0bd0605d92b5ef47990d7edfe74799d98007729491419a257e"
+                  },
+                  {
+                      "path":  "tools/jobs_warm_return_contract.test.cjs",
+                      "sha256":  "9dfbde59dd8b81511db75bf7175c7ee0ce08b9f9b69938667636c37af7e4effc"
+                  }
+              ]
+}

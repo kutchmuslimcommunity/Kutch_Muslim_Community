@@ -1,0 +1,15 @@
+{
+  "name": "kmc-staging-rules-tests",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test:emulator": "firebase --config ../../../firebase.staging.json emulators:exec --project demo-kmc-step9 --only firestore,storage \"node --test --test-concurrency=1 firestore.rules.test.cjs storage.rules.test.cjs\"",
+    "test:syntax": "node --check firestore.rules.test.cjs && node --check storage.rules.test.cjs",
+    "test:offline": "node --test offline.guard.test.cjs ../../../tools/staging_contract.test.cjs"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^4.0.0",
+    "firebase": "^11.0.0",
+    "firebase-tools": "^15.0.0"
+  }
+}

@@ -1,0 +1,33 @@
+﻿{
+    "feature":  "FLASH 3.0 Jobs V61.2",
+    "date":  "2026-12-11",
+    "status":  "Ready for dedicated-device validation; not production certified",
+    "debugAssemblyPassed":  true,
+    "optimizedUnsignedReleaseAssemblyPassed":  true,
+    "releaseLintEnabled":  true,
+    "incrementalLintAnalyzerCrashRecoveredByFreshProcess":  true,
+    "hostJUnit":  {
+                      "suites":  34,
+                      "tests":  199,
+                      "failures":  0,
+                      "errors":  0,
+                      "skipped":  0
+                  },
+    "focusedSourceChecks":  {
+                                "initialBaselineFailed":  3,
+                                "obsoleteAssertionsUpdated":  3,
+                                "initialBaselinePassed":  50,
+                                "failed":  0,
+                                "passed":  53
+                            },
+    "sqliteBehaviorChecks":  {
+                                 "passed":  6,
+                                 "failed":  0
+                             },
+    "manifestFiles":  17,
+    "manifestHashMismatches":  0,
+    "physicalDeviceTestsRun":  false,
+    "performanceMetricsMeasured":  false,
+    "backendEmulatorOrLoadTestsRun":  false,
+    "productionDeployed":  false
+}

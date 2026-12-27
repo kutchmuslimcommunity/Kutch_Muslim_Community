@@ -1,0 +1,118 @@
+{
+  "step": 25,
+  "date": "2026-11-13",
+  "baseline": "KMC_Step24_COMPLETE_NATIVE_SOURCE_20261113.zip",
+  "status": "Staging source; production and real Android compilation unverified",
+  "files": [
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt",
+      "bytes": 3525,
+      "sha256": "2b9a5624e22abe23584fd193ef11e9d9a4d2644ff9e450d56a2e3f0d64eaf35d"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/HelpUi.kt",
+      "bytes": 9003,
+      "sha256": "d32ecda9c639c8856ac26c2e57f1cf009b2e01c503ddcafef877a27d4968b805"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/HelpModels.kt",
+      "bytes": 1446,
+      "sha256": "9b2ba0595902bcf016809139b033942ed9d9fe5b17521d66a1c47e1a637a510f"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/HelpRepository.kt",
+      "bytes": 2739,
+      "sha256": "2b54fef0a851ba7ad87d97ad8d9806106e2c53e967ff1ad3447edd8a7bf61f41"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/KmcFeedbackScreen.kt",
+      "bytes": 2178,
+      "sha256": "b348ac64b4cfadc3ef51bdf0232f5ecd7f254b35f7d93b22fa8b0e17e62f89ed"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/FeedbackUi.kt",
+      "bytes": 6382,
+      "sha256": "d73e498cdea59d74a10f57018eb341b1ee8df0776ad8249de78fd220d6860912"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/FeedbackModels.kt",
+      "bytes": 558,
+      "sha256": "2de6c323284c8ea0e11acee1312d4bc23112747de0af735f8f7f414bb8b49577"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/FeedbackRepository.kt",
+      "bytes": 1413,
+      "sha256": "d2e44b6f2a5b410dcbc8504af097ee480424171d6e144b1ed586c98a21cdc3e3"
+    },
+    {
+      "path": "app/src/debug/java/com/kutchmuslim/enterprise/ui/previews/KmcFeatureUiPreviews.kt",
+      "bytes": 6777,
+      "sha256": "460ce84ad64747fc4e6b6ce6177c55e2892315ec1bcbac6e0d41d1e30e12b9ec"
+    },
+    {
+      "path": "functions/index.js",
+      "bytes": 16308,
+      "sha256": "00ea7e9b633e8c88a4e96797dc5a8115207065f7802ec75e3febf2c0dcc90677"
+    },
+    {
+      "path": "functions/package.json",
+      "bytes": 3192,
+      "sha256": "22ebb7f0850f5c5d4473c502f1560e988107269d21cb1839c8570543e1f7b742"
+    },
+    {
+      "path": "functions/member_feedback.js",
+      "bytes": 3773,
+      "sha256": "b4f820a32b3948c81721fdccef6b727b068f14835988e62ba2a9ff6b8b33b1b7"
+    },
+    {
+      "path": "functions/member_feedback_policy.js",
+      "bytes": 2578,
+      "sha256": "46f1a02be347c7effc08951f7460da2584083da937c5cd3207244737b3367bd6"
+    },
+    {
+      "path": "functions/member_feedback_policy.test.js",
+      "bytes": 2718,
+      "sha256": "e6f70b8ba1642695a7c144bafd228c7d435e24f092244d3b48093199262939d6"
+    },
+    {
+      "path": "functions/member_feedback_callable.test.js",
+      "bytes": 5994,
+      "sha256": "9125173f77af13e9f0f6cfb6047c6752aa3bc19ae829b3836f9d21ad2ad3c662"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "bytes": 7501,
+      "sha256": "e024d6898f884bdaa7a36a5a462f1798ffc623f2e69ea8c8c056ddb2dbefe427"
+    },
+    {
+      "path": "security/staging/tests/firestore.rules.test.cjs",
+      "bytes": 16135,
+      "sha256": "77d0965226810d816e32e0ef2ac5d310af38cd23f7430fcba3419a2020787dd7"
+    },
+    {
+      "path": "tools/audit_client_firestore_access.cjs",
+      "bytes": 3976,
+      "sha256": "52efb98e373ac30ba87912b1c75c3c4071adb2b133dbfcf6cbb5ff77bcb29749"
+    },
+    {
+      "path": "tools/client_firestore_access.test.cjs",
+      "bytes": 2159,
+      "sha256": "20e8adda19bd6aaa6f7c2322fedac988d4b41a8cfb0417c91e4e4d240638b500"
+    },
+    {
+      "path": "tools/verify_ui_separation.py",
+      "bytes": 2861,
+      "sha256": "1aa0efe09d35997ea46236bc7124a1affba426d7f3933e0348699507ec7f72b0"
+    },
+    {
+      "path": "STEP25_UI_ARCHITECTURE_STATUS.md",
+      "bytes": 5129,
+      "sha256": "02cab0f8a991c3de4ddb4ddabe6fcd60b500f33f5c70fd328150e606720c2538"
+    },
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP25.md",
+      "bytes": 43992,
+      "sha256": "6ff0f4610e282d49a61ea7e477cb3544ed124ff4d70922bc951733285ad4d834"
+    }
+  ]
+}

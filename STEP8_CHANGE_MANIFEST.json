@@ -1,0 +1,36 @@
+{
+  "step": 8,
+  "baseline": "KMC_Step7_Census_First_STAGING_SOURCE_20261112.zip",
+  "scope": "STAGING_ONLY",
+  "modified_source_files": [
+    "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcCensusActivationDialog.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcLoginScreen.kt",
+    "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/ApprovedCensusActivation.kt",
+    "functions/census_member_activation.js",
+    "functions/census_member_activation_policy.js",
+    "functions/census_member_activation_policy.test.js",
+    "functions/census_registration_policy.js",
+    "functions/census_registration_policy.test.js",
+    "functions/index.js",
+    "functions/package.json"
+  ],
+  "status_file": "STEP8_CENSUS_ACTIVATION_STATUS.md",
+  "tests": {
+    "backend_passing": 69,
+    "android_compile": "blocked_no_gradle_distribution",
+    "firebase_deploy": "not_performed",
+    "device_otp": "not_performed"
+  },
+  "hashes_sha256": {
+    "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcCensusActivationDialog.kt": "00918405fb87fbe25e6d7be7bfc5917aea587bd697bfaded0a13dbbfdbb1e232",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/auth/KmcLoginScreen.kt": "8bdbcec775377ac6f36314cebfe01446a4c503313538b1a23540239b81043a5d",
+    "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/ApprovedCensusActivation.kt": "a84b238c6dacbd08219bfb67f4634764c317696ffc6671135fb8c061b660cfd9",
+    "functions/census_member_activation.js": "ba8e5c897f3d2430dc1fd75253c0cb6366ade64ab5e9c47fdc623a791c9a16ca",
+    "functions/census_member_activation_policy.js": "03c59560f8c776fa747030312684ee98646addf65eecc4671044d9d24d02f8bc",
+    "functions/census_member_activation_policy.test.js": "9014247ca8a956a35f66d638921424d3b748fca48a81024879d2c8d97e36c3f9",
+    "functions/census_registration_policy.js": "b7e0f2dcabbaeaae49c94847f122e5cc6a0c8edfaca8d7e8b3c858b204192699",
+    "functions/census_registration_policy.test.js": "0a2fde8aa2ce4352672df470074b977aaf5abd7b1bb7205d1420aa3ab4f4fa10",
+    "functions/index.js": "d584ae7b272e517de86ecd92f2360e7670457a7efba6223bb5ef16dca958a7e2",
+    "functions/package.json": "c45378bccb936b9f73eea6b2b1510a670bb56943d6e4f7420002489ecdfdee66"
+  }
+}

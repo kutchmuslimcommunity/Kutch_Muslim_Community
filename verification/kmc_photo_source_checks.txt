@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: Jobs preview signature matches UI after contact-request removal
+ok 1 - Jobs preview signature matches UI after contact-request removal
+  ---
+  duration_ms: 1.615794
+  type: 'test'
+  ...
+# Subtest: career listing refetches live phone rather than trusting a fresh redacted page
+ok 2 - career listing refetches live phone rather than trusting a fresh redacted page
+  ---
+  duration_ms: 0.565952
+  type: 'test'
+  ...
+# Subtest: photo URL is requested through an authenticated batched callable
+ok 3 - photo URL is requested through an authenticated batched callable
+  ---
+  duration_ms: 1.388887
+  type: 'test'
+  ...
+# Subtest: photo backend uses owner-bound or explicitly authorized registration paths
+ok 4 - photo backend uses owner-bound or explicitly authorized registration paths
+  ---
+  duration_ms: 3.022577
+  type: 'test'
+  ...
+# Subtest: phone is shown with dial button only for valid directory numbers
+ok 5 - phone is shown with dial button only for valid directory numbers
+  ---
+  duration_ms: 0.646442
+  type: 'test'
+  ...
+# Subtest: cached navigation never promotes the local lease to verified server access
+ok 6 - cached navigation never promotes the local lease to verified server access
+  ---
+  duration_ms: 1.408506
+  type: 'test'
+  ...
+# Subtest: directory cache only branch returns before live memory and network
+ok 7 - directory cache only branch returns before live memory and network
+  ---
+  duration_ms: 0.385924
+  type: 'test'
+  ...
+# Subtest: sampled physical checks use actual tagged content and reject missing references
+ok 8 - sampled physical checks use actual tagged content and reject missing references
+  ---
+  duration_ms: 1.895561
+  type: 'test'
+  ...
+# Subtest: profile tag is attached to actual date-of-birth value only
+ok 9 - profile tag is attached to actual date-of-birth value only
+  ---
+  duration_ms: 0.259105
+  type: 'test'
+  ...
+# Subtest: owner cache uses explicit cache-only read, same UID and existing owner identity checks
+ok 10 - owner cache uses explicit cache-only read, same UID and existing owner identity checks
+  ---
+  duration_ms: 1.55273
+  type: 'test'
+  ...
+# Subtest: offline owner profile skips normal effects, writes and fresh media fetches
+ok 11 - offline owner profile skips normal effects, writes and fresh media fetches
+  ---
+  duration_ms: 1.548174
+  type: 'test'
+  ...
+# Subtest: offline ranking is local and existing permission remains mandatory
+ok 12 - offline ranking is local and existing permission remains mandatory
+  ---
+  duration_ms: 0.496639
+  type: 'test'
+  ...
+# Subtest: shared bounded IO and decode with independent slots
+ok 13 - shared bounded IO and decode with independent slots
+  ---
+  duration_ms: 0.941531
+  type: 'test'
+  ...
+# Subtest: existing RAM limits, epoch and version lease checks preserved
+ok 14 - existing RAM limits, epoch and version lease checks preserved
+  ---
+  duration_ms: 0.206538
+  type: 'test'
+  ...
+# Subtest: Job existing disk namespace, age, authorization and size bounds
+ok 15 - Job existing disk namespace, age, authorization and size bounds
+  ---
+  duration_ms: 0.340868
+  type: 'test'
+  ...
+# Subtest: Matrimonial existing disk namespace, age, authorization and size bounds
+ok 16 - Matrimonial existing disk namespace, age, authorization and size bounds
+  ---
+  duration_ms: 0.247628
+  type: 'test'
+  ...
+# Subtest: Blood existing disk namespace, age, authorization and size bounds
+ok 17 - Blood existing disk namespace, age, authorization and size bounds
+  ---
+  duration_ms: 0.147009
+  type: 'test'
+  ...
+# Subtest: disk decode validates dimensions before allocating full bitmap
+ok 18 - disk decode validates dimensions before allocating full bitmap
+  ---
+  duration_ms: 0.154981
+  type: 'test'
+  ...
+# Subtest: owner memory-only decode off main, cancellation and account generation
+ok 19 - owner memory-only decode off main, cancellation and account generation
+  ---
+  duration_ms: 0.360907
+  type: 'test'
+  ...
+# Subtest: aggregate telemetry only and test retains device data and network settings
+ok 20 - aggregate telemetry only and test retains device data and network settings
+  ---
+  duration_ms: 0.280407
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 149.447064

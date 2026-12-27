@@ -1,0 +1,156 @@
+{
+  "title": "KMC native client Firestore access versus complete staging Rules",
+  "scope": "Static detection of literal Kotlin collection() calls only; dynamic collection names, callables and security semantics require human/Emulator review.",
+  "blockers": [
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt",
+      "line": 26,
+      "collection": "users",
+      "severity": "BLOCKER",
+      "reason": "Collection query of private users is denied (only own document GET is allowed)"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt",
+      "line": 31,
+      "collection": "ambulances",
+      "severity": "BLOCKER",
+      "reason": "No direct client access granted to ambulances by complete staging rules"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt",
+      "line": 33,
+      "collection": "users",
+      "severity": "BLOCKER",
+      "reason": "Collection query of private users is denied (only own document GET is allowed)"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt",
+      "line": 34,
+      "collection": "legal_services",
+      "severity": "BLOCKER",
+      "reason": "No direct client access granted to legal_services by complete staging rules"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt",
+      "line": 133,
+      "collection": "ambulance_bookings",
+      "severity": "BLOCKER",
+      "reason": "No direct client access granted to ambulance_bookings by complete staging rules"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/KmcJobsScreen.kt",
+      "line": 25,
+      "collection": "job_postings",
+      "severity": "BLOCKER",
+      "reason": "No direct client access granted to job_postings by complete staging rules"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/publish/KmcPublishScreen.kt",
+      "line": 140,
+      "collection": "users",
+      "severity": "BLOCKER",
+      "reason": "Collection query of private users is denied (only own document GET is allowed)"
+    },
+    {
+      "file": "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/RegistrationRepository.kt",
+      "line": 104,
+      "collection": "registration_catalogs",
+      "severity": "BLOCKER",
+      "reason": "No direct client access granted to registration_catalogs by complete staging rules"
+    },
+    {
+      "file": "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/RegistrationRepository.kt",
+      "line": 131,
+      "collection": "catalogs",
+      "severity": "BLOCKER",
+      "reason": "No direct client access granted to catalogs by complete staging rules"
+    }
+  ],
+  "review": [
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/content/KmcUpdatesScreen.kt",
+      "line": 25,
+      "collection": "news",
+      "severity": "REVIEW",
+      "reason": "Only Approved news reads are allowed; all client writes are denied"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/KmcFeedbackScreen.kt",
+      "line": 25,
+      "collection": "feedback_tickets",
+      "severity": "REVIEW",
+      "reason": "Feedback is owner-scoped with restricted creation fields; check query and payload"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/KmcFeedbackScreen.kt",
+      "line": 47,
+      "collection": "users",
+      "severity": "REVIEW",
+      "reason": "Verify document path is authenticated UID and write fields are allowlisted"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/KmcFeedbackScreen.kt",
+      "line": 57,
+      "collection": "feedback_tickets",
+      "severity": "REVIEW",
+      "reason": "Feedback is owner-scoped with restricted creation fields; check query and payload"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/home/HomeRepository.kt",
+      "line": 27,
+      "collection": "users",
+      "severity": "REVIEW",
+      "reason": "Verify document path is authenticated UID and write fields are allowlisted"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/home/HomeRepository.kt",
+      "line": 41,
+      "collection": "news",
+      "severity": "REVIEW",
+      "reason": "Only Approved news reads are allowed; all client writes are denied"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+      "line": 231,
+      "collection": "users",
+      "severity": "REVIEW",
+      "reason": "Verify document path is authenticated UID and write fields are allowlisted"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+      "line": 367,
+      "collection": "users",
+      "severity": "REVIEW",
+      "reason": "Verify document path is authenticated UID and write fields are allowlisted"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+      "line": 586,
+      "collection": "users",
+      "severity": "REVIEW",
+      "reason": "Verify document path is authenticated UID and write fields are allowlisted"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+      "line": 588,
+      "collection": "specializedProfiles",
+      "severity": "REVIEW",
+      "reason": "Nested specialized profile: owner-only GET allowed, all client mutations denied"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/publish/KmcPublishScreen.kt",
+      "line": 64,
+      "collection": "users",
+      "severity": "REVIEW",
+      "reason": "Verify document path is authenticated UID and write fields are allowlisted"
+    },
+    {
+      "file": "app/src/main/java/com/kutchmuslim/enterprise/features/publish/KmcPublishScreen.kt",
+      "line": 104,
+      "collection": "news",
+      "severity": "REVIEW",
+      "reason": "Only Approved news reads are allowed; all client writes are denied"
+    }
+  ],
+  "status": "NOT_READY"
+}

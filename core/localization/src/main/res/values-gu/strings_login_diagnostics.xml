@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="kmc_login_app_check_unavailable">Firebase App Check ટોકન મળી શક્યું નથી. નોંધાયેલ ડિબગ ટોકન અને ઇન્ટરનેટ તપાસો.</string>
+    <string name="kmc_login_auth_token_unavailable">Firebase લૉગિન સત્રનું ઑથેન્ટિકેશન ટોકન મળ્યું નથી. ઇન્ટરનેટ તપાસીને ફરી પ્રયાસ કરો.</string>
+</resources>

@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-14",
+  "stage": "Feature Completion Pass 16",
+  "baseline": "KMC_FEATURE_COMPLETION_PASS15_COMPLETE_SOURCE_20261114.zip",
+  "summary": "Immutable repeat-contact request history with per-pair transaction registry",
+  "changes": [
+    {
+      "path": "functions/specialized_contact.js",
+      "status": "modified",
+      "size_bytes": 18044,
+      "sha256": "1fcab42c3b66993174b340830522cc27406ef22db74d560a32b7f3aaf38d2463"
+    },
+    {
+      "path": "functions/specialized_contact_policy.js",
+      "status": "modified",
+      "size_bytes": 4549,
+      "sha256": "c1d85cbc199686ad612841909059c2faad3f69803210b4d044b7adf7d3bf25e6"
+    },
+    {
+      "path": "functions/specialized_contact_policy.test.js",
+      "status": "modified",
+      "size_bytes": 8503,
+      "sha256": "0cb112246ab31fe7bdd57f765d110dd6751941d1e77149baedd9024e6fd3db2f"
+    },
+    {
+      "path": "functions/specialized_contact_reissue.test.js",
+      "status": "added",
+      "size_bytes": 8009,
+      "sha256": "f3cfb1e880d5f736ab46cb954a90851acb5e9b441e6a9d8f332d4cfbaa520a3c"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "size_bytes": 5025,
+      "sha256": "3da0627222a893bc9220aa68528a85720021ede01afb9b8058f90a379b5af5b4"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "status": "modified",
+      "size_bytes": 9577,
+      "sha256": "89f093192e611a6398754958ab68194e2c8b6c6de136eb8cbe5d63062cf14b40"
+    },
+    {
+      "path": "security/staging/tests/offline.guard.test.cjs",
+      "status": "modified",
+      "size_bytes": 13887,
+      "sha256": "d5806f873600f0d29ff3506085ee011aefc5550a2587c0ee4d166089c9e2f18e"
+    },
+    {
+      "path": "tools/pass16_contact_cycles_contract.test.cjs",
+      "status": "added",
+      "size_bytes": 1936,
+      "sha256": "2b25c157fc25504717d7de128645a071e3304e6908b5dda8c571168d348dab18"
+    },
+    {
+      "path": "FEATURE_COMPLETION_PASS16_STATUS.md",
+      "status": "added",
+      "size_bytes": 3405,
+      "sha256": "1dd016fbabf44d178fed2302d409df3c9f17928e83d320b5c7c046cbdbb1a9e6"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS16_HANDOFF_20261114.md",
+      "status": "added",
+      "size_bytes": 1986,
+      "sha256": "5cd8d68ca0a2842a0480eb7c6f9f76a0876f00c1dfbe74571e244006614dabba"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+# Runs entirely against checked-in source and a disposable demo Firebase Emulator project.
+# Never deploys to the live Firebase project and never accesses a production service key.
+name: KMC Kotlin and Firebase verification
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, 'kmc/**']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  source-and-security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compose UI and login separation contract checks
+        run: |
+          python tools/verify_ui_separation.py
+          python tools/step27_contract_test.py
+          python tools/step28_login_ui_test.py
+      - name: Node backend policy and syntax
+        run: |
+          npm --prefix functions test
+          npm --prefix functions run check
+      - name: Offline staging security rules checks
+        run: npm --prefix security/staging/tests run test:offline
+      - name: Step 22 revocation and CI regression checks
+        run: node --test tools/step22_verification.test.cjs
+      - name: Verify Android build toolchain configuration
+        run: node --test tools/toolchain_consistency.test.cjs
+      - name: Client Firestore access policy audit (strict release gate)
+        run: |
+          node --test tools/client_firestore_access.test.cjs
+          node tools/audit_client_firestore_access.cjs --json > verification/ci_client_firestore_audit.json
+          node tools/audit_client_firestore_access.cjs --strict
+      - name: Publish staging client access audit
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kmc-client-firestore-access-audit
+          path: verification/ci_client_firestore_audit.json
+          if-no-files-found: warn
+      - name: Step 20 curated listing and publication contracts
+        run: node --test tools/step20_contract.test.cjs
+      - name: Feature completion source contracts
+        run: node --test tools/step41_feature_completion_contract.test.cjs
+      - name: Admin Desk staging/read-only source contracts
+        run: node --test tools/feature_completion_pass2_contract.test.cjs
+      - name: Two-person Admin role-management source contracts
+        run: node --test tools/feature_completion_pass3_contract.test.cjs
+      - name: Consent-based Safety staging source contracts
+        run: node --test tools/feature_completion_pass4_contract.test.cjs
+      - name: Consolidated Admin OTP and Safety push source contracts
+        run: node --test tools/feature_completion_pass18_contract.test.cjs
+      - name: Kotlin-to-Cloud-Functions contract
+        # Fails until all referenced local functions exist and are exported.
+        run: node tools/check_callable_contract.cjs
+      - name: Collect callable contract report
+        if: always()
+        run: |
+          mkdir -p verification
+          node tools/check_callable_contract.cjs --json --report-only > verification/ci_callable_contract.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kmc-callable-contract
+          path: verification/ci_callable_contract.json
+
+  firebase-emulator:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Install testing dependencies
+        run: npm --prefix security/staging/tests install --no-audit --no-fund
+      - name: Firestore and Storage Security Rules Emulator tests
+        run: |
+          set -o pipefail
+          mkdir -p verification
+          npm --prefix security/staging/tests run test:emulator 2>&1 | tee verification/ci_firebase_emulator.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kmc-firebase-emulator-log
+          path: verification/ci_firebase_emulator.log
+          if-no-files-found: warn
+
+  android-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preflight aligned Gradle and Android tools
+        run: node --test tools/toolchain_consistency.test.cjs
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Install Android API 37 SDK
+        run: sdkmanager 'platforms;android-37' 'build-tools;36.0.0'
+      - name: Assemble, test and bundle
+        run: |
+          set -o pipefail
+          chmod +x gradlew
+          mkdir -p verification
+          ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:bundleRelease --no-daemon --stacktrace 2>&1 | tee verification/ci_android_build.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kmc-android-build-log
+          path: verification/ci_android_build.log
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: kmc-unsigned-release-build
+          path: |
+            app/build/outputs/apk/debug/*.apk
+            app/build/outputs/bundle/release/*.aab
+          if-no-files-found: warn

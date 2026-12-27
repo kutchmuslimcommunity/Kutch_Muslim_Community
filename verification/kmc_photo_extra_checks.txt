@@ -1,0 +1,72 @@
+TAP version 13
+# node:fs:442
+#     return binding.readFileUtf8(path, stringToFlags(options.flag));
+#                    ^
+# Error: ENOENT: no such file or directory, open '/tmp/kmcwork/app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfileChromeUi.kt'
+#     at Object.readFileSync (node:fs:442:20)
+#     at source (/tmp/kmcwork/tools/pass7_profile_chrome_contract.test.cjs:8:29)
+#     at Object.<anonymous> (/tmp/kmcwork/tools/pass7_profile_chrome_contract.test.cjs:9:12)
+#     at Module._compile (node:internal/modules/cjs/loader:1730:14)
+#     at Object..js (node:internal/modules/cjs/loader:1895:10)
+#     at Module.load (node:internal/modules/cjs/loader:1465:32)
+#     at Function._load (node:internal/modules/cjs/loader:1282:12)
+#     at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+#     at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+#     at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5) {
+#   errno: -2,
+#   code: 'ENOENT',
+#   syscall: 'open',
+#   path: '/tmp/kmcwork/app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfileChromeUi.kt'
+# }
+# Node.js v22.16.0
+# Subtest: tools/pass7_profile_chrome_contract.test.cjs
+not ok 1 - tools/pass7_profile_chrome_contract.test.cjs
+  ---
+  duration_ms: 69.293194
+  type: 'test'
+  location: '/tmp/kmcwork/tools/pass7_profile_chrome_contract.test.cjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: constrained-device RAM cache is reduced without changing freshness or decoding bounds
+ok 2 - constrained-device RAM cache is reduced without changing freshness or decoding bounds
+  ---
+  duration_ms: 1.280556
+  type: 'test'
+  ...
+# Subtest: lookup timing uses monotonic clock after account check
+ok 3 - lookup timing uses monotonic clock after account check
+  ---
+  duration_ms: 0.474897
+  type: 'test'
+  ...
+# Subtest: blood diagnostics are after UID/epoch check and before existing cache write
+ok 4 - blood diagnostics are after UID/epoch check and before existing cache write
+  ---
+  duration_ms: 0.761834
+  type: 'test'
+  ...
+# Subtest: matrimonial diagnostics are after UID/epoch check and before existing cache write
+ok 5 - matrimonial diagnostics are after UID/epoch check and before existing cache write
+  ---
+  duration_ms: 0.530349
+  type: 'test'
+  ...
+# Subtest: benchmark retains aggregate data only, distinguishes errors and records separate scroll windows
+ok 6 - benchmark retains aggregate data only, distinguishes errors and records separate scroll windows
+  ---
+  duration_ms: 2.349146
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 5
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 99.819045

@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "330828349554",
+    "project_id": "kutchmuslimcommunity-12f45",
+    "storage_bucket": "kutchmuslimcommunity-12f45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330828349554:android:511e6c300e449871ddc2eb",
+        "android_client_info": {
+          "package_name": "com.example.kutch_community_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2R-UeACMRr2masCUm-N20FpYaouEiUSY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330828349554:android:59e4860f98d69badddc2eb",
+        "android_client_info": {
+          "package_name": "com.example.kutch_muslim_community"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2R-UeACMRr2masCUm-N20FpYaouEiUSY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330828349554:android:eae620898ce3d6e7ddc2eb",
+        "android_client_info": {
+          "package_name": "com.kutchmuslim.enterprise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2R-UeACMRr2masCUm-N20FpYaouEiUSY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

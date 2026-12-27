@@ -1,0 +1,196 @@
+{
+  "baseline": "KMC_Step30_COMPLETE_NATIVE_SOURCE_20261113.zip",
+  "step": 31,
+  "baseline_files": 479,
+  "source_files_now": 499,
+  "changed_or_added": 37,
+  "added": 20,
+  "files": [
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP31.md",
+      "operation": "added",
+      "sha256": "8548783c7d18b0cd866b6472fa57c62570db1b34f3e9291456d95e977684f68d"
+    },
+    {
+      "path": "STEP31_BILINGUAL_TEXT_STATUS.md",
+      "operation": "added",
+      "sha256": "0858fd1e7d3ad01f386ae6b588d8ff85fd1413cbcc23aaf7dfb0107dc970d066"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "operation": "modified",
+      "sha256": "bcc2802799da8ee17e96e52207c48bfa38d734b851c3c3a5f43e2543e508af9d"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/bilingual/BilingualConversionRepository.kt",
+      "operation": "added",
+      "sha256": "6eef0903560fa36e4668bb73329cb082db9753c565ba3ccd4b707c977fdf4f0c"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/bilingual/BilingualNameInput.kt",
+      "operation": "added",
+      "sha256": "78af47a2f656e9302878865641572502be02d9389b4202bcbd236ed76adc3f91"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/bilingual/BilingualNamePreview.kt",
+      "operation": "added",
+      "sha256": "6aeed364f2d31d59863e13a39e9915b5ad15db735f0ada9cc4b2b1a657ce0cde"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/home/HomeRepository.kt",
+      "operation": "modified",
+      "sha256": "0c84b38690566dbf7ec1fcecc1bd12b0352f87dc648ebe05320a01d1d7f8d644"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/home/KmcHomeScreen.kt",
+      "operation": "modified",
+      "sha256": "97671d8b4e1f26c9060a3d6a7d817946a4fb3d666fff46624d969dd50f4f1c33"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/registration/KmcRegistrationScreen.kt",
+      "operation": "modified",
+      "sha256": "618fe30c166ca6bce33e49abddbc3bbf6ef380be4049332735bdb81ea10d2b99"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/registration/RegistrationFormAndValidation.kt",
+      "operation": "modified",
+      "sha256": "a1d5c7939f00703ab8a298ef11c82cc7f9f065827427df47d1c6757d97f31634"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/registration/RegistrationUi.kt",
+      "operation": "modified",
+      "sha256": "3858994352bc1555200c6566d5e5c7cc04e32ef7cd74a7393507faac11ec053d"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/registration/RegistrationUiPreview.kt",
+      "operation": "modified",
+      "sha256": "2f0670c35e5bea53f98c215cb7256b82bb4c59808f37068989cba3b32aa7c868"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/registration/RegistrationUiState.kt",
+      "operation": "modified",
+      "sha256": "968139cfae2b3ededa6cbf57c773bfd0102b4ea26cc30e131cfac72ab6f76294"
+    },
+    {
+      "path": "core/authentication/build.gradle.kts",
+      "operation": "modified",
+      "sha256": "8a44c77d843ff3b588ab628b32cb878968b240a4ef9b6234184b4c9ac7aa5e72"
+    },
+    {
+      "path": "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/CensusIntakeClient.kt",
+      "operation": "modified",
+      "sha256": "bef009a8904276ed11fd02b4e5e825ea0a2b6c59a0e63a4654dbf9c75b2abd20"
+    },
+    {
+      "path": "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/RegistrationRepository.kt",
+      "operation": "modified",
+      "sha256": "95598ebdacf92c813cbd55232d31ee68da131f8e96c1a473a05f93fa88835fd4"
+    },
+    {
+      "path": "core/common/src/main/java/com/kutchmuslim/enterprise/core/common/bilingual/BilingualText.kt",
+      "operation": "added",
+      "sha256": "e6f35ee122edc15e595d7897262c22eac3b83f42ab7e56df840b3794df4371d7"
+    },
+    {
+      "path": "functions/bilingual_translation.js",
+      "operation": "added",
+      "sha256": "cb6f0476cefb6b03b13084d363fc8f62c59a93cd870bb2cd46f94a13fa2516fe"
+    },
+    {
+      "path": "functions/bilingual_translation_callable.test.js",
+      "operation": "added",
+      "sha256": "7bf2b9e4e170410c5c10120c7b7f1ba80297d831cec91d1528ae3bbaade3622e"
+    },
+    {
+      "path": "functions/bilingual_translation_policy.js",
+      "operation": "added",
+      "sha256": "e5e50d7d9cacff5a05c88257043bcd659080116ebe28a2c2b303e49278ad9568"
+    },
+    {
+      "path": "functions/bilingual_translation_policy.test.js",
+      "operation": "added",
+      "sha256": "1221301e94644d450c97182bad42f466e3b0c7d09c76598b868d19e6e8dd0f0b"
+    },
+    {
+      "path": "functions/census_member_activation_policy.js",
+      "operation": "modified",
+      "sha256": "6bb7d10b0f61f0c347a6b3fc7cec5ed15bab91dde7c39924159023811aa6bdcd"
+    },
+    {
+      "path": "functions/census_member_activation_policy.test.js",
+      "operation": "modified",
+      "sha256": "013ef3fb4c3e5f1a22915f83be3e75fdd9bca37c1a5e2076d2ea35a4b0b21598"
+    },
+    {
+      "path": "functions/census_registration_policy.js",
+      "operation": "modified",
+      "sha256": "41e2da47df4874dbd54a39c525e438e2f13438bda94485671dd4be9c6262f50e"
+    },
+    {
+      "path": "functions/census_registration_policy.test.js",
+      "operation": "modified",
+      "sha256": "b320eb26b661156065005aedd3661cd62607bd40c65677667e87a1143055dc03"
+    },
+    {
+      "path": "functions/index.js",
+      "operation": "modified",
+      "sha256": "60220f4ca4ba76553972247790a72272b350a599c484b68d9f76107a0009e6dd"
+    },
+    {
+      "path": "functions/package.json",
+      "operation": "modified",
+      "sha256": "6625139b4340c44ac6032672c0df5f9fe150c357ab9ad0fd84f7864240ae2a16"
+    },
+    {
+      "path": "tools/step31_bilingual_contract.test.cjs",
+      "operation": "added",
+      "sha256": "d71eaabbe953acba19b36976c57894ecdf7f014debe0f0e622fb7c3b7a8e5526"
+    },
+    {
+      "path": "verification/step31/BilingualTextSelfTest.kt",
+      "operation": "added",
+      "sha256": "ff051a4861c58e778d4436c66598532e8a7de79b2e1a5e5da9de2fb7a2fb9ee9"
+    },
+    {
+      "path": "verification/step31/backend_test.log",
+      "operation": "added",
+      "sha256": "8363f6fcabe91df074f0fa2b3966a125a9fa307f9cb15d91120aaa697f744b43"
+    },
+    {
+      "path": "verification/step31/bilingual_ui_contract.log",
+      "operation": "added",
+      "sha256": "238e2b42b2a9e4217e8bec4cd41970a04b9e12db1f48404a2e8dd79d9625c0c5"
+    },
+    {
+      "path": "verification/step31/callable_contract.log",
+      "operation": "added",
+      "sha256": "155f28ef571f4a6145fd35366f6a617bdb9db0701951bbf7f9b20be139e0ce66"
+    },
+    {
+      "path": "verification/step31/firestore_access_audit.txt",
+      "operation": "added",
+      "sha256": "ec7321a19b21317c0cf443a0c2513e1fba2abe4858f61d35a6fa56e220c6e36d"
+    },
+    {
+      "path": "verification/step31/javascript_syntax.log",
+      "operation": "added",
+      "sha256": "d41bfa9e66ac76739ed393f6f1313805c7a238bc6a58098e10f0f7e400cd7336"
+    },
+    {
+      "path": "verification/step31/registration_ui_contract.log",
+      "operation": "added",
+      "sha256": "4bd2be78daf886f0a0bf6197b196726213405ad28619fdb3a2b338f7a5b6122a"
+    },
+    {
+      "path": "verification/step31/release_readiness.txt",
+      "operation": "added",
+      "sha256": "cb1d5d42bd4c72a8a7a325edb56a997a9ec8b27bded13ad0d13d9b9ed76a4fd0"
+    },
+    {
+      "path": "verification/step31/ui_separation.log",
+      "operation": "added",
+      "sha256": "664895a678a86b3d05497f633864e573ab14c4fa6c5bb749e8db626427faa89f"
+    }
+  ],
+  "deleted_files": []
+}

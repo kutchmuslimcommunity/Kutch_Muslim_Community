@@ -1,0 +1,410 @@
+TAP version 13
+# Subtest: cached startup surface cannot enter normal navigation before server verification
+ok 1 - cached startup surface cannot enter normal navigation before server verification
+  ---
+  duration_ms: 1.261657
+  type: 'test'
+  ...
+# Subtest: offline Home total has bounded account and freshness checks
+ok 2 - offline Home total has bounded account and freshness checks
+  ---
+  duration_ms: 0.410571
+  type: 'test'
+  ...
+# Subtest: startup defers Firestore indexing and retains App Check and worker recovery
+ok 3 - startup defers Firestore indexing and retains App Check and worker recovery
+  ---
+  duration_ms: 1.455936
+  type: 'test'
+  ...
+# Subtest: benchmark configuration is opt-in and never uses debug App Check
+not ok 4 - benchmark configuration is opt-in and never uses debug App Check
+  ---
+  duration_ms: 1.387785
+  type: 'test'
+  location: '/tmp/kmcwork/tools/flash_v50_startup.test.cjs:40:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /if \(enableFlashBenchmarks\)/. Input:
+    
+    '\n' +
+      'plugins {\n' +
+      '    alias(libs.plugins.android.application)\n' +
+      '    alias(libs.plugins.kotlin.compose)\n' +
+      '    alias(libs.plugins.google.services)\n' +
+      '}\n' +
+      '\n' +
+      '// Opt-in only: same debug signing and App Check provider for an in-place device test.\n' +
+      '// Never distribute this test APK. The release variant retains Play Integrity.\n' +
+      'val kmcStartupBenchmark = providers.gradleProperty("kmcStartupBenchmark")\n' +
+      '    .map { it == "true" }.orElse(false)\n' +
+      '\n' +
+      'android {\n' +
+      '    namespace = "com.kutchmuslim.enterprise"\n' +
+      '\n' +
+      '    compileSdk {\n' +
+      '        version = release(37)\n' +
+      '    }\n' +
+      '\n' +
+      '    defaultConfig {\n' +
+      '        applicationId = "com.kutchmuslim.enterprise"\n' +
+      '        minSdk = 24\n' +
+      '        targetSdk = 37\n' +
+      '        versionCode = 1\n' +
+      '        versionName = "1.0"\n' +
+      '\n' +
+      '        manifestPlaceholders["KMC_MAPS_API_KEY"] =\n' +
+      '            providers.gradleProperty("KMC_MAPS_API_KEY").orNull.orEmpty()\n' +
+      '\n' +
+      '        testInstrumentationRunner =\n' +
+      '            "androidx.test.runner.AndroidJUnitRunner"\n' +
+      '    }\n' +
+      '\n' +
+      '    buildTypes {\n' +
+      '        debug {\n' +
+      '            if (kmcStartupBenchmark.get()) {\n' +
+      '                isDebuggable = false\n' +
+      '                optimization {\n' +
+      '                    enable = true\n' +
+      '                }\n' +
+      '            }\n' +
+      '        }\n' +
+      '        release {\n' +
+      '            optimization {\n' +
+      '                enable = true\n' +
+      '            }\n' +
+      '        }\n' +
+      '    }\n' +
+      '\n' +
+      '    compileOptions {\n' +
+      '        sourceCompatibility = JavaVersion.VERSION_11\n' +
+      '        targetCompatibility = JavaVersion.VERSION_11\n' +
+      '    }\n' +
+      '\n' +
+      '    buildFeatures {\n' +
+      '        compose = true\n' +
+      '    }\n' +
+      '\n' +
+      '    androidResources {\n' +
+      '        generateLocaleConfig = true\n' +
+      '        localeFilters += listOf("en", "gu")\n' +
+      '    }\n' +
+      '}\n' +
+      '\n' +
+      'dependencies {\n' +
+      '\n' +
+      '    // Enterprise Core Modules\n' +
+      '    implementation(project(":core:common"))\n' +
+      '    implementation(project(":core:designsystem"))\n' +
+      '    implementation(project(":core:localization"))\n' +
+      '    implementation(project(":core:navigation"))\n' +
+      '    implementation(project(":core:database"))\n' +
+      '    implementation(project(":core:sync"))\n' +
+      '    implementation(project(":core:authentication"))\n' +
+      '\n' +
+      '    // Firebase\n' +
+      '    implementation(platform(libs.firebase.bom))\n' +
+      '    implementation(libs.firebase.auth)\n' +
+      '    implementation(libs.firebase.firestore)\n' +
+      '    implementation("com.google.firebase:firebase-storage")\n' +
+      '    implementation("com.google.firebase:firebase-functions")\n' +
+      '    implementation("com.google.firebase:firebase-messaging")\n' +
+      '    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.10.2")\n' +
+      '\n' +
+      '    implementation("com.google.firebase:firebase-appcheck-playintegrity")\n' +
+      '    debugImplementation("com.google.firebase:firebase-appcheck-debug")\n' +
+      '\n' +
+      '    // Maps and Location\n' +
+      '    implementation("com.google.maps.android:maps-compose:8.4.0")\n' +
+      '    implementation("com.google.android.gms:play-services-location:21.3.0")\n' +
+      '\n' +
+      '    // Persistent Profile synchronization (network-constrained background work)\n' +
+      '    implementation("androidx.work:work-runtime-ktx:2.10.1")\n' +
+      '\n' +
+      '    // Navigation\n' +
+      '    implementation(libs.androidx.navigation3.runtime)\n' +
+      '    implementation(libs.androidx.navigation3.ui)\n' +
+      '\n' +
+      '    // Install packaged ART profiles on supported devices; no authentication changes.\n' +
+      '    implementation("androidx.profileinstaller:profileinstaller:1.4.1")\n' +
+      '\n' +
+      '    // Android Core\n' +
+      '    implementation(libs.androidx.core.ktx)\n' +
+      '    implementation(libs.androidx.lifecycle.runtime.ktx)\n' +
+      '    implementation(libs.androidx.lifecycle.runtime.compose)\n' +
+      '    implementation(libs.androidx.activity.compose)\n' +
+      '    implementation(libs.androidx.appcompat)\n' +
+      '\n' +
+      '    // Jetpack Compose\n' +
+      '    implementation(platform(libs.androidx.compose.bom))\n' +
+      '    implementation(libs.androidx.compose.ui)\n' +
+      '    implementation(libs.androidx.compose.ui.graphics)\n' +
+      '    implementation(libs.androidx.compose.ui.tooling.preview)\n' +
+      '    implementation(libs.androidx.compose.material3)\n' +
+      '\n' +
+      '    // Material Icons - FIX\n' +
+      '    implementation("androidx.compose.material:material-icons-extended")\n' +
+      '\n' +
+      '    // Unit Testing\n' +
+      '    testImplementation(libs.junit)\n' +
+      '\n' +
+      '    // Android Testing\n' +
+      '    androidTestImplementation(\n' +
+      '        platform(libs.androidx.compose.bom)\n' +
+      '    )\n' +
+      '    androidTestImplementation(libs.androidx.junit)\n' +
+      '    androidTestImplementation(libs.androidx.espresso.core)\n' +
+      '    androidTestImplementation(libs.androidx.compose.ui.test.junit4)\n' +
+      '\n' +
+      '    // Debug Tools\n' +
+      '    debugImplementation(libs.androidx.compose.ui.tooling)\n' +
+      '    debugImplementation(libs.androidx.compose.ui.test.manifest)\n' +
+      '}\n'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    
+    plugins {
+        alias(libs.plugins.android.application)
+        alias(libs.plugins.kotlin.compose)
+        alias(libs.plugins.google.services)
+    }
+    
+    // Opt-in only: same debug signing and App Check provider for an in-place device test.
+    // Never distribute this test APK. The release variant retains Play Integrity.
+    val kmcStartupBenchmark = providers.gradleProperty("kmcStartupBenchmark")
+        .map { it == "true" }.orElse(false)
+    
+    android {
+        namespace = "com.kutchmuslim.enterprise"
+    
+        compileSdk {
+            version = release(37)
+        }
+    
+        defaultConfig {
+            applicationId = "com.kutchmuslim.enterprise"
+            minSdk = 24
+            targetSdk = 37
+            versionCode = 1
+            versionName = "1.0"
+    
+            manifestPlaceholders["KMC_MAPS_API_KEY"] =
+                providers.gradleProperty("KMC_MAPS_API_KEY").orNull.orEmpty()
+    
+            testInstrumentationRunner =
+                "androidx.test.runner.AndroidJUnitRunner"
+        }
+    
+        buildTypes {
+            debug {
+                if (kmcStartupBenchmark.get()) {
+                    isDebuggable = false
+                    optimization {
+                        enable = true
+                    }
+                }
+            }
+            release {
+                optimization {
+                    enable = true
+                }
+            }
+        }
+    
+        compileOptions {
+            sourceCompatibility = JavaVersion.VERSION_11
+            targetCompatibility = JavaVersion.VERSION_11
+        }
+    
+        buildFeatures {
+            compose = true
+        }
+    
+        androidResources {
+            generateLocaleConfig = true
+            localeFilters += listOf("en", "gu")
+        }
+    }
+    
+    dependencies {
+    
+        // Enterprise Core Modules
+        implementation(project(":core:common"))
+        implementation(project(":core:designsystem"))
+        implementation(project(":core:localization"))
+        implementation(project(":core:navigation"))
+        implementation(project(":core:database"))
+        implementation(project(":core:sync"))
+        implementation(project(":core:authentication"))
+    
+        // Firebase
+        implementation(platform(libs.firebase.bom))
+        implementation(libs.firebase.auth)
+        implementation(libs.firebase.firestore)
+        implementation("com.google.firebase:firebase-storage")
+        implementation("com.google.firebase:firebase-functions")
+        implementation("com.google.firebase:firebase-messaging")
+        implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.10.2")
+    
+        implementation("com.google.firebase:firebase-appcheck-playintegrity")
+        debugImplementation("com.google.firebase:firebase-appcheck-debug")
+    
+        // Maps and Location
+        implementation("com.google.maps.android:maps-compose:8.4.0")
+        implementation("com.google.android.gms:play-services-location:21.3.0")
+    
+        // Persistent Profile synchronization (network-constrained background work)
+        implementation("androidx.work:work-runtime-ktx:2.10.1")
+    
+        // Navigation
+        implementation(libs.androidx.navigation3.runtime)
+        implementation(libs.androidx.navigation3.ui)
+    
+        // Install packaged ART profiles on supported devices; no authentication changes.
+        implementation("androidx.profileinstaller:profileinstaller:1.4.1")
+    
+        // Android Core
+        implementation(libs.androidx.core.ktx)
+        implementation(libs.androidx.lifecycle.runtime.ktx)
+        implementation(libs.androidx.lifecycle.runtime.compose)
+        implementation(libs.androidx.activity.compose)
+        implementation(libs.androidx.appcompat)
+    
+        // Jetpack Compose
+        implementation(platform(libs.androidx.compose.bom))
+        implementation(libs.androidx.compose.ui)
+        implementation(libs.androidx.compose.ui.graphics)
+        implementation(libs.androidx.compose.ui.tooling.preview)
+        implementation(libs.androidx.compose.material3)
+    
+        // Material Icons - FIX
+        implementation("androidx.compose.material:material-icons-extended")
+    
+        // Unit Testing
+        testImplementation(libs.junit)
+    
+        // Android Testing
+        androidTestImplementation(
+            platform(libs.androidx.compose.bom)
+        )
+        androidTestImplementation(libs.androidx.junit)
+        androidTestImplementation(libs.androidx.espresso.core)
+        androidTestImplementation(libs.androidx.compose.ui.test.junit4)
+    
+        // Debug Tools
+        debugImplementation(libs.androidx.compose.ui.tooling)
+        debugImplementation(libs.androidx.compose.ui.test.manifest)
+    }
+    
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (/tmp/kmcwork/tools/flash_v50_startup.test.cjs:42:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: cached Home reuses approved UI without live repositories or live-only routes
+ok 5 - cached Home reuses approved UI without live repositories or live-only routes
+  ---
+  duration_ms: 1.379993
+  type: 'test'
+  ...
+# Subtest: cached draw never reports fresh Home verification, and indexing stays on fresh draw
+ok 6 - cached draw never reports fresh Home verification, and indexing stays on fresh draw
+  ---
+  duration_ms: 0.370161
+  type: 'test'
+  ...
+# Subtest: lease invalidation and generation checks guard stale restoration
+ok 7 - lease invalidation and generation checks guard stale restoration
+  ---
+  duration_ms: 0.382319
+  type: 'test'
+  ...
+# Subtest: offline startup benchmark checks network and distinguishes verified from cached draw
+ok 8 - offline startup benchmark checks network and distinguishes verified from cached draw
+  ---
+  duration_ms: 1.356468
+  type: 'test'
+  ...
+# Subtest: cached navigation never promotes the local lease to verified server access
+ok 9 - cached navigation never promotes the local lease to verified server access
+  ---
+  duration_ms: 0.837066
+  type: 'test'
+  ...
+# Subtest: directory cache only branch returns before live memory and network
+ok 10 - directory cache only branch returns before live memory and network
+  ---
+  duration_ms: 0.23562
+  type: 'test'
+  ...
+# Subtest: sampled physical checks use actual tagged content and reject missing references
+ok 11 - sampled physical checks use actual tagged content and reject missing references
+  ---
+  duration_ms: 1.510668
+  type: 'test'
+  ...
+# Subtest: profile tag is attached to actual date-of-birth value only
+ok 12 - profile tag is attached to actual date-of-birth value only
+  ---
+  duration_ms: 1.078955
+  type: 'test'
+  ...
+# Subtest: owner cache uses explicit cache-only read, same UID and existing owner identity checks
+ok 13 - owner cache uses explicit cache-only read, same UID and existing owner identity checks
+  ---
+  duration_ms: 1.402737
+  type: 'test'
+  ...
+# Subtest: offline owner profile skips normal effects, writes and fresh media fetches
+ok 14 - offline owner profile skips normal effects, writes and fresh media fetches
+  ---
+  duration_ms: 0.672771
+  type: 'test'
+  ...
+# Subtest: offline ranking is local and existing permission remains mandatory
+ok 15 - offline ranking is local and existing permission remains mandatory
+  ---
+  duration_ms: 0.283432
+  type: 'test'
+  ...
+# Subtest: authorization and cached statistics lifetimes are separate
+ok 16 - authorization and cached statistics lifetimes are separate
+  ---
+  duration_ms: 1.197202
+  type: 'test'
+  ...
+# Subtest: cached institution reads bypass connectivity, live memory, and server access
+ok 17 - cached institution reads bypass connectivity, live memory, and server access
+  ---
+  duration_ms: 0.433555
+  type: 'test'
+  ...
+# Subtest: complete online institution results are persisted before final delivery and storage failure is surfaced
+ok 18 - complete online institution results are persisted before final delivery and storage failure is surfaced
+  ---
+  duration_ms: 0.455869
+  type: 'test'
+  ...
+# Subtest: read-only institution UI does not enable editor, directions, or contact action
+ok 19 - read-only institution UI does not enable editor, directions, or contact action
+  ---
+  duration_ms: 1.23651
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 18
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 121.800381

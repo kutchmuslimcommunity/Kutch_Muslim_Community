@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="kmc_app_name">Kutch Muslim Community</string>
+    <string name="kmc_welcome">Welcome to Kutch Muslim Community</string>
+    <string name="kmc_enterprise">Enterprise Android Application</string>
+    <string name="kmc_design_connected">Design System Connected</string>
+
+    <string name="kmc_login">Login</string>
+    <string name="kmc_register">Register</string>
+    <string name="kmc_forgot_password">Forgot Password?</string>
+    <string name="kmc_member_id">Member ID</string>
+    <string name="kmc_password">Password</string>
+
+    <string name="kmc_home">Home</string>
+    <string name="kmc_profile">My Profile</string>
+    <string name="kmc_jobs">Jobs</string>
+    <string name="kmc_matrimonial">Matrimonial</string>
+    <string name="kmc_family_tree">Family Tree</string>
+    <string name="kmc_help">Help</string>
+    <string name="kmc_publish">Publish</string>
+    <string name="kmc_masjid">Masjid &amp; Madresa</string>
+    <string name="kmc_members">Members</string>
+    <string name="kmc_safety">Safety</string>
+    <string name="kmc_settings">Settings</string>
+
+    <string name="kmc_save">Save</string>
+    <string name="kmc_cancel">Cancel</string>
+    <string name="kmc_back">Back</string>
+    <string name="kmc_next">Next</string>
+    <string name="kmc_submit">Submit</string>
+    <string name="kmc_search">Search</string>
+    <string name="kmc_retry">Retry</string>
+    <string name="kmc_loading">Loading…</string>
+    <string name="kmc_no_data">No data available</string>
+    <string name="kmc_offline">You are offline</string>
+    <string name="kmc_logout">Logout</string>
+
+    <string name="kmc_test_button">Test Enterprise Button</string>
+    <string name="kmc_button_count">Button clicked: %1$d</string>
+
+    <string name="kmc_navigation_demo">Navigation preview only. Real features will be connected in later steps.</string>
+    <string name="kmc_demo_home">Open Demo Home (Debug Only)</string>
+
+    <string name="kmc_cache_demo_title">Offline Database Test</string>
+    <string name="kmc_cache_demo_description">Local samples are saved on this device. Cloud synchronization uses a separate test collection.</string>
+    <string name="kmc_cache_count">Stored samples: %1$d</string>
+    <string name="kmc_cache_add">Add Offline Sample</string>
+    <string name="kmc_cache_update">Update Latest Sample</string>
+    <string name="kmc_cache_sample_title">Sample Update</string>
+    <string name="kmc_cache_sample_summary">Saved locally on this device.</string>
+    <string name="kmc_cache_updated_prefix">Updated locally at</string>
+    <string name="kmc_cache_empty">No offline samples stored yet.</string>
+    <string name="kmc_cache_error">Local database operation failed.</string>
+
+    <string name="kmc_cloud_section_title">Firebase Real-Time Sync</string>
+    <string name="kmc_cloud_signin">Waiting for member authentication. Cloud sync is paused.</string>
+    <string name="kmc_cloud_connecting">Connecting to Firebase…</string>
+    <string name="kmc_cloud_cached">Showing cached cloud data. Checking for new updates…</string>
+    <string name="kmc_cloud_live">Live synchronization connected.</string>
+    <string name="kmc_cloud_denied">Cloud access denied. Check authentication and security rules.</string>
+    <string name="kmc_cloud_error">Unable to synchronize. Previously cached data remains available.</string>
+    <string name="kmc_cloud_count">Cached cloud updates: %1$d</string>
+    <string name="kmc_cloud_empty">No approved cloud updates available.</string>
+
+    <string name="kmc_login_brand_name">Kutch Muslim Community</string>
+    <string name="kmc_login_tagline">Let\'s Get Together</string>
+    <string name="kmc_login_member_hint">Enter last 8 digits of Aadhaar Card</string>
+    <string name="kmc_login_sign_in">Sign In</string>
+    <string name="kmc_remember_me">Remember Me</string>
+    <string name="kmc_show_password">Show password</string>
+    <string name="kmc_hide_password">Hide password</string>
+    <string name="kmc_login_new_member">New Member?</string>
+    <string name="kmc_login_register_here">Register Here</string>
+    <string name="kmc_register_here">New Member? Register Here</string>
+    <string name="kmc_login_help">Having Trouble with Login? Click Here</string>
+    <string name="kmc_login_help_unavailable">No email application is available on this device.</string>
+    <string name="kmc_login_founder">Founder: Amirsha Saiyad +91 9925500914</string>
+
+    <string name="kmc_login_invalid_member_id">Member ID must contain exactly 8 digits.</string>
+    <string name="kmc_login_empty_password">Please enter your password.</string>
+    <string name="kmc_login_invalid_credentials">Invalid Member ID or password.</string>
+    <string name="kmc_login_disabled">This account has been disabled. Please contact support.</string>
+    <string name="kmc_login_throttled">Too many login attempts. Please try again later.</string>
+    <string name="kmc_login_network_error">Network unavailable. Check your internet connection.</string>
+    <string name="kmc_login_backend_missing">Login verification service is not deployed. Please contact support.</string>
+    <string name="kmc_login_activation_unavailable">First-time account activation is not enabled on this server yet.</string>
+    <string name="kmc_login_verification_rejected">The server rejected secure login verification. Register the App Check debug token and check Cloud Function logs.</string>
+    <string name="kmc_login_profile_error">Member profile could not be verified. Check your connection or contact support.</string>
+    <string name="kmc_login_generic_error">Unable to log in. Please try again.</string>
+    <string name="kmc_login_mfa_required">This account requires second-factor verification. Please use the existing app until MFA is integrated.</string>
+
+</resources>

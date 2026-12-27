@@ -1,0 +1,30 @@
+PASS career unique schema
+PASS matrimonial unique schema
+PASS doctor unique schema
+PASS lawyer unique schema
+PASS political unique schema
+PASS samajik unique schema
+PASS other unique schema
+PASS date valid
+PASS date invalid
+PASS date future
+PASS date input mask
+PASS adult
+PASS marriage eligibility
+PASS donation eligibility
+PASS unknown blood group
+PASS legacy dependent leading zero
+PASS invalid partner ages
+PASS hidden election year
+PASS hidden custom category cleared
+PASS career private draft allowed
+PASS career opt in
+PASS reversed career dates
+PASS employment overlap
+PASS valid children
+PASS missing children
+PASS member uid mismatch
+PASS member email matches
+PASS main valid
+PASS self dependent rejected
+TOTAL 29 checks passed

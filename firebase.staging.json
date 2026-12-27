@@ -1,0 +1,22 @@
+{
+  "firestore": {
+    "rules": "security/staging/firestore.rules",
+    "indexes": "security/staging/firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "security/staging/storage.rules"
+  },
+  "emulators": {
+    "firestore": {
+      "host": "127.0.0.1",
+      "port": 8080
+    },
+    "storage": {
+      "host": "127.0.0.1",
+      "port": 9199
+    },
+    "ui": {
+      "enabled": false
+    }
+  }
+}

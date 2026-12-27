@@ -1,0 +1,173 @@
+{
+  "milestone": "Step20",
+  "baseline": "KMC_Step19_COMPLETE_NATIVE_SOURCE_20261112.zip",
+  "verified_backend_tests": 175,
+  "verified_offline_security_checks": 27,
+  "static_blockers": 0,
+  "static_review_findings": 10,
+  "android_build": "BLOCKED: Gradle distribution DNS / SDK unavailable",
+  "firebase_emulator": "NOT EXECUTED",
+  "production_changes": "NONE",
+  "changed_files": [
+    {
+      "path": ".github/workflows/kmc-verification.yml",
+      "bytes": 3776,
+      "sha256": "16f2577cb5236b37356621d422bcd1f189cd87de81aa19702f88ef23e2231c1f"
+    },
+    {
+      "path": "FIRESTORE_MIGRATION_INDEXES_MERGE.json",
+      "bytes": 3280,
+      "sha256": "4ede31c2cd5ac9c26e53118185bf941da5445586ae9ebab1013b38e713c3f622"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt",
+      "bytes": 10028,
+      "sha256": "8ace8787ba334083dc70b6c41aeeeb310e05fa556b64b4fa911b42be3adb6a63"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/KmcJobsScreen.kt",
+      "bytes": 4997,
+      "sha256": "28e5e7f5fefdfb1857dc26db2f5e606eeea48045c451da6444e38e099a711e54"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberPrivacyConsentCard.kt",
+      "bytes": 6434,
+      "sha256": "a8ba4f61de4689de1651f6f470fb58164edd88df1f9ec51e005c81f91b0329b3"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/publish/KmcPublishScreen.kt",
+      "bytes": 14638,
+      "sha256": "183ceaa641f01f44542aeeb0894c6f45fd3318dc9e9a85ba6904c2c4b3347370"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/shared/CallablePages.kt",
+      "bytes": 2687,
+      "sha256": "2235ba83040d576fe0af78faee5be0cfe57ba93c72268af566df9a624f062869"
+    },
+    {
+      "path": "core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/RegistrationRepository.kt",
+      "bytes": 7176,
+      "sha256": "7fd6e0b8c9185d9063e134cae5b804672ae839e13aefd8816ea29381c49dd8ce"
+    },
+    {
+      "path": "functions/community_publication.js",
+      "bytes": 7419,
+      "sha256": "49eaa541fc73e770d484509f9a2e2a29e5b428d3079fca3a5a2c690eddd3020b"
+    },
+    {
+      "path": "functions/community_publication_policy.js",
+      "bytes": 3793,
+      "sha256": "8b8a6ab6a3c48b014ff19df7aa3078c8f73bef34827630969b97281c881003db"
+    },
+    {
+      "path": "functions/community_publication_policy.test.js",
+      "bytes": 3190,
+      "sha256": "f8a257a41940be6d6ddc200ea866a4f146a6c3dd02671355493b39b81aa80041"
+    },
+    {
+      "path": "functions/index.js",
+      "bytes": 15679,
+      "sha256": "c9e702e3701aed73f0661348d1751f45c55601e11a30a112b3a16c633415e08a"
+    },
+    {
+      "path": "functions/member_privacy.js",
+      "bytes": 3105,
+      "sha256": "65db43c5ef674c56505685e27c213aafc881306ad8aa8f3ddd4c664d5da0d57e"
+    },
+    {
+      "path": "functions/member_privacy_policy.js",
+      "bytes": 2718,
+      "sha256": "cbd729378f006e50d7f9d98ba321d7dc165f5a43cef661ee79170329f4e255b3"
+    },
+    {
+      "path": "functions/package.json",
+      "bytes": 2697,
+      "sha256": "4799bbea2ca56d973ba2c801c2835df60a7f24958d1e9a50488a16719d5d2814"
+    },
+    {
+      "path": "functions/public_listing_policy.js",
+      "bytes": 6407,
+      "sha256": "a2998cf2d1c16ba63e2ff9e10ccc061cb168d2fff38b88c8314a5e1cec5dfa03"
+    },
+    {
+      "path": "functions/public_listing_policy.test.js",
+      "bytes": 5526,
+      "sha256": "957885adbd84cd117c416603713bb2aa0f972079e6f1942327d7153577fb0280"
+    },
+    {
+      "path": "functions/public_listings.js",
+      "bytes": 5156,
+      "sha256": "7e36b707d75b134495a439dd15871cd0008753e5050702d4123d24fe1e876994"
+    },
+    {
+      "path": "functions/registration_catalog_directory.js",
+      "bytes": 1801,
+      "sha256": "0e0c4ca3b0431e98a499334a016e46f181b3235e64f74b8e14024c579acb52f5"
+    },
+    {
+      "path": "functions/registration_catalog_directory.test.js",
+      "bytes": 1580,
+      "sha256": "5a8f9b5a2b080faf7afa005cf363b17af55e916d8d5e41b6bf93d482b1deb429"
+    },
+    {
+      "path": "functions/registration_catalog_directory_policy.js",
+      "bytes": 1259,
+      "sha256": "803bf2f44f64486f1036dc17a269047c82e4d05a1f4477b40849840196d38ed7"
+    },
+    {
+      "path": "security/staging/firestore.indexes.json",
+      "bytes": 1718,
+      "sha256": "0362b57a034a5302c848b2a948389c50d872505be829348e619032f4506c457f"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "bytes": 8303,
+      "sha256": "0300fce97bf2791c50acbf183ed5de03821b1ae7b75944124100cb1c30f73ef7"
+    },
+    {
+      "path": "security/staging/storage.rules",
+      "bytes": 2943,
+      "sha256": "5e1ee28a6521e16a45c9f65af2391b8b8f0087ec8b037705aea78fe0144ad735"
+    },
+    {
+      "path": "security/staging/tests/firestore.rules.test.cjs",
+      "bytes": 16039,
+      "sha256": "45aa13338ce87ee7200b3b7583ed98698e94e5256b8a1e00449a8a5fe3959e33"
+    },
+    {
+      "path": "security/staging/tests/offline.guard.test.cjs",
+      "bytes": 9895,
+      "sha256": "fe40a2f2ad1630f94838e99630af718a0372d2f7ccb265bf2160aac22724e8f3"
+    },
+    {
+      "path": "security/staging/tests/storage.rules.test.cjs",
+      "bytes": 5191,
+      "sha256": "0ecf4faff09121efb3da3b1510574fc11cbe03aa5f5a8b48f15a0afc6de77dcc"
+    },
+    {
+      "path": "tools/client_firestore_access.test.cjs",
+      "bytes": 1895,
+      "sha256": "e25a6e839136c71f933a3557edadf7d704a87f915c0abb6b267a4f3e4ac4ed7b"
+    },
+    {
+      "path": "tools/step20_contract.test.cjs",
+      "bytes": 3287,
+      "sha256": "31340f42cb9b48ad264d9985b7e53daf18e6973b8c839b20c6c1b1377e460555"
+    },
+    {
+      "path": "tools/verify_step15_windows.ps1",
+      "bytes": 4304,
+      "sha256": "683c21d0cdbf9dbf3286a4b25fadadd294c1502e70cb543ce58f83ed36e5f2c4"
+    },
+    {
+      "path": "STEP20_STAGING_DIRECTORY_PUBLISH_STATUS.md",
+      "bytes": 7776,
+      "sha256": "920ddacb8183d5572a512d7877298456d6cef791ef07f5104c94e44bee71946a"
+    },
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP20.md",
+      "bytes": 28806,
+      "sha256": "ab354f5474b3a9c4839a8d26340021544f2772aaa48d04add65481795c2efd46"
+    }
+  ]
+}

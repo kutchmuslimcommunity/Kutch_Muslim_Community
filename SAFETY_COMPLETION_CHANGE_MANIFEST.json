@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-14",
+  "baseline": "KMC Feature UI Pass 20",
+  "stage": "Focused Safety completion",
+  "status": "staging source unverified on Android",
+  "changed_files": [
+    {
+      "path": "KMC_SAFETY_COMPLETION_HANDOFF_20261114.md",
+      "bytes": 1918,
+      "sha256": "b03ccba02bc70c7f2234c2af26c0df38f755a139d9aa2988db36dc51e2f9a788",
+      "type": "added"
+    },
+    {
+      "path": "SAFETY_COMPLETION_STATUS_20261114.md",
+      "bytes": 5489,
+      "sha256": "3bf98fafa27b4ae842ff33fe8788f0aa3a6a43aca9d7fa20d0efab382a080d8e",
+      "type": "added"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "bytes": 2733,
+      "sha256": "cb19c0d617eb55b2491980dcd2919c3a9caf2725bd4bc1b89dc75b0b16e802aa",
+      "type": "modified"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/KmcSafetyScreen.kt",
+      "bytes": 22273,
+      "sha256": "8592533159ca0fcb2c7a42adf39001cfc3fdbd42d1b40c98cc8002ad3e22451b",
+      "type": "modified"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationRepository.kt",
+      "bytes": 9053,
+      "sha256": "842505d3b8cf2f6ef661ed1c5149e473d2f568f193c586dfb2c846b50837c430",
+      "type": "added"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationService.kt",
+      "bytes": 9063,
+      "sha256": "cb2a734638cc47fd9a0c16b182e0f88a0bf2607d7fa7230fb83d66f4c38373ff",
+      "type": "added"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationUi.kt",
+      "bytes": 10844,
+      "sha256": "0ec9efc190a9adb6382ae9624a4c96fccd652221a88e3a8b95877e5df3af6741",
+      "type": "added"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyUi.kt",
+      "bytes": 19382,
+      "sha256": "d13af42cdf6c76096b350d4dcd035db977fc5d2be44be4c59e8bd7be9c505ac7",
+      "type": "modified"
+    },
+    {
+      "path": "functions/index.js",
+      "bytes": 20065,
+      "sha256": "45799c621d7376b2cf4f5fb630c9f8065d7cc3dfb61facf4318fe8ef19563baa",
+      "type": "modified"
+    },
+    {
+      "path": "functions/package.json",
+      "bytes": 5467,
+      "sha256": "e59ec363e9eb6959c59d30dd67b3f88014499d7c137bbeb9272fa9cac91dd7a0",
+      "type": "modified"
+    },
+    {
+      "path": "functions/safety_location.js",
+      "bytes": 13921,
+      "sha256": "5bdfe4115ac11b052eeaa540b5886e8fb1aa62b21d4b8b01008415e478544b8e",
+      "type": "added"
+    },
+    {
+      "path": "functions/safety_location.test.js",
+      "bytes": 12601,
+      "sha256": "a3d0aab9f0d5554e45409415c191da3094800377be7f82731780d900f05c0326",
+      "type": "added"
+    },
+    {
+      "path": "functions/safety_location_policy.js",
+      "bytes": 4774,
+      "sha256": "2222c66aba3c7ccff0f9d37fc24ec5798af3320b7e0481bb351da6cb9b9ee416",
+      "type": "added"
+    },
+    {
+      "path": "security/staging/firestore.indexes.json",
+      "bytes": 8520,
+      "sha256": "33d09a83807d199f7c33423582ab8a90fa2d6658217a783459dbcaa8c2cf7807",
+      "type": "modified"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "bytes": 10070,
+      "sha256": "8d184311c81d2223dc5704e9b4280dcd27e4413c6db97503b8ce807af30b239b",
+      "type": "modified"
+    },
+    {
+      "path": "tools/pass19_ui_coverage_contract.test.cjs",
+      "bytes": 5683,
+      "sha256": "a19f31ce0794b50e655628cfa16130d6c593ed5332132077f5699c46681fa33b",
+      "type": "modified"
+    },
+    {
+      "path": "tools/safety_location_contract.test.cjs",
+      "bytes": 3595,
+      "sha256": "df5abbc7defc80931899b5c6398f86b69c7767a4863a061fb4a4d8b2d36c66ed",
+      "type": "added"
+    },
+    {
+      "path": "verification/safety-completion/android_build_attempt.log",
+      "bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4",
+      "type": "added"
+    },
+    {
+      "path": "verification/safety-completion/backend_tests.log",
+      "bytes": 89650,
+      "sha256": "b1cc7407cdb5c1e5771b0c78e0db45ecd3800c7ed0d9fc149114c5f78e828c32",
+      "type": "added"
+    },
+    {
+      "path": "verification/safety-completion/offline_security_tests.log",
+      "bytes": 6273,
+      "sha256": "1ec4eb66615202ae8c81c5100c31b29f17297a1b53aacffb21c9fee881e8e87b",
+      "type": "added"
+    },
+    {
+      "path": "verification/safety-completion/source_contract_tests.log",
+      "bytes": 35253,
+      "sha256": "f6bdd535b1e14279f154de52d504cad21ad528d9f41ce03d0a64626416556f97",
+      "type": "added"
+    }
+  ]
+}

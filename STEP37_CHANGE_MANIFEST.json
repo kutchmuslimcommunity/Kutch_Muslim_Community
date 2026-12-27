@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-13",
+  "baseline": "Step 36",
+  "stage": "Step 37",
+  "source_file_count": 597,
+  "changed_file_count": 23,
+  "removed": [],
+  "changes": [
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP37.md",
+      "status": "added",
+      "size_bytes": 6252,
+      "sha256": "8bda50d4f337aaaa44f9cb915e49fcaee0445a0d51f57a5c4f7ff8de9bb200ef"
+    },
+    {
+      "path": "STEP37_INSTITUTION_REVIEW_STATUS.md",
+      "status": "added",
+      "size_bytes": 4491,
+      "sha256": "f4ef9c5f5aff44d8dae799f557baf4087781ac2ca858caff9a6308846870e027"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionReviewRepository.kt",
+      "status": "added",
+      "size_bytes": 1118,
+      "sha256": "66afee961402e0860ad2a8e7b3e591c913afdde0714cec0b0ee8d511d02f3d6c"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/InstitutionReviewUi.kt",
+      "status": "added",
+      "size_bytes": 9454,
+      "sha256": "2d7e421b411f1cba0e100ce718ba874c3104269f2d9c25d3b0d4e9d6d5695325"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/KmcInstitutionReviewScreen.kt",
+      "status": "added",
+      "size_bytes": 3297,
+      "sha256": "c0be702f80c34182ae8b9577d262d2c95a891152b0ccea1f9b00944474e0c3e3"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/KmcReligiousScreen.kt",
+      "status": "modified",
+      "size_bytes": 11848,
+      "sha256": "4d9624f15be398b2647630c2b178a21659816e39ef1db84813dcf0bb942bc338"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/religious/ReligiousUi.kt",
+      "status": "modified",
+      "size_bytes": 13973,
+      "sha256": "12d82dd5b4cc8797c781c0173dc720760d642ee637bad9891c7cd74a9b5a51fd"
+    },
+    {
+      "path": "functions/index.js",
+      "status": "modified",
+      "size_bytes": 17021,
+      "sha256": "90ab35345b8f57cc3318407c6c6cd698f49265b05292f48971fe56787f60f294"
+    },
+    {
+      "path": "functions/institution_policy.js",
+      "status": "modified",
+      "size_bytes": 10320,
+      "sha256": "55df104aaea736d2e8ffe72fc685ce0904445eaf6eaf99fc05c6b7edfa125089"
+    },
+    {
+      "path": "functions/institution_review_queue.test.js",
+      "status": "added",
+      "size_bytes": 8601,
+      "sha256": "33f4519b2c7e52e96c694719966cc7a3d9bf6f94a23622ad541b1a3aebc01556"
+    },
+    {
+      "path": "functions/institutions.js",
+      "status": "modified",
+      "size_bytes": 12279,
+      "sha256": "ee4fd31bc2f29f230dce989eca0868cd8347e5e3011d488243ce61072c483528"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "size_bytes": 4193,
+      "sha256": "4267706ee719c629abc1fca93abc345ca6c3b75172bb42231aa9b2d06e3029a4"
+    },
+    {
+      "path": "security/staging/firestore.indexes.json",
+      "status": "modified",
+      "size_bytes": 4210,
+      "sha256": "9edebda7d7a418aa21023163bf68031b6f6087714641288f96b6cbb6aeab475c"
+    },
+    {
+      "path": "tools/step37_institution_review_contract.test.cjs",
+      "status": "added",
+      "size_bytes": 3735,
+      "sha256": "3e669f77b6b1ee6f3287d8c7b128ba180763e1bf1cf5f0807134e644b8d92f12"
+    },
+    {
+      "path": "tools/ui_bilingual_coverage.json",
+      "status": "modified",
+      "size_bytes": 6306,
+      "sha256": "f9a5e569641f4c385cf34578ca7eb57ec55c357be7829b45193229c3c7a11f46"
+    },
+    {
+      "path": "tools/verify_step15_windows.ps1",
+      "status": "modified",
+      "size_bytes": 4524,
+      "sha256": "d647000852124ad9c309a031a588ee600c3c5d5405381a5e0ccd2720ad56cc59"
+    },
+    {
+      "path": "verification/step37/backend_syntax.log",
+      "status": "added",
+      "size_bytes": 2741,
+      "sha256": "0495a6f76e8f38ca02e10c6ae76196ed426631bcc0be7c4b974f0382f441cbba"
+    },
+    {
+      "path": "verification/step37/backend_tests.log",
+      "status": "added",
+      "size_bytes": 57798,
+      "sha256": "46ae3e1ec2ffdb5176c87436862757194fb2491662a479aab97afa54bf398595"
+    },
+    {
+      "path": "verification/step37/gradle_build_attempt.log",
+      "status": "added",
+      "size_bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/step37/security_checks.log",
+      "status": "added",
+      "size_bytes": 6088,
+      "sha256": "9bca138077bc594c490d10f5523fbe79ca479d633bdabd7e3b63c95463e9869e"
+    },
+    {
+      "path": "verification/step37/ui_architecture_check.log",
+      "status": "added",
+      "size_bytes": 146,
+      "sha256": "664895a678a86b3d05497f633864e573ab14c4fa6c5bb749e8db626427faa89f"
+    },
+    {
+      "path": "verification/step37/ui_contract.log",
+      "status": "added",
+      "size_bytes": 1935,
+      "sha256": "fc0c136932d94adb00ea8ec875212882e20edc9248460485acd92e82593c066b"
+    },
+    {
+      "path": "verification/step37/ui_coverage_check.log",
+      "status": "added",
+      "size_bytes": 2260,
+      "sha256": "c6a916a4c687a5087001d51de6f4329820d20af12d8f399909aae16dde5251e1"
+    }
+  ]
+}

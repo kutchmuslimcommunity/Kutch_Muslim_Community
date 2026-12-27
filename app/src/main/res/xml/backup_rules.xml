@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- KMC member data and Firebase cache must not enter Android 11- backups. -->
+<full-backup-content>
+    <exclude domain="root" path="." />
+        <exclude domain="sharedpref" path="kmc_offline_contact_grants_v1.xml" />
+</full-backup-content>

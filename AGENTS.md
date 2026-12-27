@@ -1,0 +1,3 @@
+# Kutch Muslim Community 2.0 development instructions
+
+Read `docs/performance/PROJECT_FLASH_STANDARD.md` before any implementation, review or new feature. It is the permanent project-wide performance and offline engineering contract. Preserve existing project/Firebase/package, approved UI, bilingual parity, ASCII digits, auth and registration. Family Tree is frozen unless separately approved. Do not claim unmeasured performance or 100M readiness. Every feature handoff must include the FLASH acceptance record and disclose unverified tests. Never deploy production changes without explicit authorization.

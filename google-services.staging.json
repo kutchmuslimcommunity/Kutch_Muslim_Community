@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "92053426531",
+    "project_id": "kutchmuslimcommunity-staging",
+    "storage_bucket": "kutchmuslimcommunity-staging.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92053426531:android:dbbe885ac850b25e3a0356",
+        "android_client_info": {
+          "package_name": "com.kutchmuslim.enterprise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKeQyS62Hqaf2_I1rwVhu0Io1kxQVxezk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

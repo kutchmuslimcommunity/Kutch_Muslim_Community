@@ -1,0 +1,41 @@
+{
+  "step": 18,
+  "project": "Kutch Muslim Community Enterprise",
+  "source": "KMC_Step17_COMPLETE_NATIVE_SOURCE_20261112.zip",
+  "changedFiles": [
+    {
+      "path": "gradle/gradle-daemon-jvm.properties",
+      "sha256": "727c89c7d9b4b8ac28c28523c36c9aa829151f4176a3e2184aee7d9b4b172a07",
+      "bytes": 326
+    },
+    {
+      "path": ".github/workflows/kmc-verification.yml",
+      "sha256": "a52ea15c58216454e15beadad96a3d16e434c63f4eb8b4b6ce2657ac6d6ba492",
+      "bytes": 3065
+    },
+    {
+      "path": "tools/verify_step15_windows.ps1",
+      "sha256": "5de8244ab14fdb0c432cacf0243a87c78de7c183c4896a9441223b1b56d50f61",
+      "bytes": 3809
+    },
+    {
+      "path": "tools/toolchain_consistency.test.cjs",
+      "sha256": "468b39b17c547c96f60af1914e96aafc9367042e36209a4ee3554613e55cd3b0",
+      "bytes": 3730
+    }
+  ],
+  "tests": {
+    "backend": "154 PASS",
+    "offlineSecurity": "24 PASS",
+    "toolchainConsistency": "7 PASS",
+    "callableCoverage": "19/19 MATCH",
+    "javaScriptSyntax": "PASS",
+    "kotlinStandaloneCompilation": "PASS",
+    "xmlValidation": "30 PASS",
+    "androidGradleBuild": "BLOCKED: cannot resolve services.gradle.org",
+    "firebaseEmulator": "BLOCKED: firebase-tools CLI/dependencies unavailable",
+    "realDeviceTesting": "NOT PERFORMED",
+    "productionDeployments": "NONE"
+  },
+  "notes": "Staging and configuration improvements only. Neither release builds nor live Firebase are verified."
+}

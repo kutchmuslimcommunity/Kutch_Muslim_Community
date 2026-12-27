@@ -1,0 +1,37 @@
+{
+  "base": "Step14",
+  "backend_node_tests": {
+    "passed": 138,
+    "failed": 0,
+    "executed": true
+  },
+  "backend_javascript_syntax": {
+    "passed": true,
+    "executed": true
+  },
+  "security_offline_guards": {
+    "passed": 20,
+    "failed": 0,
+    "executed": true
+  },
+  "native_declared_callable_names": 20,
+  "native_declared_callables_missing_local_export": [
+    "listPolls",
+    "getPollResults",
+    "votePoll",
+    "listMemberProjections"
+  ],
+  "android_gradle": "BLOCKED: no Android SDK/cache; no DNS to download Gradle",
+  "firebase_emulator": "NOT EXECUTED: firebase-tools and dependencies unavailable",
+  "real_device": "NOT EXECUTED",
+  "firebase_deployment": "NONE",
+  "google_play": "NOT READY",
+  "standalone_kotlin_compilation": {
+    "passed": true,
+    "sources": [
+      "FamilyGraph.kt",
+      "MemberPasswordPolicy.kt"
+    ],
+    "android_build": false
+  }
+}

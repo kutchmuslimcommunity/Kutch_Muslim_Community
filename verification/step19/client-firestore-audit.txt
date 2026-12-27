@@ -1,0 +1,11 @@
+Client Firestore staging rules audit: 9 BLOCKER calls, 12 review calls
+BLOCKER app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt:26 [users] Collection query of private users is denied (only own document GET is allowed)
+BLOCKER app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt:31 [ambulances] No direct client access granted to ambulances by complete staging rules
+BLOCKER app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt:33 [users] Collection query of private users is denied (only own document GET is allowed)
+BLOCKER app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt:34 [legal_services] No direct client access granted to legal_services by complete staging rules
+BLOCKER app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt:133 [ambulance_bookings] No direct client access granted to ambulance_bookings by complete staging rules
+BLOCKER app/src/main/java/com/kutchmuslim/enterprise/features/jobs/KmcJobsScreen.kt:25 [job_postings] No direct client access granted to job_postings by complete staging rules
+BLOCKER app/src/main/java/com/kutchmuslim/enterprise/features/publish/KmcPublishScreen.kt:140 [users] Collection query of private users is denied (only own document GET is allowed)
+BLOCKER core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/RegistrationRepository.kt:104 [registration_catalogs] No direct client access granted to registration_catalogs by complete staging rules
+BLOCKER core/authentication/src/main/java/com/kutchmuslim/enterprise/core/authentication/RegistrationRepository.kt:131 [catalogs] No direct client access granted to catalogs by complete staging rules
+Static detection of literal Kotlin collection() calls only; dynamic collection names, callables and security semantics require human/Emulator review.

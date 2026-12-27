@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-12",
+  "baseline": "KMC_Step13_COMPLETE_NATIVE_SOURCE_20261112.zip",
+  "status": "STAGING SOURCE ONLY; NOT PRODUCTION READY",
+  "tests": {
+    "backend": 138,
+    "offlineStaticSecurity": 16,
+    "jsSyntax": "passed",
+    "rulesTestSyntax": "passed",
+    "android": "not compiled",
+    "firebaseEmulator": "not executed",
+    "firebaseDeployment": "not performed"
+  },
+  "changedFiles": [
+    {
+      "path": "functions/specialized_write_policy.js",
+      "sizeBytes": 4731,
+      "sha256": "c5d257a86d3b6cf7d627ac50756c34cdb30ef1d596faf407d0e9e7cbad7c1c7b"
+    },
+    {
+      "path": "functions/specialized_writes.js",
+      "sizeBytes": 6568,
+      "sha256": "25e3445576ec5aa9b610233ccef3ec0270e7ed165d0910f57c485ece6c0c6a60"
+    },
+    {
+      "path": "functions/specialized_write_policy.test.js",
+      "sizeBytes": 5522,
+      "sha256": "97e2a241438aff403e400f5312a54ac67d3c4597ba7e245c134a4519aa861e7c"
+    },
+    {
+      "path": "functions/index.js",
+      "sizeBytes": 14236,
+      "sha256": "54c3dcb810aaf221c7deb58a2667165162057ffec4ffafec5a550c56009bf1bc"
+    },
+    {
+      "path": "functions/package.json",
+      "sizeBytes": 2179,
+      "sha256": "e397d93e61f5d5432e4bd763cd14863579eba61dad2701038361bf1f18352c9b"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedPrivateMedia.kt",
+      "sizeBytes": 7630,
+      "sha256": "507f13014f280926ef0c8cc2f32b3660646e9e932ec81b5a6355e1e8575376c5"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/SpecializedMediaContent.kt",
+      "sizeBytes": 10858,
+      "sha256": "c1de230b331872b89fc9216422e01db71520b1d0bb4ec97c6bf1f109fa23b0b9"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+      "sizeBytes": 102670,
+      "sha256": "9cd87c1285cc11939d1a27232fd016354f9bbfddf532f71e22fc50266d239800"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "sizeBytes": 6882,
+      "sha256": "605041030beed843a8353cfc859b2c2fe93338ea7e9c356158742a327996b305"
+    },
+    {
+      "path": "security/staging/tests/firestore.rules.test.cjs",
+      "sizeBytes": 13514,
+      "sha256": "927391d500b91b1b9da90a8e93d6242a489f6c13f92a67e7cd187768b033f444"
+    },
+    {
+      "path": "security/staging/tests/offline.guard.test.cjs",
+      "sizeBytes": 6264,
+      "sha256": "e00f861cc40bdc9b4dac879cfdb9d28cf5e0df68765ba13a6d1ee0a1ce423ab9"
+    },
+    {
+      "path": "STEP14_PRIVATE_MEDIA_STATUS.md",
+      "sizeBytes": 6087,
+      "sha256": "f2bd7b010febb37567322258f8b6b017a58550ee8946417dd1099e20be134fa5"
+    },
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP14.md",
+      "sizeBytes": 11569,
+      "sha256": "4819bfb4de938bdc08fe338365c05aafd25a961bcdbdc30a9ebd5a8eb4b6ccca"
+    }
+  ]
+}

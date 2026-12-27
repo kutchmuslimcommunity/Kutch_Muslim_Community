@@ -1,0 +1,44 @@
+{
+  "baseline": "KMC_Step32_COMPLETE_NATIVE_SOURCE_20261113.zip",
+  "date": "2026-11-13",
+  "added": [
+    "KMC_CONTINUATION_HANDOFF_STEP33.md",
+    "STEP33_BILINGUAL_PUBLICATION_STATUS.md",
+    "STEP33_CHANGE_MANIFEST.json",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/publish/PublicationBilingualFields.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/publish/PublicationBilingualInputUi.kt",
+    "functions/publication_bilingual_policy.js",
+    "functions/publication_bilingual_policy.test.js",
+    "tools/verify_step33_bilingual.py",
+    "verification/step33/Step33BilingualModelsCheck.kt"
+  ],
+  "modified": [
+    "app/src/main/java/com/kutchmuslim/enterprise/features/family/FamilyGraph.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/family/FamilyTreeDiagram.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/family/FamilyTreeUi.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/jobs/KmcJobsScreen.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/publish/KmcPublishScreen.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/publish/PublicationReviewUi.kt",
+    "app/src/main/java/com/kutchmuslim/enterprise/features/publish/PublishUi.kt",
+    "functions/community_publication.js",
+    "functions/community_publication_policy.js",
+    "functions/family_tree_policy.js",
+    "functions/family_tree_policy.test.js",
+    "functions/package.json",
+    "functions/public_listing_policy.js",
+    "functions/publication_review_policy.js"
+  ],
+  "deleted": [],
+  "unchanged_count": 497,
+  "total_files": 520,
+  "checks": {
+    "node_backend_tests": 264,
+    "node_syntax": "passed",
+    "standalone_kotlin_assertions": 9,
+    "source_contract_checks": 11,
+    "android_build": "blocked_before_compilation",
+    "firebase_emulator": "not_run",
+    "live_firebase_deploy": "not_performed"
+  },
+  "production_ready": false
+}

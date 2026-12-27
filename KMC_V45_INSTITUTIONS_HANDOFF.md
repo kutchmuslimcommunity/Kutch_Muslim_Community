@@ -1,0 +1,24 @@
+# KMC V45 — Institution directory and editor
+
+Baseline: supplied V44 complete archive. Old Flutter project was inspected for reference only; no Flutter files copied into native project. Existing Firebase project kutchmuslimcommunity-12f45, asia-south1 and enterprise-recovery codebase unchanged. No deployment or live database/Storage changes performed.
+
+## Changes
+- Statistics now say Total Masjid, Total Madresa, Total Trust. New `getCommunityInstitutionTotalsV1` callable counts records eligible under the same public projection as the directory, across all pages. Pending/incomplete/invalid records do not count. Missing totals show a dash rather than a fake zero. Totals are independent of the list and fetched on entry/refresh. Interim count scans are limited to 5,000 documents per category (including excluded records); a larger collection or timeout returns an error, not a partial total. Counts are not a transactionally synchronized snapshot across all three collections. Replace scans with a maintained aggregate before large-scale rollout. Existing list filtering is still limited to loaded records.
+- Tab-specific extended floating Add Masjid / Add Madresa / Add Trust button anchored bottom-right, with scroll padding. Directions available when a record has coordinates. Existing history, review, details and consent behavior preserved.
+- Full-screen native add/edit form: separate Basic Information, Location Information and Masjid Namaz Timings cards. Flutter reference fields retained (name, waqf, imam, mutawalli, contact, capacity, area, taluka, city/village, coordinates, all 12 prayer fields). Searchable bilingual catalog for Taluka and dependent City/Village, plus Other for manual location name. Current GPS is user-triggered, requires foreground precise location, bounded by 15 seconds; coordinates can also be entered manually. No background tracking. Confirmation before submit. Existing approval workflow retained. Private fields absent in an edit projection are not treated as blank updates (except coordinate pair, which is public).
+- Native NumberPicker wheels for hours 1–12, minutes 00–59 and AM/PM, independent of system time picker style; stores ASCII digits, 12-hour format. Clear optional time fields; edit initializes from saved time. Positive capacity/student count and contact validation.
+- Separation: ReligiousUi.kt (directory), KmcReligiousScreen.kt (coordination), InstitutionEditorScreen.kt (form state), InstitutionEditorUi.kt (form UI), InstitutionDetailUi.kt (details), InstitutionModels.kt (fields/labels), InstitutionLogic.kt (filter/prayer/coordinate logic), InstitutionValidation.kt (form validation), ReligiousData.kt (existing directory repository), InstitutionStatisticsRepository.kt (totals callable), InstitutionSubmissionRepository.kt (existing submission and auth), InstitutionLocation.kt (GPS), InstitutionTimePickerUi.kt (wheel UI). Existing review/history files untouched.
+
+## Critical existing backend restriction
+`institutionStagingAllowed` in functions/institution_policy.js explicitly denies project kutchmuslimcommunity-12f45, regardless of the staging flags. The existing directory, submission and new totals callables use this gate. This is not a new V45 restriction. No attempt was made to bypass it or enable live writes. Real totals, reads, submission and reviews cannot work against this live project with these source policies deployed as-is. A dedicated production authorization change and verification is required before deploying the institution feature. Do not deploy V45 institution functions to live project yet. Current deployed revisions are unknown.
+
+## Apply / verification
+Merge into existing project after backup, not a new project. Build and install locally:
+```powershell
+.\gradlew.bat :app:assembleDebug
+.\gradlew.bat :app:installDebug
+```
+Full configured backend test suite 758/758 passed; npm run check passed. Ten isolated Kotlin logic checks with lightweight shared-record stubs passed (not an Android build). Android SDK absent in this environment: actual Compose compilation, device UI, wheel scrolling, GPS and live Firebase remain untested. Verify both languages, tab switches, scrolling FAB, times at midnight/noon, edit prefill, GPS granted/denied, manual coordinates, custom city, validation, history/review and account switch. Test total counts and submit only in an authorized environment.
+
+## Archive cleanup
+Excluded only `verification/step19/profile-identity-smoke.jar`, a compiled historical verification artifact (~4.95 MB uncompressed). Original remains in V44 ZIP. All other existing files, including historical logs, project configuration, resources, source, Gradle wrapper, and Firebase configuration/rules are retained unless explicitly modified for V45. No live data touched. ZIP integrity and unchanged-file byte comparison verified during packaging.

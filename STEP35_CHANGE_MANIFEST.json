@@ -1,0 +1,255 @@
+{
+  "baseline_archive": "KMC_Step34_COMPLETE_NATIVE_SOURCE_20261113.zip",
+  "step": 35,
+  "file_count": 563,
+  "previous_file_count": 542,
+  "modified_or_added": 42,
+  "sources": [
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP35.md",
+      "status": "added",
+      "sha256": "5dad5d91a0b7afdc028aef3a1be42f417f0486d0fb01325e250ba213b0b61399",
+      "bytes": 9676
+    },
+    {
+      "path": "STEP35_BACKEND_TESTS.log",
+      "status": "added",
+      "sha256": "4c665a433e209c6fd22ec252c565d67ef95ef891c3912f2f8bd88f7105964580",
+      "bytes": 51505
+    },
+    {
+      "path": "STEP35_BILINGUAL_FORMS_STATUS.md",
+      "status": "added",
+      "sha256": "09137122a6e1d5c44d398a3f5bd2947f05dc028ce8977cdb85115f60b6bc5254",
+      "bytes": 4323
+    },
+    {
+      "path": "STEP35_JS_SYNTAX.log",
+      "status": "added",
+      "sha256": "867ee53ab84697340fef92bb1c5107c346cde9681686d6e52214f89aad2ab9ec",
+      "bytes": 2533
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/bilingual/BilingualEntryUi.kt",
+      "status": "added",
+      "sha256": "5400b3a175ef2166e30af96ce07c3ccbd686d39a5cc92660a8a6c4f91f5d063a",
+      "bytes": 3337
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/FeedbackModels.kt",
+      "status": "modified",
+      "sha256": "d9ec57d0f6f6a2c868455f11ad6db5b6117c5d14a41a5c0c871e073060d5a770",
+      "bytes": 705
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/FeedbackRepository.kt",
+      "status": "modified",
+      "sha256": "82fb051c3c40780c4972a649ebc9e82c408952018528e2a379341d0f66164579",
+      "bytes": 2162
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/FeedbackUi.kt",
+      "status": "modified",
+      "sha256": "c986cad549242f2c976d7972ba8c86b88162b33b3e1bf690dba0fa36bbd71672",
+      "bytes": 6862
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/feedback/KmcFeedbackScreen.kt",
+      "status": "modified",
+      "sha256": "a1628f05c2dc939b228b6be3b39da9dad12306560dd9797325a933fe385b504a",
+      "bytes": 3458
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/HelpModels.kt",
+      "status": "modified",
+      "sha256": "39e646096cf8f3c6e34f6b99a511eebf24879f7f6d948ac62692d9506cd510ca",
+      "bytes": 3692
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/HelpRepository.kt",
+      "status": "modified",
+      "sha256": "8d955691b13ab6479f7766f2d8110b9054fa3c9af5be955be1e9ada078f31cc3",
+      "bytes": 3595
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/HelpUi.kt",
+      "status": "modified",
+      "sha256": "91c297038a79712968220771d4e9c1abf00ed26c5a85471c4ab84c41017f75d0",
+      "bytes": 10409
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/help/KmcHelpScreen.kt",
+      "status": "modified",
+      "sha256": "250cdd6f0311d5babba916d30f3e9d29f07f91187f40b5938d3dcaa1f6b32434",
+      "bytes": 6464
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/polls/PollModels.kt",
+      "status": "modified",
+      "sha256": "17d35a44d840609fd594625f1dbc5ef2c97437f07d5a389ee0439cd86de8a0ee",
+      "bytes": 764
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/polls/PollsRepository.kt",
+      "status": "modified",
+      "sha256": "125bdf366b42bcc1159470277aa0891ac1ef60033b2eeeb99a4411c30ca05fb0",
+      "bytes": 4378
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/polls/PollsUi.kt",
+      "status": "modified",
+      "sha256": "9da21348125c560c29e0050ef21d8057c203cda0e4bc43995c0e8d8bacd7b2f4",
+      "bytes": 6161
+    },
+    {
+      "path": "core/common/src/main/java/com/kutchmuslim/enterprise/core/common/bilingual/BilingualText.kt",
+      "status": "modified",
+      "sha256": "9fafcfc397aa17783128f0470b1c6066699ec66e466ed98874869ed55bb335ce",
+      "bytes": 4226
+    },
+    {
+      "path": "functions/bilingual_entry_policy.js",
+      "status": "added",
+      "sha256": "267c5c838d6c72e2dff5536472d20c77d729b6b39394844a530444a1655fce98",
+      "bytes": 2329
+    },
+    {
+      "path": "functions/member_feedback.js",
+      "status": "modified",
+      "sha256": "87611b73d457954e9bf8d1757135eb1c74e15f2f9aedf31ba2572cada35334c6",
+      "bytes": 3855
+    },
+    {
+      "path": "functions/member_feedback_callable.test.js",
+      "status": "modified",
+      "sha256": "75fedc527265672531156e243f865b8296186c3515eba20fecfee72b8b03da66",
+      "bytes": 6861
+    },
+    {
+      "path": "functions/member_feedback_policy.js",
+      "status": "modified",
+      "sha256": "88c68e23d1d2e541b3ac538e920469b0f197178deca2802a88f620499e0115dd",
+      "bytes": 3135
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "sha256": "b52a94e71d7d7ca87a9a105b26e337cf4ca1319e83aae1dc5ba205e0e6aaa130",
+      "bytes": 3895
+    },
+    {
+      "path": "functions/polls_policy.js",
+      "status": "modified",
+      "sha256": "b0bd68c75cb274ad479d73c0b3784bbb85a577f1812ec906015214cfbab01de6",
+      "bytes": 8295
+    },
+    {
+      "path": "functions/public_listing_policy.js",
+      "status": "modified",
+      "sha256": "c575a23ccd06cc1c71948d22c6abee163afa0b3c742317facb14a89de145730d",
+      "bytes": 7156
+    },
+    {
+      "path": "functions/public_listings.js",
+      "status": "modified",
+      "sha256": "f140c41f1ead5cecdd89d14b654a8bd6772daeb47c7ee46136d139c488f22adc",
+      "bytes": 5248
+    },
+    {
+      "path": "functions/step35_bilingual_workflows.test.js",
+      "status": "added",
+      "sha256": "2b189e517e0ef832fd5f026a59107a36772fa009b0a6886bab95fafb6c1575e6",
+      "bytes": 5746
+    },
+    {
+      "path": "tools/ui_bilingual_coverage.json",
+      "status": "modified",
+      "sha256": "643715f4ba484bb3cc0f9ac096460421a4cef852029875ace20960823a4bc472",
+      "bytes": 6214
+    },
+    {
+      "path": "tools/verify_step35_bilingual_forms.py",
+      "status": "added",
+      "sha256": "61c251635ae4225ac912e4a55fc83da62b7edf92dfbb22f5db4277dbcf8a1e02",
+      "bytes": 2484
+    },
+    {
+      "path": "verification/step34/PublicRecordStub.kt",
+      "status": "added",
+      "sha256": "ef53363a934e9d7d7bc057223e6f58ccabc73b3d39d04e59d60a288ea18c42e7",
+      "bytes": 205
+    },
+    {
+      "path": "verification/step35/ModelsSmoke.kt",
+      "status": "added",
+      "sha256": "5fcea0393d78e68705e5d995d0c22726a35b3f77f1c3f5e61605ec7b3c262099",
+      "bytes": 1684
+    },
+    {
+      "path": "verification/step35/callables.log",
+      "status": "added",
+      "sha256": "155f28ef571f4a6145fd35366f6a617bdb9db0701951bbf7f9b20be139e0ce66",
+      "bytes": 178
+    },
+    {
+      "path": "verification/step35/coverage.log",
+      "status": "added",
+      "sha256": "1553079fa89a31e3faeccf67f3070fa1a9906a442cd2d2d45399279aff546bcb",
+      "bytes": 2202
+    },
+    {
+      "path": "verification/step35/firestore_audit.log",
+      "status": "added",
+      "sha256": "ec7321a19b21317c0cf443a0c2513e1fba2abe4858f61d35a6fa56e220c6e36d",
+      "bytes": 220
+    },
+    {
+      "path": "verification/step35/kotlinc_stderr.log",
+      "status": "added",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "verification/step35/release_readiness.log",
+      "status": "added",
+      "sha256": "ab5d728076069064638a65cb3336dcd137115fd505f0162817ba56fc5948aae2",
+      "bytes": 1949
+    },
+    {
+      "path": "verification/step35/repositories_smoke.log",
+      "status": "added",
+      "sha256": "b82e9c061aca80b11e92e4789905c487a6fa9229f4a81788510836e830031be2",
+      "bytes": 1506
+    },
+    {
+      "path": "verification/step35/source_contracts.log",
+      "status": "added",
+      "sha256": "483ae86ba09370b6cedfd5fc25861443ecc8ac5664f367c2ef424f68bbd26cc0",
+      "bytes": 874
+    },
+    {
+      "path": "verification/step35/step34_regression.log",
+      "status": "added",
+      "sha256": "de954bb2f8352614cb52272745b23c3e184dd6a8909235c612585a934f6470b0",
+      "bytes": 1318
+    },
+    {
+      "path": "verification/step35/stubs/FirebaseAuth.kt",
+      "status": "added",
+      "sha256": "b7e3a01d009d4a5362de733e435f7d6adc6612298018f23daa88b99820530aae",
+      "bytes": 207
+    },
+    {
+      "path": "verification/step35/stubs/FirebaseFunctions.kt",
+      "status": "added",
+      "sha256": "50508a36e1dc48ad35797dd4422d2d7161f66ed50e73e444bc431b0f00553fd4",
+      "bytes": 532
+    },
+    {
+      "path": "verification/step35/stubs/PublicRecord.kt",
+      "status": "added",
+      "sha256": "3a5fe3c68afb5356277c388808a8a9a1d535de327d9d03a5624f11b09619f68f",
+      "bytes": 500
+    }
+  ]
+}

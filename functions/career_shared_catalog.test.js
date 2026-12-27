@@ -1,0 +1,11 @@
+"use strict";
+const test=require('node:test'),assert=require('node:assert/strict');
+const {parseEntry,mergeEntry,validPreferredChange,isCustomId}=require('./career_shared_catalog_policy');
+const valid={action:'add',group:'roles',en:'Marine Surveyor',gu:'મરીન સર્વેયર'};
+test('English/Gujarati option is canonicalized',()=>assert.deepEqual(parseEntry({...valid,en:' Marine  Surveyor '}),{group:'roles',id:'Marine Surveyor',en:'Marine Surveyor',gu:'મરીન સર્વેયર'}));
+test('invalid groups and missing translations cannot enter shared catalog',()=>{for(const changes of [{group:'preferredLocation'},{group:'employmentStatus'},{gu:''},{en:'foo@example.com'},{en:'Call 1234567890'},{en:'https://test'},{gu:'Gujarati'}])assert.equal(parseEntry({...valid,...changes}),null)});
+test('normalized duplicates in either language reuse existing entry',()=>{const first=mergeEntry([],parseEntry(valid));assert.equal(first.added,true);for(const changes of [{en:'marine surveyor'},{en:'Ship Surveyor'}]){const next=mergeEntry(first.entries,parseEntry({...valid,...changes}));assert.equal(next.added,false);assert.equal(next.entry.id,'Marine Surveyor')}});
+test('catalog writes are capped',()=>assert.equal(mergeEntry(Array.from({length:500},(_,i)=>({en:`Role ${i}`,gu:`પદ ${i}`,id:`Role ${i}`})),parseEntry(valid)).error,true));
+test('preferred location is closed, legacy value can remain unchanged',()=>{assert.equal(validPreferredChange('Bhuj, Abroad, Any','Rajkot'),true);assert.equal(validPreferredChange('Rajkot','Rajkot'),true);assert.equal(validPreferredChange('Rajkot, Bhuj','Rajkot'),false);assert.equal(validPreferredChange('Bhuj, Bhuj',''),false);assert.equal(validPreferredChange('','Rajkot'),true)});
+test('descriptive custom qualifications and industries use explicit ids',()=>{for(const group of ['qualifications','industries']){const item=parseEntry({...valid,group});assert.equal(item.id,'Custom: Marine Surveyor');assert.equal(isCustomId(item.id),true)}assert.equal(isCustomId('fake'),false)});
+test('existing fixed enum validation remains strict',()=>{const {validateCareer}=require('./career_profile_v33_policy');assert.ok(validateCareer({careerTrack:'Custom: Test'}));assert.ok(validateCareer({highestQualification:'fake'}));assert.equal(validateCareer({highestQualification:'Custom: Marine Surveyor'}),null)});

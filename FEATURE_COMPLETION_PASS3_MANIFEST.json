@@ -1,0 +1,120 @@
+{
+  "stage": "Feature Completion Pass 3",
+  "date": "2026-11-14",
+  "baseline": "Feature Completion Pass 2 complete native source",
+  "total_file_count": 680,
+  "changed_file_count": 17,
+  "removed": [],
+  "changed": [
+    {
+      "path": ".github/workflows/kmc-verification.yml",
+      "status": "modified",
+      "size": 5220,
+      "sha256": "e2ac28cf60c6795d95b17d9d6dae79d918e2452d52e05334a0e6c6440bd6d363"
+    },
+    {
+      "path": "FEATURE_COMPLETION_PASS3_STATUS.md",
+      "status": "added",
+      "size": 5794,
+      "sha256": "6e5e4260af2cbc238e8ac472845cf1444bb3820041745a8d2d0d2bc75274f83a"
+    },
+    {
+      "path": "KMC_FEATURE_COMPLETION_PASS3_HANDOFF_20261114.md",
+      "status": "added",
+      "size": 2189,
+      "sha256": "be57d128ea4d918d5d923200ba0113a493ca3c0fe96f066dca63a1e7b6fcc06c"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/admin/AdminDeskUi.kt",
+      "status": "modified",
+      "size": 5343,
+      "sha256": "227c7689d4906d9b1158ee06fac614ee1930b1dcd21f7bdf4745d51a10af0436"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/admin/AdminRoleRepository.kt",
+      "status": "added",
+      "size": 3630,
+      "sha256": "079ae105274c9c89fdf1cb5d67661970c4784255ef5a463639939cd769b2d188"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/admin/AdminRoleUi.kt",
+      "status": "added",
+      "size": 8767,
+      "sha256": "98987dc1194ba2f8bd3aac1eaf302d3ee22fb773c3e253497c0556b01ed7efc5"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/admin/KmcAdminDeskScreen.kt",
+      "status": "modified",
+      "size": 2376,
+      "sha256": "a84f223fb2f7caf2432589d3fd6356fbca30ef91be82d7280e0fee1b0e127482"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/admin/KmcAdminRoleScreen.kt",
+      "status": "added",
+      "size": 4255,
+      "sha256": "19cf47fea4bd28d7cedd1c37eaf888030780a41749a6cc1ed97d4a2f2564f314"
+    },
+    {
+      "path": "functions/admin_roles.js",
+      "status": "added",
+      "size": 14877,
+      "sha256": "eb27ad60d79bfb85c06ab9b34dac678766282bdfeeee15c30b447e963bc64c9b"
+    },
+    {
+      "path": "functions/admin_roles.test.js",
+      "status": "added",
+      "size": 13773,
+      "sha256": "8975e0d2040f1051fc44f1ccb7d665b47426c75402acd974ea14342c386ea957"
+    },
+    {
+      "path": "functions/admin_roles_policy.js",
+      "status": "added",
+      "size": 2454,
+      "sha256": "f624376030c070155c7c5aa1784ef012b8e0904e2739fe81b692dca4feca74ba"
+    },
+    {
+      "path": "functions/index.js",
+      "status": "modified",
+      "size": 17883,
+      "sha256": "b15f24d42e2d5b4b5fbf17b8486549357b94597ba0b17ccf425ebe9c75da6fe8"
+    },
+    {
+      "path": "functions/package.json",
+      "status": "modified",
+      "size": 4527,
+      "sha256": "2bd51ec6aa9708f76578993328ec91d308e60aca8ca0121378e49c0448b68408"
+    },
+    {
+      "path": "security/staging/firestore.indexes.json",
+      "status": "modified",
+      "size": 6608,
+      "sha256": "7eeeca8adf20d399d462118fd7adfdfb891b8e02e76497b744bfb7bb50dec251"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "status": "modified",
+      "size": 8647,
+      "sha256": "cb4ede05d9ce0941f4bade016836f8cb40d04d7cda37365ef2b8a933787ffbcb"
+    },
+    {
+      "path": "tools/feature_completion_pass3_contract.test.cjs",
+      "status": "added",
+      "size": 3387,
+      "sha256": "10937746820c41f150e838eda30415f1cd77053b9a2b93e2229e05b2ab21528e"
+    },
+    {
+      "path": "tools/ui_bilingual_coverage.json",
+      "status": "modified",
+      "size": 6658,
+      "sha256": "48fe0995582189cf493b2a1b7f7afdc6c1f542b3545d6d359cd4077ad6cc8729"
+    }
+  ],
+  "checks": {
+    "backend_tests": 369,
+    "offline_security": 30,
+    "source_contract_tests_new": 4,
+    "toolchain_static": 9,
+    "callable_names_matched": 36,
+    "android_compiled": false
+  }
+}

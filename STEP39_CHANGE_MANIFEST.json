@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-14",
+  "stage": "Step 39",
+  "baseline": "Step 38 complete native source ZIP",
+  "source_files_before": 616,
+  "source_files_after_excluding_manifest": 627,
+  "changes_excluding_manifest": 12,
+  "removed": [],
+  "changes": [
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP39.md",
+      "status": "added",
+      "size_bytes": 3932,
+      "sha256": "92681f482e1a9b3566ca146d93fa220f80d4a918bea494e4db4a73f1dcd037f8"
+    },
+    {
+      "path": "KMC_Step39_ALL_CHANGED_FILES_COPY_PASTE_20261114.md",
+      "status": "added",
+      "size_bytes": 34359,
+      "sha256": "be6371625cd1e9a1570217e013b0ae48f621315719859b4bd8e9e014991bb6d3"
+    },
+    {
+      "path": "STEP39_CONSENT_BUILD_STATUS.md",
+      "status": "added",
+      "size_bytes": 4156,
+      "sha256": "1326e4111c9bb58aa17ea4e1081c9a0de69f81d6c0ec9630aa937d95a182ff35"
+    },
+    {
+      "path": "functions/institutions.js",
+      "status": "modified",
+      "size_bytes": 17194,
+      "sha256": "5f0f8b41b4f36905e90c2bc53672de2ee99aac8cfdb8e81b7774a0531d83049c"
+    },
+    {
+      "path": "functions/institutions_callable.test.js",
+      "status": "modified",
+      "size_bytes": 9783,
+      "sha256": "566c1a77b5d4af07c6983c3ed003c55c41f9f90e10c9f9c65a4101f119a93d7b"
+    },
+    {
+      "path": "tools/verify_step39_android_windows.ps1",
+      "status": "added",
+      "size_bytes": 6938,
+      "sha256": "f395cbba741e03d87e58648acaecb97b008a1f8536ab0bb8d086a86a5c65c0c3"
+    },
+    {
+      "path": "verification/step39/android_build_attempt.log",
+      "status": "added",
+      "size_bytes": 1858,
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4"
+    },
+    {
+      "path": "verification/step39/backend_syntax.log",
+      "status": "added",
+      "size_bytes": 2793,
+      "sha256": "e48351eaf701994e4288610a13ed1a9f3a90cf2cac0ffddbebd160ae4590174b"
+    },
+    {
+      "path": "verification/step39/backend_tests.log",
+      "status": "added",
+      "size_bytes": 61021,
+      "sha256": "1c6e389d219eaae9d134a80f3034af6f3662b66feccc8b64aadd727a60bfbea0"
+    },
+    {
+      "path": "verification/step39/callables.log",
+      "status": "added",
+      "size_bytes": 178,
+      "sha256": "45d4e5b4af007916238fa07d8d06ec4ebb544bbdd7eb8640c4c7497833ebbcb3"
+    },
+    {
+      "path": "verification/step39/institution_ui_contract.log",
+      "status": "added",
+      "size_bytes": 3082,
+      "sha256": "4fd6bdf07927b6fc1890ea62acf54715119dcf1efeb1051805edd749f0265d93"
+    },
+    {
+      "path": "verification/step39/offline_security.log",
+      "status": "added",
+      "size_bytes": 6089,
+      "sha256": "656670985cd46f00212b2480c535293d17caafef6f92f4102d65f602dd3ef91b"
+    }
+  ],
+  "verified": {
+    "backend_tests": 325,
+    "offline_security": 30,
+    "institution_ui_contract": 15,
+    "kotlin_callable_matches": "32/32 (static only)",
+    "android_build": "BLOCKED (Gradle distribution DNS)",
+    "firebase_emulator": "not tested",
+    "device_qa": "not tested"
+  }
+}

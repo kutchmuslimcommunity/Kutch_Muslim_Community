@@ -1,0 +1,72 @@
+{
+  "step": 19,
+  "snapshot": "2026-11-12",
+  "changed": [
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+      "sha256": "533a954510495a33f192a025491d2418a98f06b14ffe439eba8f5bb16b2ebc58",
+      "bytes": 102959
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/MemberProfileIdentity.kt",
+      "sha256": "5795ad867685e37ed718d18eb6744422698ba8c1bf583b9721bf8c37f9b176c3",
+      "bytes": 1442
+    },
+    {
+      "path": "app/src/test/java/com/kutchmuslim/enterprise/features/profile/MemberProfileIdentityTest.kt",
+      "sha256": "0c0e805d4bbe63bd9f131baa71fe4df180b7fb16651e98c406d6001178260731",
+      "bytes": 1646
+    },
+    {
+      "path": "tools/kotlin/MemberProfileIdentitySmoke.kt",
+      "sha256": "35eaf6fc49d787f1e101da94c738eb57047968f0aafadb2630ca13c75988a06f",
+      "bytes": 1562
+    },
+    {
+      "path": "tools/audit_client_firestore_access.cjs",
+      "sha256": "1708a9613aec7c518334f976a7eab9e4172e1010625bb7c0ed41816d98aee166",
+      "bytes": 4012
+    },
+    {
+      "path": "tools/client_firestore_access.test.cjs",
+      "sha256": "ea55259262e1c633fc94889c0f3f4bdc4e27d40b1cbc5d719d9a9ccd21a08dc6",
+      "bytes": 1814
+    },
+    {
+      "path": ".github/workflows/kmc-verification.yml",
+      "sha256": "11479b8485381daa9925c81a14c723333de98c32dd674aa8462305f68319ad60",
+      "bytes": 3656
+    },
+    {
+      "path": "tools/verify_step15_windows.ps1",
+      "sha256": "5e1e85eb061ab9599b36967512a976f1dc850ee22bb7963a652984281aef5f39",
+      "bytes": 4197
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "0232b7d32c3a63cee5f7dd0fdc9f5dd27a643d202b447a8fc00ba0ed99a39b77",
+      "bytes": 370
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "sha256": "76805e32c009c0cf0dd5d206bddc9fb22ea42e84db904b764f3047de095493f3",
+      "bytes": 45457
+    },
+    {
+      "path": "tools/toolchain_consistency.test.cjs",
+      "sha256": "906ba39378c4c2c85c718a0f0ae889972762dca55a55b91dc3a9633462f45e3c",
+      "bytes": 4697
+    }
+  ],
+  "verification": {
+    "backend_test_pass": 154,
+    "offline_security_pass": 24,
+    "toolchain_pass": 9,
+    "profile_identity_smoke_pass": 8,
+    "client_firestore_scan_tests_pass": 7,
+    "client_firestore_staging_blockers": 9,
+    "callable_names_matched": "19/19",
+    "android_build": "BLOCKED_DNS",
+    "firebase_emulator": "NOT_RUN"
+  }
+}

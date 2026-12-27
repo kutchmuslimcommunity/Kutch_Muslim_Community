@@ -1,0 +1,58 @@
+{
+  "step": "Step 9 isolated staging security rules",
+  "source": "KMC_Step8_Census_First_OTP_SOURCE_20261112.zip",
+  "files": [
+    {
+      "path": "firebase.staging.json",
+      "bytes": 296,
+      "sha256": "090a0041cf970b04b5a2845b79e7b5388fd58c98bff913316f2d071639b17550"
+    },
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP9.md",
+      "bytes": 8275,
+      "sha256": "c1e71f8f6581c08c001b9a464617b7ba906e4633636ec9cc9d08a480bfdb906f"
+    },
+    {
+      "path": "security/staging/STEP9_SECURITY_STATUS.md",
+      "bytes": 5626,
+      "sha256": "825c315cbda09d31f66b74625eb355bc96707d536f8872ee65b8f7393cc4ade8"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "bytes": 5985,
+      "sha256": "26df00f2bae49855b8e0a4a85c9801bc7dab61e268cca8a9ba58bb22eef6553e"
+    },
+    {
+      "path": "security/staging/storage.rules",
+      "bytes": 2205,
+      "sha256": "f95376d25fca31abaf2b85f9813d729e3f65047dea4d39e9e27d647d07d20ae4"
+    },
+    {
+      "path": "security/staging/tests/firestore.rules.test.cjs",
+      "bytes": 10266,
+      "sha256": "0809aa019163002473b23df01aa0c592cb5e2c7c7231415b93445239c0d7eaba"
+    },
+    {
+      "path": "security/staging/tests/offline.guard.test.cjs",
+      "bytes": 2444,
+      "sha256": "e241f97513e9de68fb35ee082f3e181b1913473cb459977ba2d123c6a9796233"
+    },
+    {
+      "path": "security/staging/tests/package.json",
+      "bytes": 592,
+      "sha256": "af32ebd32e4f98ad8a1311ceeafa0216e77ea9514031381f96ab80da72772fde"
+    },
+    {
+      "path": "security/staging/tests/storage.rules.test.cjs",
+      "bytes": 3696,
+      "sha256": "5d8258db1eacc967263f69daabeddd2a9d08c79bb9e2322dbe4e7608218507f5"
+    }
+  ],
+  "verification": {
+    "existingNodeTests": 69,
+    "offlinePolicyTests": 7,
+    "emulatorRules": "NOT_RUN",
+    "androidBuild": "NOT_RUN",
+    "firebaseDeployed": false
+  }
+}

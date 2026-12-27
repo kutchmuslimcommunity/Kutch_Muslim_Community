@@ -1,0 +1,104 @@
+{
+  "version": "V59",
+  "primary_uploaded_archive": "Kutch_Muslim_Community(20261206-143753).zip",
+  "reference_archive": "KMC_V58_ADAPTIVE_COMPLETE_PROJECT.zip",
+  "primary_non_directory_entries": 12974,
+  "reference_paths": 1567,
+  "reference_paths_present": 1567,
+  "reference_size_crc_matching": 1565,
+  "reference_local_differences": [
+    ".idea/caches/deviceStreaming.xml",
+    ".idea/workspace.xml"
+  ],
+  "original_paths_retained_in_full": 1631,
+  "original_generated_paths_omitted": 11343,
+  "changed_existing": [
+    "tools/benchmark_adaptive_v58.ps1"
+  ],
+  "added_files": [
+    "tools/benchmark_integration_v59.ps1",
+    "tools/v59_integration_contract.test.cjs",
+    "tools/v59_room_migration_test.py",
+    "V59_INTEGRATION_HANDOFF.md",
+    "V59_ACTUAL_BASELINE_MANIFEST.json"
+  ],
+  "deleted_source_files": [],
+  "host_test_results": {
+    "baseline_full_node": {
+      "passed": 297,
+      "failed": 38,
+      "total": 335
+    },
+    "v59_full_node": {
+      "passed": 303,
+      "failed": 38,
+      "total": 341
+    },
+    "targeted_v49_v58_node": {
+      "passed": 90,
+      "total": 90
+    },
+    "new_v59_node": {
+      "passed": 6,
+      "total": 6
+    },
+    "sqlite_migration": {
+      "passed": 5,
+      "total": 5
+    },
+    "backend_syntax_exit": 0,
+    "unchanged_failure_names": [
+      "Step 20 migrated known forbidden client collection queries to reviewed callables",
+      "startup no longer initializes isolated apps; App Check remains before work",
+      "AGP release optimization enabled; all 18 optimized artwork IDs retained",
+      "Home retains only same-filter statistics and denies stale cache on auth rejection",
+      "institution screen fetches selected category and separate totals, not all categories concurrently",
+      "tools/flash_integration.test.cjs",
+      "startup gate does not enter normal navigation before server verification",
+      "startup defers Firestore indexing and retains App Check and worker recovery",
+      "benchmark configuration is opt-in and never uses debug App Check",
+      "career detail reuses supplied photo authorization instead of signing again",
+      "jobs and matrimonial caches are independent and old matrimonial signature remains compatible",
+      "first four authorized photos prewarm without blocking list rendering; shared locks deduplicate downloads",
+      "client distinguishes Auth and App Check token failures without logging secrets",
+      "bilingual login errors have matching labels",
+      "tools/pass10_private_media_contract.test.cjs",
+      "Career owner drafts are accepted locally without bypassing server publication eligibility",
+      "Family graph UI preserves permission boundaries and interactive selection",
+      "Institution UI retains all three tabs, reviewer/history, refresh, and approved-only notice",
+      "Career and Matrimonial directories offer real filters, clear and contact request history",
+      "Jobs page has working empty-state actions",
+      "Home and approved auth/profile/registration still have their original source files",
+      "Help state is keyed by current verified member",
+      "directory layout and private thumbnail rendering delegate network operations",
+      "updated screen coordinators no longer call Firebase directly",
+      "all converted repositories remain free of composable visual widgets",
+      "tools/pass29_final_boundaries_contract.test.cjs",
+      "tools/pass7_profile_chrome_contract.test.cjs",
+      "tools/pass8_member_profile_repository_contract.test.cjs",
+      "tools/pass9_profile_validation_contract.test.cjs",
+      "Registration screen still retains census submission and private member lookup",
+      "Form preserves original registration fields and conditional family fields",
+      "Dependent conditional validation and catalog synchronization remain in coordinator",
+      "eight personal and family-name inputs reuse the isolated bilingual widget",
+      "member data keeps the original and saves bilingual data privately",
+      "home greeting displays stored bilingual value or legacy fallback",
+      "directory shows reviewer action only for verified custom claim",
+      "history reachable from existing institution directory",
+      "Trust page is a real paginated callable directory, not a placeholder"
+    ],
+    "android_build": "not run",
+    "powershell": "not run",
+    "device": "not run"
+  },
+  "original_changed_file_sha256": {
+    "tools/benchmark_adaptive_v58.ps1": "9567cdee37a93b493e9fbd96170e2e75bf758a33ed15a95cbc61a2182a6142d4"
+  },
+  "updated_file_sha256": {
+    "tools/benchmark_adaptive_v58.ps1": "a7b6810af67fe0bbc27b9aeaf2bed8ed3af21121e1e820bbcedfa0697297fb92",
+    "tools/benchmark_integration_v59.ps1": "2590a5d41bf24bfd12e0642a9b93462fcc369a606ea7e5dba59c46568868e30b",
+    "tools/v59_integration_contract.test.cjs": "c334328be81f0ce8af18cc880e66170b569ded533d7979506901fc311b423bf1",
+    "tools/v59_room_migration_test.py": "5f4aad92d007289eb998515671791bbe6458177bc1c9b71b90102b6101a12db5",
+    "V59_INTEGRATION_HANDOFF.md": "6bf66305e4d51cd7770c0f8b91e3a9a3810b82c6db86b0bd7fedef8a6d9a7aff"
+  }
+}

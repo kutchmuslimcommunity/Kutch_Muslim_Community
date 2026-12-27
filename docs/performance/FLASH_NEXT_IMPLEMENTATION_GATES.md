@@ -1,0 +1,12 @@
+# Remaining V49–V60 gates
+
+Use PROJECT_FLASH_STANDARD.md as permanent requirements, FLASH_IMPLEMENTATION_STATUS.md for actual status, and FLASH_BENCHMARK_RESULTS.md for evidence. Do not advance version labels merely because a document exists.
+
+1. Build and validate the additive Room migration and candidate changes. Fix the 28 existing failing source contracts where they reflect real defects; update only proven obsolete assertions. Produce a release-equivalent baseline and signed device test.
+2. V50: secure bounded account-specific offline authorization (with explicit expiry and revalidation), Macrobenchmark and generated Baseline/Startup Profiles. Preserve App Check, member status verification, shared-phone accounts and OTP. Test revoked/expired accounts and process death.
+3. V51/V52: create typed per-feature local schemas, Flow/PagingSource and bilingual indexes; migrate one feature at a time. Define authoritative server change feed per authorized scope, monotonic revisions, tombstones, expired-cursor snapshot recovery, atomic writes and cursor commit. Test authorization and update/deletion races using Emulator Suite before production rollout. Current row-level cache is an intermediate bridge, not the final architecture.
+4. V53: shared authorization-aware versioned thumbnail store and server thumbnail generation; preserve feature access scopes and revalidation; test offline and withdrawn images. Do not weaken URLs or cache permissions.
+5. V54/V55/V56: migrate Home, Jobs, Matrimonial, Emergency, institutions and members to shared observable repositories. Replace institution full scans with indexed/maintained aggregates and complete geo correctness tests. Preserve UI and eligibility, retain scroll/filters, display explicit stale status. No separate Family Tree modifications.
+6. V57: extend existing encrypted idempotent outbox only to approved eligible mutations, with field revisions, conflict and acknowledgement policy. Test network interruption, process death and shared phones.
+7. V58/V59: refine measured device-class limits, thermal/battery/metered network behavior, indexed server query limits, scoped synchronization, aggregate maintenance, load and cost model; no production load tests or unauthorized deploys.
+8. V60: device release benchmarks, full functional/security regression, offline and account switching stress, actual scale estimates with recorded assumptions and measured load. Release only when gates pass.

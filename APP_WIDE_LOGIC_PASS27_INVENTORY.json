@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-15",
+  "baseline": "Pass 26 source ZIP",
+  "scope": "static code inventory only",
+  "counts": {
+    "featureKotlin": 136,
+    "allAppKotlin": 143,
+    "backendJavascript": 66,
+    "backendTestFiles": 51,
+    "callableModules": 28,
+    "uiButtons": 254,
+    "uiInputs": 75,
+    "uiClickBindings": 297,
+    "noOpClickBindings": 2,
+    "TODOs": 0
+  },
+  "featureGroups": {
+    "admin": {
+      "kotlinFiles": 7,
+      "buttonSyntax": 13,
+      "inputSyntax": 9,
+      "onClickSyntax": 13,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "auth": {
+      "kotlinFiles": 9,
+      "buttonSyntax": 32,
+      "inputSyntax": 8,
+      "onClickSyntax": 34,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "bilingual": {
+      "kotlinFiles": 4,
+      "buttonSyntax": 0,
+      "inputSyntax": 5,
+      "onClickSyntax": 0,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "content": {
+      "kotlinFiles": 3,
+      "buttonSyntax": 3,
+      "inputSyntax": 0,
+      "onClickSyntax": 3,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "directory": {
+      "kotlinFiles": 4,
+      "buttonSyntax": 22,
+      "inputSyntax": 5,
+      "onClickSyntax": 24,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "family": {
+      "kotlinFiles": 5,
+      "buttonSyntax": 5,
+      "inputSyntax": 1,
+      "onClickSyntax": 5,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "feedback": {
+      "kotlinFiles": 5,
+      "buttonSyntax": 3,
+      "inputSyntax": 2,
+      "onClickSyntax": 4,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "help": {
+      "kotlinFiles": 4,
+      "buttonSyntax": 5,
+      "inputSyntax": 8,
+      "onClickSyntax": 5,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "home": {
+      "kotlinFiles": 9,
+      "buttonSyntax": 9,
+      "inputSyntax": 1,
+      "onClickSyntax": 19,
+      "emptyClickCallbacks": 2,
+      "todos": 0
+    },
+    "jobs": {
+      "kotlinFiles": 3,
+      "buttonSyntax": 7,
+      "inputSyntax": 2,
+      "onClickSyntax": 8,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "members": {
+      "kotlinFiles": 3,
+      "buttonSyntax": 1,
+      "inputSyntax": 3,
+      "onClickSyntax": 1,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "polls": {
+      "kotlinFiles": 4,
+      "buttonSyntax": 3,
+      "inputSyntax": 0,
+      "onClickSyntax": 4,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "profile": {
+      "kotlinFiles": 22,
+      "buttonSyntax": 35,
+      "inputSyntax": 3,
+      "onClickSyntax": 40,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "publish": {
+      "kotlinFiles": 6,
+      "buttonSyntax": 15,
+      "inputSyntax": 8,
+      "onClickSyntax": 16,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "registration": {
+      "kotlinFiles": 11,
+      "buttonSyntax": 15,
+      "inputSyntax": 4,
+      "onClickSyntax": 18,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "religious": {
+      "kotlinFiles": 11,
+      "buttonSyntax": 18,
+      "inputSyntax": 8,
+      "onClickSyntax": 19,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "safety": {
+      "kotlinFiles": 18,
+      "buttonSyntax": 55,
+      "inputSyntax": 4,
+      "onClickSyntax": 69,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "settings": {
+      "kotlinFiles": 2,
+      "buttonSyntax": 6,
+      "inputSyntax": 0,
+      "onClickSyntax": 6,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    },
+    "shared": {
+      "kotlinFiles": 6,
+      "buttonSyntax": 7,
+      "inputSyntax": 4,
+      "onClickSyntax": 9,
+      "emptyClickCallbacks": 0,
+      "todos": 0
+    }
+  },
+  "flags": {
+    "callableModulesWithoutLocalAppCheckString": [],
+    "note": "Functions may reference shared options; manual review required for all flagged modules. Empty handlers may be in previews."
+  },
+  "verification": {
+    "fullAndroidBuild": "NOT COMPILED",
+    "firebaseEmulator": "NOT RUN",
+    "realDevice": "NOT TESTED"
+  }
+}

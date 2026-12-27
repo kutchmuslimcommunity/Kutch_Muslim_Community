@@ -1,0 +1,2 @@
+Client Firestore staging rules audit: 0 BLOCKER calls, 7 review calls
+Static detection of literal Kotlin collection() calls only; dynamic collection names, callables and security semantics require human/Emulator review.

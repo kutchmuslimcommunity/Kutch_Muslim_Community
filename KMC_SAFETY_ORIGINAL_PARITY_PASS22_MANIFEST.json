@@ -1,0 +1,227 @@
+{
+  "date": "2026-11-14",
+  "baseline": "KMC_SAFETY_ADVANCED_PASS21_COMPLETE_SOURCE_20261114.zip",
+  "project": "Kutch_Muslim_Community",
+  "changed_file_count": 36,
+  "changed_source_file_count": 25,
+  "removed": [],
+  "files": [
+    {
+      "path": "KMC_SAFETY_ORIGINAL_PARITY_PASS22_HANDOFF.md",
+      "status": "added",
+      "sha256": "dc57c3975238613d5352b40534427a7f15e6b010cfeacb1d642fb58ea3005300",
+      "bytes": 3403
+    },
+    {
+      "path": "KMC_SAFETY_ORIGINAL_PARITY_PASS22_STATUS.md",
+      "status": "added",
+      "sha256": "e43a3d39d12e9bd3714c082fc85cd5de7eefd662585d2e6ab6b1c921d51fa1ed",
+      "bytes": 5972
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "status": "modified",
+      "sha256": "d02fe4550e9acd536b3ef21c73e2b1bcbee61a2a0cd7be976f2cdbf04abc7c4e",
+      "bytes": 3556
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "status": "modified",
+      "sha256": "775d3be2fd4303105e91e85ea7a9eafb90b9f3a5c92c713d77963d9c6fbe14b1",
+      "bytes": 3133
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/KmcSafetyScreen.kt",
+      "status": "modified",
+      "sha256": "e8d873ebab784116397f69b0b943c318513b71909ae9ca5d9a9d117358308328",
+      "bytes": 34696
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyFamilyMapUi.kt",
+      "status": "added",
+      "sha256": "aa71c4d3f674a230631bdc46e84feb6265b431531117a1d79594ccaada9af23c",
+      "bytes": 4647
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyGeofenceManager.kt",
+      "status": "added",
+      "sha256": "c725a89c0f24cc7444fff2689497780860211bc62f43b9ab4aef3f286f9107a5",
+      "bytes": 3722
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyGeofenceReceiver.kt",
+      "status": "added",
+      "sha256": "60efee09b865ae7278f7776146a640f2c1da0a82d236bca5130b01135d538d37",
+      "bytes": 1921
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationRepository.kt",
+      "status": "modified",
+      "sha256": "b670e58c78fe13c1533c331025e4625f095600ca6f091144cd8944d8a9dc93a0",
+      "bytes": 13621
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationService.kt",
+      "status": "modified",
+      "sha256": "c949388e784768c6abb8457235c055bfd351cf8906554b423cad9462b3e4e754",
+      "bytes": 11604
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyLocationUi.kt",
+      "status": "modified",
+      "sha256": "e048251173516ead2469fcea11959be2291f661a899bf1c29ed1fd00020869d5",
+      "bytes": 15910
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyMemberDetailsUi.kt",
+      "status": "added",
+      "sha256": "9c1882a657741bc903f6f8bffc62aa8ac3d1cbdb76db01d6c11b3cc7f76c3f32",
+      "bytes": 9869
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyPlacesUi.kt",
+      "status": "added",
+      "sha256": "96f6de2039a977f17242fecf72c3bed490aac3fda9369b70672fe5360ea44e99",
+      "bytes": 6562
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyRepository.kt",
+      "status": "modified",
+      "sha256": "7047a1dbe6ee85d10805d22bd0320bffb0e959361eaa63b3ce3dcac901ed9a00",
+      "bytes": 7915
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/safety/SafetyUi.kt",
+      "status": "modified",
+      "sha256": "16f727cf33fc4bc78675fdcd03a23915dbd6312d8f752540ec2443baa60c8449",
+      "bytes": 30442
+    },
+    {
+      "path": "functions/index.js",
+      "status": "modified",
+      "sha256": "c5995d21bca76ba307d2d929e4664c9fde812c2acbd40b6bbaf692c14294f461",
+      "bytes": 20175
+    },
+    {
+      "path": "functions/safety.js",
+      "status": "modified",
+      "sha256": "7a5ce4b86ee4cc93220e52a878e1e21457082417ffb67b1821676a0bb9743b1d",
+      "bytes": 15111
+    },
+    {
+      "path": "functions/safety.test.js",
+      "status": "modified",
+      "sha256": "3f191f1f009b79011dc7d123ed7d22bd8f3fd13f1e214bfcc370fb969b133f6d",
+      "bytes": 15735
+    },
+    {
+      "path": "functions/safety_location.js",
+      "status": "modified",
+      "sha256": "b460f7db1c1719f41712e1b34bae46a01e095e842d7a3577d5010442a25a4e1e",
+      "bytes": 21461
+    },
+    {
+      "path": "functions/safety_location.test.js",
+      "status": "modified",
+      "sha256": "192975767d43eb8d2c7546d9c3f5574d6b5afc92be7bbccff54cc3e05f3d8981",
+      "bytes": 16452
+    },
+    {
+      "path": "functions/safety_location_policy.js",
+      "status": "modified",
+      "sha256": "adf3b15887dcc0cf02efb452b9368c4d8f6ed614a603e4750cabc4d162574ac4",
+      "bytes": 6124
+    },
+    {
+      "path": "functions/safety_policy.js",
+      "status": "modified",
+      "sha256": "6e018f1058a7ccbeedd5cfe0df13f3c977f9c815af4789a25c6000101e4997e9",
+      "bytes": 5059
+    },
+    {
+      "path": "functions/safety_trip_policy.js",
+      "status": "modified",
+      "sha256": "2c516fb8feb8161075e0998916e275458684219be6c90a048d22e498f91e54c6",
+      "bytes": 6643
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "status": "modified",
+      "sha256": "3f6d47025e8877d5d905e43b82eba48ddbd281291a0f240b5f3711ecf7e480cd",
+      "bytes": 10157
+    },
+    {
+      "path": "tools/safety_location_contract.test.cjs",
+      "status": "modified",
+      "sha256": "fc6608334dc5e38045431a6a6c93b1dcc73a55faf3898bbf622de96df8dc5db9",
+      "bytes": 3723
+    },
+    {
+      "path": "tools/safety_original_spec_pass22.test.cjs",
+      "status": "added",
+      "sha256": "eebae9b588066a5c4739df813a08b0f722067f0dedeacfdf055888f69ff6948a",
+      "bytes": 4484
+    },
+    {
+      "path": "tools/safety_trip_completion_contract.test.cjs",
+      "status": "modified",
+      "sha256": "436e5fe852616d53df511a96711b70ba8d9348439641498029309dbd510c4376",
+      "bytes": 3917
+    },
+    {
+      "path": "verification/safety-original-parity-v22/android_build_attempt.log",
+      "status": "added",
+      "sha256": "b197633e2598f1946c54b9984021fec98ec5b0c60c3ea3fe67903498469ee2f4",
+      "bytes": 1858
+    },
+    {
+      "path": "verification/safety-original-parity-v22/backend_tests.log",
+      "status": "added",
+      "sha256": "5eca822a414234dfc065e8ed8cef9e334b14227c2c9008ae0ca7147e8ab8d2fd",
+      "bytes": 92413
+    },
+    {
+      "path": "verification/safety-original-parity-v22/bilingual_check.log",
+      "status": "added",
+      "sha256": "826c06d11e0691892bd4642aed1047a547a134393fded2d6337deedc74e57a90",
+      "bytes": 3053
+    },
+    {
+      "path": "verification/safety-original-parity-v22/callable_check.log",
+      "status": "added",
+      "sha256": "4532c72c3f923a353c4cfa0d19132fa509347f0364e7f700ab868184eebf79c9",
+      "bytes": 178
+    },
+    {
+      "path": "verification/safety-original-parity-v22/kotlinc_without_android_deps.log",
+      "status": "added",
+      "sha256": "ef2ec698ad48185786c2e928e4ef83292457b4a8c234848450a551076e83e4c1",
+      "bytes": 301892
+    },
+    {
+      "path": "verification/safety-original-parity-v22/original_spec_contract.log",
+      "status": "added",
+      "sha256": "0dbe7df2ac8ad0329db82fe4a0961c48a40ba6331fb68101913f08ba5b9e126c",
+      "bytes": 1723
+    },
+    {
+      "path": "verification/safety-original-parity-v22/safety_source_contracts.log",
+      "status": "added",
+      "sha256": "707a76ba58372a932b79bc40becf0bcf6ecefc6de963ccf272912e069293387a",
+      "bytes": 4743
+    },
+    {
+      "path": "verification/safety-original-parity-v22/security_tests.log",
+      "status": "added",
+      "sha256": "2390a3e3bb8f044648b71560c657e1ba6de5c291ce566a32b123f05861ead10d",
+      "bytes": 6269
+    },
+    {
+      "path": "verification/safety-original-parity-v22/ui_sep.log",
+      "status": "added",
+      "sha256": "664895a678a86b3d05497f633864e573ab14c4fa6c5bb749e8db626427faa89f",
+      "bytes": 146
+    }
+  ],
+  "notes": "All Safety source tests passed. Full Android compilation/physical GPS and Firebase staging not verified."
+}

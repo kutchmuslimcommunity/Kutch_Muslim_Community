@@ -1,0 +1,276 @@
+{
+  "baseline": "Pass 25 full source",
+  "date": "2026-11-15",
+  "ui_scanned": {
+    "admin": {
+      "files": 7,
+      "button_syntax_occurrences": 14,
+      "text_input_syntax_occurrences": 2,
+      "on_click_syntax_occurrences": 13,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "auth": {
+      "files": 9,
+      "button_syntax_occurrences": 37,
+      "text_input_syntax_occurrences": 16,
+      "on_click_syntax_occurrences": 34,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "bilingual": {
+      "files": 4,
+      "button_syntax_occurrences": 0,
+      "text_input_syntax_occurrences": 4,
+      "on_click_syntax_occurrences": 0,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "content": {
+      "files": 3,
+      "button_syntax_occurrences": 3,
+      "text_input_syntax_occurrences": 0,
+      "on_click_syntax_occurrences": 3,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "directory": {
+      "files": 4,
+      "button_syntax_occurrences": 24,
+      "text_input_syntax_occurrences": 2,
+      "on_click_syntax_occurrences": 24,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "family": {
+      "files": 5,
+      "button_syntax_occurrences": 5,
+      "text_input_syntax_occurrences": 0,
+      "on_click_syntax_occurrences": 5,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "feedback": {
+      "files": 5,
+      "button_syntax_occurrences": 4,
+      "text_input_syntax_occurrences": 2,
+      "on_click_syntax_occurrences": 4,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "help": {
+      "files": 4,
+      "button_syntax_occurrences": 5,
+      "text_input_syntax_occurrences": 0,
+      "on_click_syntax_occurrences": 5,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "home": {
+      "files": 9,
+      "button_syntax_occurrences": 12,
+      "text_input_syntax_occurrences": 2,
+      "on_click_syntax_occurrences": 19,
+      "empty_on_click_previews": 2,
+      "todo_invocations": 0
+    },
+    "jobs": {
+      "files": 3,
+      "button_syntax_occurrences": 8,
+      "text_input_syntax_occurrences": 0,
+      "on_click_syntax_occurrences": 8,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "members": {
+      "files": 3,
+      "button_syntax_occurrences": 1,
+      "text_input_syntax_occurrences": 0,
+      "on_click_syntax_occurrences": 1,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "polls": {
+      "files": 4,
+      "button_syntax_occurrences": 5,
+      "text_input_syntax_occurrences": 0,
+      "on_click_syntax_occurrences": 4,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "profile": {
+      "files": 22,
+      "button_syntax_occurrences": 38,
+      "text_input_syntax_occurrences": 6,
+      "on_click_syntax_occurrences": 40,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "publish": {
+      "files": 6,
+      "button_syntax_occurrences": 17,
+      "text_input_syntax_occurrences": 0,
+      "on_click_syntax_occurrences": 16,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "registration": {
+      "files": 11,
+      "button_syntax_occurrences": 18,
+      "text_input_syntax_occurrences": 8,
+      "on_click_syntax_occurrences": 18,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "religious": {
+      "files": 11,
+      "button_syntax_occurrences": 21,
+      "text_input_syntax_occurrences": 0,
+      "on_click_syntax_occurrences": 19,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "safety": {
+      "files": 18,
+      "button_syntax_occurrences": 57,
+      "text_input_syntax_occurrences": 6,
+      "on_click_syntax_occurrences": 69,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "settings": {
+      "files": 2,
+      "button_syntax_occurrences": 7,
+      "text_input_syntax_occurrences": 0,
+      "on_click_syntax_occurrences": 6,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    },
+    "shared": {
+      "files": 6,
+      "button_syntax_occurrences": 10,
+      "text_input_syntax_occurrences": 4,
+      "on_click_syntax_occurrences": 9,
+      "empty_on_click_previews": 0,
+      "todo_invocations": 0
+    }
+  },
+  "ui_totals": {
+    "files": 136,
+    "button_syntax_occurrences": 286,
+    "text_input_syntax_occurrences": 52,
+    "on_click_syntax_occurrences": 297,
+    "empty_on_click_previews": 2,
+    "todo_invocations": 0
+  },
+  "other_scanned": {
+    "all_kotlin_files": 198,
+    "function_js_files": 116,
+    "callable_name_matches": "48/48"
+  },
+  "feature_matrix": [
+    {
+      "area": "Home / Community Statistics",
+      "verified_source_behavior": "Population excludes confirmed deceased; live account gates synchronized",
+      "not_verified_or_pending": "Device statistics refresh, historical death reconciliation, indexed aggregate QA"
+    },
+    {
+      "area": "Login / Account Activation",
+      "verified_source_behavior": "Deceased/deleted/suspended identities rejected; canonical OTP remains",
+      "not_verified_or_pending": "Real SMS OTP/first-login integration and device account-state tests"
+    },
+    {
+      "area": "Registration",
+      "verified_source_behavior": "Verified deceased census members blocked from first activation",
+      "not_verified_or_pending": "Dependent forms, dropdown sync, validation and bilingual field tests"
+    },
+    {
+      "area": "Main Profile",
+      "verified_source_behavior": "Private/profile writes require usable verified account",
+      "not_verified_or_pending": "All inputs/save/error/rollback paths and Android UI testing"
+    },
+    {
+      "area": "Career / Matrimonial",
+      "verified_source_behavior": "Owner life status + live Firebase Auth rechecked before listing/contact",
+      "not_verified_or_pending": "Staging private-media/visibility/approval and performance tests"
+    },
+    {
+      "area": "Member Directory",
+      "verified_source_behavior": "Both current census/profile and live Firebase Auth must be eligible",
+      "not_verified_or_pending": "Lookup rate-limit, pagination, field-level privacy Emulator tests"
+    },
+    {
+      "area": "Family Tree",
+      "verified_source_behavior": "Historical identities and relationships preserved after death",
+      "not_verified_or_pending": "Complex family graphs, consent and historical data reconciliation"
+    },
+    {
+      "area": "Jobs / Publish",
+      "verified_source_behavior": "Server approval gates retained; deceased actors no longer pass active-owner checks",
+      "not_verified_or_pending": "End-to-end submission/review, job expiry and moderation QA"
+    },
+    {
+      "area": "Masjid / Madresa / Trust",
+      "verified_source_behavior": "Verified member eligibility shared through owner authorization",
+      "not_verified_or_pending": "Staging institution consent, indexes and review integration"
+    },
+    {
+      "area": "Admin Desk",
+      "verified_source_behavior": "Deceased staff cannot exercise authority; stale role can be revoked",
+      "not_verified_or_pending": "Approval race, claim cleanup, OTP and physical-device QA"
+    },
+    {
+      "area": "Safety Live Map",
+      "verified_source_behavior": "Revoked/deceased membership blocked by active-owner policy",
+      "not_verified_or_pending": "Real GPS, OS geofencing, route/history playback and offline sync tests"
+    },
+    {
+      "area": "SOS / Notifications",
+      "verified_source_behavior": "Existing consent gates preserved",
+      "not_verified_or_pending": "FCM delivery receipts, human acknowledgements and retries on devices"
+    },
+    {
+      "area": "Emergency / Assistance",
+      "verified_source_behavior": "Deceased or disabled professional listings excluded and Auth checked",
+      "not_verified_or_pending": "Real provider onboarding, ambulance requests and legal access"
+    },
+    {
+      "area": "Password Recovery",
+      "verified_source_behavior": "Deceased/disabled member reset eligibility denied",
+      "not_verified_or_pending": "Actual password write still disabled; isolated real-phone staging testing"
+    },
+    {
+      "area": "Polls",
+      "verified_source_behavior": "Audience requires usable living account",
+      "not_verified_or_pending": "Publisher UI, vote transactions and retention QA"
+    },
+    {
+      "area": "Feedback",
+      "verified_source_behavior": "Active member-only server operations retained",
+      "not_verified_or_pending": "Reviewer replies workflow and end-to-end delivery"
+    },
+    {
+      "area": "Settings / Privacy",
+      "verified_source_behavior": "Member privacy gates cover all eligible account states",
+      "not_verified_or_pending": "Notifications/subscriptions and account update flows"
+    },
+    {
+      "area": "English / Gujarati",
+      "verified_source_behavior": "Existing bilingual UI and source tests preserved",
+      "not_verified_or_pending": "10 required areas still marked incomplete by automated coverage ledger"
+    },
+    {
+      "area": "Loan / Donations",
+      "verified_source_behavior": "Not changed in this pass",
+      "not_verified_or_pending": "Explicitly deferred"
+    }
+  ],
+  "validation": {
+    "backend_tests_passed": 506,
+    "security_offline_passed": 31,
+    "source_contracts_passed": 204,
+    "live_firebase_deployment": false,
+    "firebase_emulator_verified": false,
+    "android_compiled": false
+  }
+}

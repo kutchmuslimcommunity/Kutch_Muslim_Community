@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-12",
+  "sourceBaseline": "KMC_Step12_COMPLETE_NATIVE_SOURCE_20261112.zip",
+  "status": "STAGING source only; NOT production-ready",
+  "testResults": {
+    "backend": 129,
+    "offlineSecurity": 14,
+    "jsSyntax": "passed",
+    "android": "not compiled",
+    "firebaseEmulator": "not run"
+  },
+  "changedFiles": [
+    {
+      "path": "functions/profile_save_policy.js",
+      "sizeBytes": 14522,
+      "sha256": "e5d703ee25f10f6c9461ac40ad5a442a77b2bc29b5846f794e926ffe84d563ac"
+    },
+    {
+      "path": "functions/profile_save.js",
+      "sizeBytes": 4996,
+      "sha256": "637e510b5af1c9a99c3f128ff36b3af626a5b194b19ad8b7e159cdbf5b0aafaf"
+    },
+    {
+      "path": "functions/profile_save_policy.test.js",
+      "sizeBytes": 9114,
+      "sha256": "9b1343b6d20c176e17b46ea2efdcfd9f088bc5730ad87363cd0ede474a91ee8e"
+    },
+    {
+      "path": "functions/index.js",
+      "sizeBytes": 13929,
+      "sha256": "5e33dee61a30202abc825c5720b986a21dcafc14585c7b83fa4d0c851e2120e9"
+    },
+    {
+      "path": "functions/package.json",
+      "sizeBytes": 2064,
+      "sha256": "28b555f696a61f36ea5b07e366e74fbd93a7ab0d26c48ef76235d4d527bbf6fb"
+    },
+    {
+      "path": "app/src/main/java/com/kutchmuslim/enterprise/features/profile/KmcMemberProfileScreen.kt",
+      "sizeBytes": 101696,
+      "sha256": "baebd7b1c95cd316095c706fab7ae778bc3f6ce92f6e62e89402d30f51e9e4a0"
+    },
+    {
+      "path": "security/staging/firestore.rules",
+      "sizeBytes": 7139,
+      "sha256": "449cb534cc6d13799e90deedc5f1f7c634fc7dd98ca1149c26d729b0c675aa76"
+    },
+    {
+      "path": "security/staging/tests/firestore.rules.test.cjs",
+      "sizeBytes": 12680,
+      "sha256": "21855c8a670eeb9a6a6f296f0d21b7e73f9aa36d7480f6c3789fd4168c086420"
+    },
+    {
+      "path": "security/staging/tests/offline.guard.test.cjs",
+      "sizeBytes": 4964,
+      "sha256": "0523f1ffe2807db2cc83737f4f2fbf011906e1829877bc169e36d77a132d9ea8"
+    },
+    {
+      "path": "STEP13_PROFILE_SAVE_STATUS.md",
+      "sizeBytes": 5336,
+      "sha256": "a27b486f2de9b9e2cf5bb63d18f06b33b364e2c0f80589c400fde9cc2281e00b"
+    },
+    {
+      "path": "KMC_CONTINUATION_HANDOFF_STEP13.md",
+      "sizeBytes": 9801,
+      "sha256": "940cc6b8c2038a25aea39c55d2cb77bfab469f3df4bbb733c4df82252aa119ce"
+    }
+  ]
+}

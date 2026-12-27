@@ -1,0 +1,186 @@
+{
+  "description": "Source-level screen checklist; presence of a UI file is not proof of runtime function. All required screens must be verified before release.",
+  "version": 44,
+  "screens": [
+    {
+      "id": "login",
+      "label": "Login",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": "not-applicable",
+      "remaining": "First-login OTP and ordinary password flow require real-device verification"
+    },
+    {
+      "id": "recovery",
+      "label": "Password Recovery",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": "not-applicable",
+      "remaining": "Password recovery backend is disabled"
+    },
+    {
+      "id": "registration",
+      "label": "Registration",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": "partial",
+      "remaining": "Beyond eight name fields, remaining applicable free-text and dependent entry fields need bilingual saving"
+    },
+    {
+      "id": "home",
+      "label": "Home / Nearby Masjid / Latest Updates",
+      "scope": "required",
+      "uiSeparated": "partial",
+      "bilingualView": true,
+      "bilingualEntry": "not-applicable",
+      "remaining": "Main Home Scaffold/controller separation and language/visual device regression tests"
+    },
+    {
+      "id": "updates",
+      "label": "All Latest Updates",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": "not-applicable",
+      "remaining": "Firebase/staging query verification"
+    },
+    {
+      "id": "profile",
+      "label": "Main Profile",
+      "scope": "required",
+      "uiSeparated": "partial",
+      "bilingualView": "partial",
+      "bilingualEntry": "partial",
+      "remaining": "Extract large Profile UI, complete applicable fields and verify server save contract"
+    },
+    {
+      "id": "specialized",
+      "label": "Specialized Profiles / Directories",
+      "scope": "required",
+      "uiSeparated": false,
+      "bilingualView": "partial",
+      "bilingualEntry": "partial",
+      "remaining": "Career/Matrimonial/Medical/Legal/Official form layout extraction and full bilingual record mapping"
+    },
+    {
+      "id": "jobs",
+      "label": "Jobs / Careers",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": "partial",
+      "remaining": "Job listing view is bilingual; remaining candidate/editor fields and live query verification"
+    },
+    {
+      "id": "family",
+      "label": "Family Tree",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": "partial",
+      "remaining": "Relative add/edit bilingual inputs and runtime graph verification"
+    },
+    {
+      "id": "help",
+      "label": "Emergency / Assistance",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": true,
+      "remaining": "Independent Lawyers and Legal Aid tabs now use distinct approved-only, owner-consented source categories; actual provider onboarding, staging records, SOS/phone and real-device QA remain pending."
+    },
+    {
+      "id": "feedback",
+      "label": "Feedback",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": true,
+      "remaining": "Owner ticket status/category and validated bilingual replies display in English/Gujarati; authorized reviewer reply-entry workflow, staging delivery and real-device QA remain pending."
+    },
+    {
+      "id": "members",
+      "label": "Members / Leadership",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": "not-applicable",
+      "remaining": "Leadership publication/update admin form verification"
+    },
+    {
+      "id": "polls",
+      "label": "Polls",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": "partial",
+      "remaining": "Question and option bilingual metadata validated and displayed with canonical voting keys; authorized poll publisher UI, edited input and live staging tests still pending"
+    },
+    {
+      "id": "publish",
+      "label": "Publish / Review",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": "partial",
+      "remaining": "Certain form location fields and approval/device tests"
+    },
+    {
+      "id": "religious",
+      "label": "Masjid / Madresa / Trust",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": true,
+      "remaining": "Trust has staged approval/submission/history/directory source and bilingual UI, but needs approved-source onboarding, real Firestore indexes/rules/Emulator/device integration. Masjid/Madresa privacy QA and durable phone-consent revocation remain pending."
+    },
+    {
+      "id": "admin",
+      "label": "Admin Desk and Management",
+      "scope": "required",
+      "uiSeparated": "partial",
+      "bilingualView": true,
+      "bilingualEntry": "partial",
+      "remaining": "Two-person Admin appointment/revocation request, review and staged audit source present. Needs real Firebase Emulator integration, race/identity and on-device QA, recovery/reconciliation operations, editable localized jurisdiction catalogs, and signed release."
+    },
+    {
+      "id": "safety",
+      "label": "Consent Safety / Tracking",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": "partial",
+      "remaining": "Safety GPS location source now includes approved live GPS, timed foreground sharing, optional speed alerts, checkpoint entry/exit and duration, automatic stops, owner-only trip statistics/timeline and route sketch with English/Gujarati UI. Still NOT full real-device/Emulator-verified: Android compilation, Firebase staging deployment/rules, GPS accuracy/battery/permission lifecycle, push delivery, full-screen maps, OS-geofencing and emergency dispatch."
+    },
+    {
+      "id": "settings",
+      "label": "Settings / Notifications",
+      "scope": "required",
+      "uiSeparated": true,
+      "bilingualView": true,
+      "bilingualEntry": "not-applicable",
+      "remaining": "Basic account/privacy navigation and Android notification-settings shortcut implemented; community push delivery, permissions subscription, secure recovery/phone update, and staging/physical-device verification remain pending."
+    },
+    {
+      "id": "loan",
+      "label": "Loan",
+      "scope": "deferred",
+      "uiSeparated": false,
+      "bilingualView": false,
+      "bilingualEntry": false,
+      "remaining": "Deferred by product decision"
+    },
+    {
+      "id": "donations",
+      "label": "Donations",
+      "scope": "deferred",
+      "uiSeparated": false,
+      "bilingualView": false,
+      "bilingualEntry": false,
+      "remaining": "Deferred by product decision"
+    }
+  ]
+}
